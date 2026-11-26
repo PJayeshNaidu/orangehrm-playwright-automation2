@@ -1,0 +1,13 @@
+{
+  "requestedProfile": "firefox",
+  "actualEngine": "firefox",
+  "channel": null,
+  "version": "142.0.1",
+  "headless": true,
+  "viewport": {
+    "width": 1366,
+    "height": 900
+  },
+  "locale": "en-US",
+  "timezoneId": "UTC"
+}

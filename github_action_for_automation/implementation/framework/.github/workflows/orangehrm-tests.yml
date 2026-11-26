@@ -3,6 +3,13 @@ name: OrangeHRM Cross-Browser Automation
 on:
   workflow_dispatch:
     inputs:
+      scenario:
+        description: "OrangeHRM Scenario to test"
+        type: choice
+        options:
+          - bundle_OHRM_FullEmployeeLifecycle
+          - bundle_OHRM_Login
+        default: bundle_OHRM_FullEmployeeLifecycle
       mode:
         description: "Browser execution mode"
         type: choice
@@ -60,8 +67,9 @@ jobs:
       - name: Execute OrangeHRM Journey Test
         run: |
           Set-Location -LiteralPath "${{ steps.env-path.outputs.framework_root }}"
+          $scenario = if ('${{ github.event.inputs.scenario }}') { '${{ github.event.inputs.scenario }}' } else { 'bundle_OHRM_FullEmployeeLifecycle' }
           $modeFlag = if ('${{ github.event.inputs.mode }}' -eq 'headed') { '' } else { '--headless' }
-          $cmd = "python .\recorded_journey_pipeline.py run --out .\orangehrm_project\bundle_OHRM_Login --browser ${{ matrix.browser }} $modeFlag --qe-home ."
+          $cmd = "python .\recorded_journey_pipeline.py run --out .\orangehrm_project\$scenario --browser ${{ matrix.browser }} $modeFlag --qe-home ."
           Invoke-Expression $cmd
 
       - name: Upload Test Reports & Screenshots
@@ -69,5 +77,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: orangehrm-report-${{ matrix.browser }}
-          path: ${{ steps.env-path.outputs.framework_root }}/orangehrm_project/bundle_OHRM_Login/reports/
+          path: ${{ steps.env-path.outputs.framework_root }}/orangehrm_project/*/reports/
           retention-days: 7

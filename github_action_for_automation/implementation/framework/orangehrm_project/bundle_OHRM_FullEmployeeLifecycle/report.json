@@ -1,0 +1,20 @@
+{
+  "raw_log": "app_json_OHRM_FullEmployeeLifecycle.json",
+  "recorded_actions": 22,
+  "steps": 22,
+  "checks": {
+    "url": 6
+  },
+  "not_turned_into_checks": {
+    "loading/unnamed/volatile popups": 5
+  },
+  "pages": {
+    "WebPhpLoginPage": 3,
+    "WebPhpDashboardPage": 1,
+    "WebPhpPimViewEmployeeListPage": 4,
+    "WebPhpPimAddEmployeePage": 10,
+    "WebPhpPimViewPersonalDetailsEmpNumberPage": 4
+  },
+  "skipped": [],
+  "suspect_values": []
+}

@@ -184,8 +184,10 @@ def build(raw: Dict[str, Any]) -> Dict[str, Any]:
     actions: List[Dict[str, Any]] = []
     for e in (e for e in events if e.get("type") in USER_ACTIONS):
         prev = actions[-1] if actions else None
-        if (prev and e.get("type") == "input" == prev.get("type") and e.get("fieldName")
-                and e.get("fieldName") == prev.get("fieldName") and e.get("url") == prev.get("url")):
+        f_id = e.get("fieldName") or e.get("name") or e.get("selector")
+        prev_f_id = (prev.get("fieldName") or prev.get("name") or prev.get("selector")) if prev else None
+        if (prev and e.get("type") == "input" == prev.get("type") and f_id
+                and f_id == prev_f_id and e.get("url") == prev.get("url")):
             actions[-1] = e
         else:
             actions.append(e)
