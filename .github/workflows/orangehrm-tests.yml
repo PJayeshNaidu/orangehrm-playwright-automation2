@@ -29,7 +29,7 @@ defaults:
 
 jobs:
   test:
-    name: OrangeHRM - ${{ matrix.browser }} (${{ github.event.inputs.mode || 'headless' }})
+    name: OrangeHRM - ${{ matrix.browser }} (${{ inputs.mode || 'headless' }})
     runs-on: windows-latest
     timeout-minutes: 20
     strategy:
@@ -37,6 +37,12 @@ jobs:
       max-parallel: 2
       matrix:
         browser: [firefox, chromium]
+
+    env:
+      TEST_BROWSER: ${{ matrix.browser }}
+      RJ_BUNDLE: orangehrm_project/${{ inputs.scenario || 'bundle_OHRM_FullEmployeeLifecycle' }}
+      RJ_MODE: ${{ inputs.mode || 'headless' }}
+      RJ_BLOB_NAME: report-${{ matrix.browser }}.zip
 
     steps:
       - name: Checkout Repository
@@ -66,21 +72,87 @@ jobs:
           "PLAYWRIGHT_BROWSERS_PATH=$env:PLAYWRIGHT_BROWSERS_PATH" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
           node .\node_modules\playwright\cli.js install ${{ matrix.browser }}
 
-      - name: Execute OrangeHRM Journey Test
+      - name: Execute Cucumber journey with Playwright reporting
+        id: execute
         run: |
           Set-Location -LiteralPath "${{ steps.env-path.outputs.framework_root }}"
-          $scenario = if ('${{ github.event.inputs.scenario }}') { '${{ github.event.inputs.scenario }}' } else { 'bundle_OHRM_FullEmployeeLifecycle' }
-          $modeFlag = if ('${{ github.event.inputs.mode }}' -eq 'headed') { '' } else { '--headless' }
-          $cmd = "python .\recorded_journey_pipeline.py run --out .\orangehrm_project\$scenario --browser ${{ matrix.browser }} $modeFlag --qe-home ."
-          Write-Host "Running: $cmd"
-          Invoke-Expression $cmd
+          $env:RJ_WORKSPACE = (Get-Location).Path
+          $env:RJ_BUNDLE = "${{ env.RJ_BUNDLE }}"
+          $env:RJ_MODE = "${{ env.RJ_MODE }}"
+          $env:RJ_BLOB_NAME = "${{ env.RJ_BLOB_NAME }}"
+          node node_modules/playwright/cli.js test --config playwright.journey.config.ts --project ${{ matrix.browser }}
+          exit $LASTEXITCODE
 
-      - name: Upload Test Reports & Screenshots
+      - name: Upload Playwright blob report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-blob-${{ matrix.browser }}-${{ github.run_attempt }}
+          path: ${{ steps.env-path.outputs.framework_root }}/blob-report/
+          if-no-files-found: warn
+          retention-days: 1
+
+      - name: Upload Cucumber BDD reports and screenshots
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: orangehrm-report-${{ matrix.browser }}
+          name: orangehrm-cucumber-report-${{ matrix.browser }}
           path: |
-            ${{ steps.env-path.outputs.framework_root }}/orangehrm_project/*/reports/
+            ${{ steps.env-path.outputs.framework_root }}/orangehrm_project/execution/**/reports/
+            ${{ steps.env-path.outputs.framework_root }}/${{ env.RJ_BUNDLE }}/reports/
           if-no-files-found: warn
           retention-days: 7
+
+  merge-reports:
+    name: Merge Playwright HTML Report
+    needs: [test]
+    if: ${{ !cancelled() }}
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Determine Framework Path
+        id: env-path
+        run: |
+          $root = if (Test-Path -LiteralPath './recorded_journey_pipeline.py') { '.' } else { 'github_action_for_automation/implementation/framework' }
+          "framework_root=$root" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
+      - name: Install Tooling Dependencies
+        run: |
+          Set-Location -LiteralPath "${{ steps.env-path.outputs.framework_root }}"
+          npm.cmd ci --ignore-scripts --no-audit --no-fund
+          exit $LASTEXITCODE
+
+      - name: Download all Playwright blobs
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          path: ${{ steps.env-path.outputs.framework_root }}/all-blob-reports
+          pattern: playwright-blob-*-${{ github.run_attempt }}
+          merge-multiple: true
+
+      - name: Merge into Unified Playwright HTML Report
+        env:
+          PLAYWRIGHT_HTML_OPEN: never
+        run: |
+          Set-Location -LiteralPath "${{ steps.env-path.outputs.framework_root }}"
+          $available = @(Get-ChildItem -LiteralPath all-blob-reports -Filter '*.zip' -ErrorAction SilentlyContinue)
+          if ($available.Count -eq 0) { throw 'No Playwright blob reports were received. Check browser job logs.' }
+          node node_modules/playwright/cli.js merge-reports --reporter html ./all-blob-reports
+          exit $LASTEXITCODE
+
+      - name: Upload Unified Playwright HTML Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-html-report
+          path: ${{ steps.env-path.outputs.framework_root }}/playwright-report/
+          if-no-files-found: warn
+          retention-days: 14

@@ -23,4 +23,6 @@ par_scn_logs/*/inputs/
 par_scn_logs/*/generated/
 par_scn_logs/*/refined/
 par_scn_logs/*/execution/
+orangehrm_project/execution/
+**/execution/
 

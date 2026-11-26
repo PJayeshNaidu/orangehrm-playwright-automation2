@@ -206,4 +206,5 @@ scratch/
 app_json_*.json
 *.zip
 dist/
+**/execution/
 
