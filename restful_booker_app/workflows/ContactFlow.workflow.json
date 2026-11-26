@@ -1,0 +1,685 @@
+{
+  "feature": "ContactFlow",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end authenticated ContactFlow with admin login and logout (Rule: CF-AUTH-001, CF-SESSION-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name",
+          "data": "<name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Email",
+          "fieldKey": "Email",
+          "data": "<email>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Phone",
+          "fieldKey": "Phone",
+          "data": "<phone_2>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Subject",
+          "fieldKey": "Subject",
+          "data": "<subject>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Description",
+          "fieldKey": "description",
+          "data": "<description>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_lnk_AdminPanel",
+          "fieldKey": "Admin panel"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminPage",
+          "action": "visible",
+          "control": "AdminPage_ctrl_auto",
+          "fieldKey": "AdminPage_ctrl_auto",
+          "success_indicator": "- System navigates the user to the Admin login page at \"/admin\"\u2014 [AdminPage | expect_visible | AdminPage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<username>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "click",
+          "control": "AdminPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminRoomsPage",
+          "action": "visible",
+          "control": "AdminRoomsPage_ctrl_auto",
+          "fieldKey": "AdminRoomsPage_ctrl_auto",
+          "success_indicator": "- System navigates the user to the rooms overview dashboard at \"/admin/rooms\"\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminRoomsPage",
+          "action": "click",
+          "control": "AdminRoomsPage_btn_Logout",
+          "fieldKey": "Logout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "visible",
+          "control": "HomePage_ctrl_auto",
+          "fieldKey": "HomePage_ctrl_auto",
+          "success_indicator": "- System navigates the user back to the homepage at \"/\" after logout\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "name": ""
+        },
+        {
+          "email": ""
+        },
+        {
+          "phone_2": ""
+        },
+        {
+          "subject": ""
+        },
+        {
+          "description": ""
+        },
+        {
+          "username": ""
+        },
+        {
+          "password": ""
+        }
+      ],
+      "notes": [
+        "As a ADMIN_USER I want to Navigate to homepage, submit a contact inquiry, access admin panel, view rooms overview, and logout so that Validate the complete ContactFlow from contact section access through inquiry submission and admin rooms overview with proper session handling \u2026 having permissions Authenticated admin access to contact form and admin rooms overview with session management",
+        "- User session is authenticated and valid on the homepage \"/\" and homepage content is rendered\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User session is authenticated and valid on the homepage \"/\" and homepage content is rendered\">>",
+        "[SKIP_PLACEHOLDER_CONTROL] - User scrolls down the homepage until the contact section is visible\u2014 [HomePage | hover | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User scrolls down the homepage until the contact section is visible\">>",
+        "- User verifies the contact section fields Name, Email, Phone, Subject, and Description are displayed and enabled\u2014 [HomePage | expect_visible | HomePage_txt_Name]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System navigates the user to the Admin login page at \"/admin\"\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System navigates the user to the rooms overview dashboard at \"/admin/rooms\"\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies that the rooms overview dashboard is displayed in view-only mode\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System navigates the user back to the homepage at \"/\" after logout\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Homepage contact section visibility via scrolling (Rule: CF-CONTACT-001)",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a GUEST_USER I want to Scroll the homepage until the contact section becomes visible so that Ensure the contact section is reachable by scrolling and rendered correctly when visible \u2026 having permissions Guest access to homepage with read-only contact section visibility",
+        "- Guest user navigates to the hotel homepage at \"/\"\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Guest user navigates to the hotel homepage at \"/\"\">>",
+        "[SKIP_PLACEHOLDER_CONTROL] - User scrolls down the homepage\u2014 [HomePage | hover | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User scrolls down the homepage\">>",
+        "- User verifies whether the contact section is visible in the viewport\u2014 [HomePage | expect_visible | HomePage_txt_Name]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form valid submission with all required fields (Rule: CF-CONTACT-SUBMIT-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name",
+          "data": "<name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Email",
+          "fieldKey": "Email",
+          "data": "<email>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Phone",
+          "fieldKey": "Phone",
+          "data": "<phone_2>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Subject",
+          "fieldKey": "Subject",
+          "data": "<subject>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Description",
+          "fieldKey": "description",
+          "data": "<description>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "name": ""
+        },
+        {
+          "email": ""
+        },
+        {
+          "phone_2": ""
+        },
+        {
+          "subject": ""
+        },
+        {
+          "description": ""
+        }
+      ],
+      "notes": [
+        "As a ADMIN_USER I want to Fill all contact form fields with valid data and submit so that Verify that a valid, complete contact form submission succeeds and shows confirmation \u2026 having permissions Authenticated admin access to submit contact form",
+        "- Authenticated admin user is on the homepage \"/\" and the contact section is visible\u2014 [HomePage | expect_visible | HomePage_txt_Name]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form blocked when required Name field is blank (Rule: CF-CONTACT-NAME-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Email",
+          "fieldKey": "Email",
+          "data": "<email>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "email": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Attempt to submit the contact form without entering a Name so that Ensure the form does not submit and shows an error when Name is missing \u2026 having permissions Guest access to homepage with restricted contact form submission when required fields are missing",
+        "- Guest user is on the homepage \"/\" and the contact section is visible\u2014 [HomePage | expect_visible | HomePage_txt_Name]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form blocked when Email format is invalid (Rule: CF-CONTACT-EMAIL-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Email",
+          "fieldKey": "Email"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name",
+          "data": "<name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "name": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Attempt to submit the contact form with an invalid email format so that Ensure the form rejects invalid email formats and displays an appropriate error \u2026 having permissions Guest access to homepage with email format validation enforced on contact form",
+        "- Guest user is on the homepage \"/\" and the contact section is visible\u2014 [HomePage | expect_visible | HomePage_txt_Email]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form blocked when Phone does not meet length constraints (Rule: CF-CONTACT-PHONE-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Phone",
+          "fieldKey": "Phone",
+          "data": "<phone>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name",
+          "data": "<name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "phone": ""
+        },
+        {
+          "name": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Attempt to submit the contact form with a phone number that is too short so that Ensure the form rejects phone numbers that do not meet minimum length requirements \u2026 having permissions Guest access to homepage with phone length validation enforced on contact form",
+        "- Guest user is on the homepage \"/\" and the contact section is visible\u2014 [HomePage | expect_visible | HomePage_txt_Phone]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Unauthenticated user blocked from interacting with contact form (Rule: CF-AUTH-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a GUEST_USER I want to Access homepage without authentication and attempt to use contact form so that Verify that unauthenticated users cannot submit the contact form and are redirected or shown an access restriction \u2026 having permissions Unauthenticated guest access with restricted contact form submission",
+        "- User navigates to the homepage \"/\" without an authenticated session\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User navigates to the homepage \"/\" without an authenticated session\">>",
+        "[SKIP_PLACEHOLDER_CONTROL] - User scrolls down until the contact section is visible\u2014 [HomePage | hover | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User scrolls down until the contact section is visible\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Session expiry blocks contact form submission mid-flow (Rule: CF-SESSION-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name",
+          "data": "<name>"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        }
+      ],
+      "examples": [
+        {
+          "name": ""
+        }
+      ],
+      "notes": [
+        "As a ADMIN_USER I want to Fill the contact form and attempt submission after session has expired so that Ensure that an expired session prevents contact form submission and prompts re-authentication \u2026 having permissions Admin session with enforced expiry preventing contact form submission",
+        "- Authenticated admin user has navigated to the homepage \"/\" and the contact section is visible\u2014 [HomePage | expect_visible | HomePage_txt_Name]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Admin panel navigation requires authenticated session (Rule: CF-ADMIN-NAV-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_lnk_AdminPanel",
+          "fieldKey": "Admin panel"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminRoomsPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a GUEST_USER I want to Click the Admin panel link in the footer without being authenticated so that Verify that unauthenticated users cannot directly access the admin login or rooms pages via the footer link \u2026 having permissions Unauthenticated guest access with restricted admin navigation",
+        "- User navigates to the homepage \"/\" without an authenticated session\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User navigates to the homepage \"/\" without an authenticated session\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Admin login success with valid credentials (Rule: CF-ADMIN-LOGIN-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<username>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "click",
+          "control": "AdminPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminRoomsPage",
+          "action": "visible",
+          "control": "AdminRoomsPage_ctrl_auto",
+          "fieldKey": "AdminRoomsPage_ctrl_auto",
+          "success_indicator": "- User verifies they are navigated to the rooms overview dashboard at \"/admin/rooms\"\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "username": ""
+        },
+        {
+          "password": ""
+        }
+      ],
+      "notes": [
+        "As a ADMIN_USER I want to Log into the admin portal using valid username and password so that Confirm that valid admin credentials grant access to the rooms overview dashboard \u2026 having permissions Admin authentication with access to rooms overview on successful login",
+        "- Authenticated admin user navigates to the Admin login page at \"/admin\"\u2014 [AdminPage | expect_visible | AdminPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Authenticated admin user navigates to the Admin login page at \"/admin\"\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies they are navigated to the rooms overview dashboard at \"/admin/rooms\"\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Admin login failure with invalid credentials (Rule: CF-ADMIN-LOGIN-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Username",
+          "fieldKey": "Username"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Password",
+          "fieldKey": "Password"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "click",
+          "control": "AdminPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a ADMIN_USER I want to Attempt to log into the admin portal using incorrect username or password so that Ensure invalid admin credentials are rejected and an error message is displayed \u2026 having permissions Admin authentication with rejection of invalid credentials",
+        "- User navigates to the Admin login page at \"/admin\"\u2014 [AdminPage | expect_visible | AdminPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User navigates to the Admin login page at \"/admin\"\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Admin rooms overview dashboard view-only behavior (Rule: CF-ADMIN-ROOMS-001)",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a ADMIN_USER I want to Access the rooms overview dashboard and verify fields are view-only so that Confirm that the rooms overview dashboard is displayed and does not allow room data modification \u2026 having permissions Authenticated admin access to view-only rooms overview",
+        "- Admin user has successfully logged in and is on \"/admin/rooms\"\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Admin user has successfully logged in and is on \"/admin/rooms\"\">>",
+        "- User attempts to interact with roomname, type, accessible, roomprice, and featurecheck controls\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User attempts to interact with roomname, type, accessible, roomprice, and featurecheck controls\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Admin logout invalidates session and blocks further admin access (Rule: CF-ADMIN-LOGOUT-001, CF-SEC-SESSION-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminRoomsPage",
+          "action": "click",
+          "control": "AdminRoomsPage_btn_Logout",
+          "fieldKey": "Logout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "visible",
+          "control": "HomePage_ctrl_auto",
+          "fieldKey": "HomePage_ctrl_auto",
+          "success_indicator": "- User verifies they are redirected to the homepage at \"/\"\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminRoomsPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a ADMIN_USER I want to Logout from the rooms overview dashboard and attempt to access admin pages again so that Verify that logout terminates the admin session and prevents access to admin pages without re-authentication \u2026 having permissions Authenticated admin session with enforced logout and session invalidation",
+        "- Admin user is on the rooms overview dashboard at \"/admin/rooms\" with a valid session\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Admin user is on the rooms overview dashboard at \"/admin/rooms\" with a valid session\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies they are redirected to the homepage at \"/\"\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Logging of significant ContactFlow actions (Rule: CF-LOG-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_lnk_AdminPanel",
+          "fieldKey": "Admin panel"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminRoomsPage",
+          "action": "click",
+          "control": "AdminRoomsPage_btn_Logout",
+          "fieldKey": "Logout"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a ADMIN_USER I want to Perform key ContactFlow actions and verify they are logged so that Ensure that authentication, contact submission, admin navigation, login, rooms access, and logout are logged with actor and timestamp \u2026 having permissions Admin access with audit logging enabled for ContactFlow actions",
+        "- Admin user performs a successful contact form submission on \"/\"\u2014 [HomePage | expect_visible | HomePage_btn_Submit]",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

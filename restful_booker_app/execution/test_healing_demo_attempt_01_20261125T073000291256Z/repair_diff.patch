@@ -1,0 +1,11 @@
+--- C:\temp\Packaged-mss-qe-scripts-generator-workflow\restful_booker_app\features\test_healing_demo.feature
++++ C:\temp\Packaged-mss-qe-scripts-generator-workflow\restful_booker_app\features\test_healing_demo.feature
+@@ -3,7 +3,7 @@
+ 
+   @Demo_Scenario1
+   Scenario: Contact form submit with step repair
+-    Given I visit "HomePage" page
++    Given I am on "HomePage" page
+     When I fill "Jane Doe" into "Name" on "HomePage"
+     And I fill "jane.doe@example.com" into "Email" on "HomePage"
+     And I fill "012345678901" into "Phone" on "HomePage"

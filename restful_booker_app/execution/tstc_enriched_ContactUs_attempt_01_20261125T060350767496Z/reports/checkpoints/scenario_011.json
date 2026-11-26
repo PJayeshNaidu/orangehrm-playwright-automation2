@@ -1,0 +1,9 @@
+{
+  "scenario": "Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+  "url": "https://automationintesting.online/admin",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

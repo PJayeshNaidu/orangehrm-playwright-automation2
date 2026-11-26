@@ -1,0 +1,42 @@
+{
+  "name": "mss-qe-scripts-generator",
+  "version": "1.0.0",
+  "description": "Automated test script generation pipeline",
+  "scripts": {
+    "test:out1": "playwright test out_1/specs",
+    "test:out2": "playwright test out_2/specs",
+    "test:out1:headed": "playwright test out_1/specs --headed",
+    "test:out2:headed": "playwright test out_2/specs --headed",
+    "test:out1:ui": "playwright test out_1/specs --ui",
+    "test:out2:ui": "playwright test out_2/specs --ui",
+    "cucumber:out1": "cucumber-js out_1/features --require-module ts-node/register --require out_1/steps/**/*.ts",
+    "cucumber:out2": "cucumber-js out_2/features --require-module ts-node/register --require out_1/steps/**/*.ts --require out_2/steps/**/*.ts",
+    "compile": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "test-automation",
+    "code-generation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "1.56.1",
+    "@types/node": "^20.0.0",
+    "javascript-obfuscator": "^5.4.3",
+    "playwright-bdd": "^8.5.1",
+    "ts-loader": "^9.6.2",
+    "ts-node": "^10.9.0",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.0.0",
+    "webpack": "^5.108.4",
+    "webpack-cli": "^7.2.1",
+    "webpack-obfuscator": "^3.6.1"
+  },
+  "dependencies": {
+    "playwright": "1.56.1"
+  }
+}

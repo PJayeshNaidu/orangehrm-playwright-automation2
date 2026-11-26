@@ -1,0 +1,340 @@
+{
+  "pages": {
+    "ParabankPage": {
+      "controls": {
+        "ParabankPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "ParabankPage_txt_Username": {
+          "type": "TextBox",
+          "locator": "div#loginPanel > form > div.login:nth-of-type(1) > input.input",
+          "status": "real",
+          "fieldKey": "username",
+          "strategies": [
+            {
+              "type": "name",
+              "value": "username"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"loginPanel\"]/form[1]/div[1]/input[1]",
+              "anchor": "loginPanel"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"leftPanel\"]/div[1]/form[1]/div[1]/input[1]",
+              "anchor": "leftPanel"
+            },
+            {
+              "type": "css",
+              "value": "input.input"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"username\"]"
+            },
+            {
+              "type": "css",
+              "value": "div#loginPanel > form > div.login:nth-of-type(1) > input.input"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[1]/input[1]"
+            }
+          ]
+        },
+        "ParabankPage_txt_Password": {
+          "type": "TextBox",
+          "locator": "div#loginPanel > form > div.login:nth-of-type(2) > input.input",
+          "status": "real",
+          "fieldKey": "password",
+          "strategies": [
+            {
+              "type": "name",
+              "value": "password"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"loginPanel\"]/form[1]/div[2]/input[1]",
+              "anchor": "loginPanel"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"leftPanel\"]/div[1]/form[1]/div[2]/input[1]",
+              "anchor": "leftPanel"
+            },
+            {
+              "type": "css",
+              "value": "input.input"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"password\"]"
+            },
+            {
+              "type": "css",
+              "value": "div#loginPanel > form > div.login:nth-of-type(2) > input.input"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "ParabankPage_btn_LogIn": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Log In' })",
+          "status": "real",
+          "text": "Log In",
+          "fieldKey": "Log In",
+          "strategies": [
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"loginPanel\"]/form[1]/div[3]/input[1]",
+              "anchor": "loginPanel"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"leftPanel\"]/div[1]/form[1]/div[3]/input[1]",
+              "anchor": "leftPanel"
+            },
+            {
+              "type": "css",
+              "value": "input.button"
+            },
+            {
+              "type": "css",
+              "value": "div#loginPanel > form > div.login:nth-of-type(3) > input.button"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[3]/input[1]"
+            }
+          ]
+        },
+        "ParabankPage_btn_Submit": {
+          "type": "Button",
+          "locator": "form#transferForm > div:nth-of-type(2) > input.button",
+          "status": "real",
+          "fieldKey": "//*[@id=\"transferForm\"]/div[2]/input[1]",
+          "strategies": [
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"transferForm\"]/div[2]/input[1]",
+              "anchor": "transferForm"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"showForm\"]/form[1]/div[2]/input[1]",
+              "anchor": "showForm"
+            },
+            {
+              "type": "css",
+              "value": "input.button"
+            },
+            {
+              "type": "css",
+              "value": "form#transferForm > div:nth-of-type(2) > input.button"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[3]/div[2]/div[1]/div[1]/form[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "ParabankPage_lnk_TransferFunds": {
+          "type": "Link",
+          "locator": "a[href='transfer.htm']",
+          "status": "real",
+          "text": "Transfer Funds",
+          "fieldKey": "Transfer Funds",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Transfer Funds",
+              "role": "link"
+            },
+            {
+              "type": "label",
+              "value": "Transfer Funds"
+            },
+            {
+              "type": "exact-text",
+              "value": "Transfer Funds"
+            },
+            {
+              "type": "text",
+              "value": "Transfer Funds"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"leftPanel\"]/ul[1]/li[3]/a[1]",
+              "anchor": "leftPanel"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"bodyPanel\"]/div[1]/ul[1]/li[3]/a[1]",
+              "anchor": "bodyPanel"
+            },
+            {
+              "type": "css",
+              "value": "div#leftPanel > ul > li:nth-of-type(3) > a"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[3]/div[1]/ul[1]/li[3]/a[1]"
+            }
+          ]
+        },
+        "ParabankPage_txt_Input": {
+          "type": "TextBox",
+          "locator": "input#amount",
+          "status": "real",
+          "fieldKey": "input",
+          "strategies": [
+            {
+              "type": "id",
+              "value": "amount"
+            },
+            {
+              "type": "name",
+              "value": "input"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"transferForm\"]/p[1]/input[1]",
+              "anchor": "transferForm"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"showForm\"]/form[1]/p[1]/input[1]",
+              "anchor": "showForm"
+            },
+            {
+              "type": "css",
+              "value": "#amount"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"input\"]"
+            },
+            {
+              "type": "css",
+              "value": "input#amount"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[3]/div[2]/div[1]/div[1]/form[1]/p[1]/input[1]"
+            }
+          ]
+        },
+        "ParabankPage_btn_Transfer": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Transfer' })",
+          "status": "real",
+          "text": "Transfer"
+        },
+        "ParabankPage_lnk_LogOut": {
+          "type": "Link",
+          "locator": "a[href='logout.htm']",
+          "status": "real",
+          "text": "Log Out",
+          "fieldKey": "Log Out",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Log Out",
+              "role": "link"
+            },
+            {
+              "type": "label",
+              "value": "Log Out"
+            },
+            {
+              "type": "exact-text",
+              "value": "Log Out"
+            },
+            {
+              "type": "text",
+              "value": "Log Out"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"leftPanel\"]/ul[1]/li[8]/a[1]",
+              "anchor": "leftPanel"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"bodyPanel\"]/div[1]/ul[1]/li[8]/a[1]",
+              "anchor": "bodyPanel"
+            },
+            {
+              "type": "css",
+              "value": "div#leftPanel > ul > li:nth-of-type(8) > a"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[3]/div[1]/ul[1]/li[8]/a[1]"
+            }
+          ]
+        },
+        "ctrl_IdLoginPanelForm1Div3Input1": {
+          "type": "Control",
+          "locator": "div#loginPanel > form > div.login:nth-of-type(3) > input.button",
+          "status": "raw_log",
+          "fieldKey": "//*[@id=\"loginPanel\"]/form[1]/div[3]/input[1]",
+          "strategies": [
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"loginPanel\"]/form[1]/div[3]/input[1]",
+              "anchor": "loginPanel"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"leftPanel\"]/div[1]/form[1]/div[3]/input[1]",
+              "anchor": "leftPanel"
+            },
+            {
+              "type": "css",
+              "value": "input.button"
+            },
+            {
+              "type": "css",
+              "value": "div#loginPanel > form > div.login:nth-of-type(3) > input.button"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[3]/div[1]/div[1]/form[1]/div[3]/input[1]"
+            }
+          ],
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "click"
+        }
+      },
+      "nextPage": "ParabankOverviewHtmPage",
+      "transitions": [
+        {
+          "to": "ParabankOverviewHtmPage",
+          "via": "ParabankPage_lnk_TransferFunds"
+        },
+        {
+          "to": "ParabankTransferHtmPage",
+          "via": "ParabankPage_lnk_LogOut"
+        }
+      ]
+    },
+    "ParabankTransferHtmPage": {
+      "controls": {},
+      "nextPage": null,
+      "transitions": []
+    },
+    "ParabankOverviewHtmPage": {
+      "controls": {},
+      "nextPage": null,
+      "transitions": []
+    }
+  }
+}

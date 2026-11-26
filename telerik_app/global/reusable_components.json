@@ -1,0 +1,230 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "app": "UNKNOWN_APP",
+    "updatedAt": "2026-11-18T08:11:53.336186Z",
+    "updatedBy": "system",
+    "lastScan": {
+      "inputDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\locators",
+      "stepdefsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\steps",
+      "pomDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\pom",
+      "utilsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\utils",
+      "featuresDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\features",
+      "fixtures": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\testdata",
+      "componentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\components",
+      "uiComponentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\ui_components"
+    }
+  },
+  "components": {
+    "ui": {
+      "AspnetCoreWizardPage_ctrl_auto": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_ctrl_auto' with '<value>'",
+          "Then 'AspnetCoreWizardPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_btn_Next": {
+        "type": "button",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Next' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'AspnetCoreWizardPage_btn_Next'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_txt_PersonaldetailsFullname": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#PersonalDetails.FullName"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_txt_PersonaldetailsFullname' with '<value>'",
+          "Then 'AspnetCoreWizardPage_txt_PersonaldetailsFullname' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "AspnetCoreWizardPage_txt_PersonaldetailsCountry": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#PersonalDetails.Country"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_txt_PersonaldetailsCountry' with '<value>'",
+          "Then 'AspnetCoreWizardPage_txt_PersonaldetailsCountry' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_opt_PersonaldetailsCountOption": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "getByText('France')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_opt_PersonaldetailsCountOption' with '<value>'",
+          "Then 'AspnetCoreWizardPage_opt_PersonaldetailsCountOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_rdo_Gender": {
+        "type": "radio",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#4dea0fc1-bcca-40cc-a168-2e93aeba686b"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'AspnetCoreWizardPage_rdo_Gender'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_txt_PersonaldetailsAbout": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#PersonalDetails.About"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_txt_PersonaldetailsAbout' with '<value>'",
+          "Then 'AspnetCoreWizardPage_txt_PersonaldetailsAbout' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_txt_PaymentdetailsCardnumber": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#PaymentDetails.CardNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_txt_PaymentdetailsCardnumber' with '<value>'",
+          "Then 'AspnetCoreWizardPage_txt_PaymentdetailsCardnumber' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_txt_PaymentdetailsCsvnumber": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#PaymentDetails.CSVNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_txt_PaymentdetailsCsvnumber' with '<value>'",
+          "Then 'AspnetCoreWizardPage_txt_PaymentdetailsCsvnumber' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_txt_PaymentdetailsExpirationdate": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#PaymentDetails.ExpirationDate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_txt_PaymentdetailsExpirationdate' with '<value>'",
+          "Then 'AspnetCoreWizardPage_txt_PaymentdetailsExpirationdate' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_txt_PaymentdetailsCardholdername": {
+        "type": "input",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#PaymentDetails.CardHolderName"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AspnetCoreWizardPage_txt_PaymentdetailsCardholdername' with '<value>'",
+          "Then 'AspnetCoreWizardPage_txt_PaymentdetailsCardholdername' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "AspnetCoreWizardPage_btn_Done": {
+        "type": "button",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "div#wizard-2 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)"
+        },
+        "gherkinTemplate": [
+          "When I click 'AspnetCoreWizardPage_btn_Done'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_rdo_PaymentdetailsPaymenttype": {
+        "type": "radio",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "input#visa"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'AspnetCoreWizardPage_rdo_PaymentdetailsPaymenttype'"
+        ],
+        "testData": {}
+      },
+      "AspnetCoreWizardPage_btn_Ok": {
+        "type": "button",
+        "screen": "AspnetCoreWizardPage",
+        "description": "Auto-generated from slim_locator_WizardDemo.json (page AspnetCoreWizardPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'OK' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'AspnetCoreWizardPage_btn_Ok'"
+        ],
+        "testData": {}
+      }
+    }
+  },
+  "conventions": {
+    "naming": {
+      "ui": "camelCase",
+      "workflow": "PascalCase",
+      "stepDef": "snake_case",
+      "pom": "PascalCase"
+    },
+    "folderStructure": {
+      "pages": "pages/",
+      "workflows": "workflows/",
+      "components": "components/",
+      "fixtures": "fixtures/"
+    },
+    "stepDefinitions": {
+      "patterns": []
+    },
+    "utils": {
+      "functions": []
+    }
+  },
+  "libraries": {
+    "steps": [],
+    "poms": [],
+    "components": [],
+    "ui_components": [],
+    "fixtures": [],
+    "utils": [],
+    "helpers": []
+  }
+}

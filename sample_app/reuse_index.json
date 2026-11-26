@@ -1,0 +1,70 @@
+{
+  "steps": [],
+  "poms": [],
+  "ui_components": [],
+  "utils": [],
+  "locators": {
+    "lnk_Transfer": "a[href='/transfer']",
+    "ctrl_Logout": "getByRole('button', { name: 'Logout' })",
+    "txt_Username": "input[name='username']",
+    "txt_Password": "input[name='password']",
+    "ctrl_Login": "getByRole('button', { name: 'Login' })",
+    "lnk_Dashboard": "a[href='/dashboard']",
+    "txt_ReceiverId": "input[name='receiver_id']",
+    "txt_Amount": "input[name='loan_amount']",
+    "lnk_Transactions": "a[href='/transactions']",
+    "ctrl_Approve": "getByRole('button', { name: 'Approve' })",
+    "txt_Tenure": "input[name='tenure']",
+    "ctrl_ApplyForLoan": "getByRole('button', { name: 'Apply for Loan' })",
+    "lnk_LoanStatus": "a[href='/loan-status']",
+    "lnk_LoanApplication": "a[href='/loan-application']",
+    "lnk_StaffDashboard": "a[href='/staff-dashboard']"
+  },
+  "reverse": {
+    "lnktransfer": [
+      "alias:lnk_Transfer"
+    ],
+    "ctrllogout": [
+      "alias:ctrl_Logout"
+    ],
+    "txtusername": [
+      "alias:txt_Username"
+    ],
+    "txtpassword": [
+      "alias:txt_Password"
+    ],
+    "ctrllogin": [
+      "alias:ctrl_Login"
+    ],
+    "lnkdashboard": [
+      "alias:lnk_Dashboard"
+    ],
+    "txtreceiverid": [
+      "alias:txt_ReceiverId"
+    ],
+    "txtamount": [
+      "alias:txt_Amount"
+    ],
+    "lnktransactions": [
+      "alias:lnk_Transactions"
+    ],
+    "ctrlapprove": [
+      "alias:ctrl_Approve"
+    ],
+    "txttenure": [
+      "alias:txt_Tenure"
+    ],
+    "ctrlapplyforloan": [
+      "alias:ctrl_ApplyForLoan"
+    ],
+    "lnkloanstatus": [
+      "alias:lnk_LoanStatus"
+    ],
+    "lnkloanapplication": [
+      "alias:lnk_LoanApplication"
+    ],
+    "lnkstaffdashboard": [
+      "alias:lnk_StaffDashboard"
+    ]
+  }
+}

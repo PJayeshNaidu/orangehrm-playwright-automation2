@@ -1,0 +1,1394 @@
+{
+  "project": "mss_banking_app",
+  "scenario": "TransferFunds",
+  "generatedAt": "2025-11-23T08:25:36.243670Z",
+  "screens": [
+    {
+      "file": "app_json_TransferFunds_screens/step_001_nav.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_001_req.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_002_dom.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_002_initial.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_002_load.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_002_nav.png",
+      "pageNameCandidates": [
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\n,\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_002_req.png",
+      "pageNameCandidates": [
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\n,\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_008_input_username.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_009_input_username.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_014_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_015_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_016_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_020_click_Login.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_020_form_.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_020_req.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_021_dialog.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_024_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_025_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_026_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_030_click_Login.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_030_form_.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_030_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n\nBalance: $15\n\n@ Dashboard\n\n= Transfer Funds\n\u2018D Transactions\n\n= Loan Application\n\n= Loan Status\n\nWelcome, Sesha \u00ab&\n\nUse the navigation to access your account features.\n\nTransfer Funds\n\nSend money to other accounts.\n\nTransaction History\n\nView your recent transactions.\n\nSesha G Logout\n\nLoan Status\n\nView the status of your loan\napplications.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_031_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\n@ Dashboard\n\n= Transfer Funds\n\u2018D Transactions\n\n= Loan Application\n\n= Loan Status\n\nWelcome, Sesha \u00ab&\n\nUse the navigation to access your account features.\n\nTransfer Funds\n\nSend money to other accounts.\n\nTransaction History\n\nView your recent transactions.\n\nSesha G Logout\n\nLoan Status\n\nView the status of your loan\napplications.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_031_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\n@ Dashboard\n\n= Transfer Funds\n\u2018D Transactions\n\n= Loan Application\n\n= Loan Status\n\nWelcome, Sesha \u00ab&\n\nUse the navigation to access your account features.\n\nTransfer Funds\n\nSend money to other accounts.\n\nTransaction History\n\nView your recent transactions.\n\nSesha G Logout\n\nLoan Status\n\nView the status of your loan\napplications.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_036_dom.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_036_load.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_036_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_036_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_046_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n9\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_047_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n90\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_048_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n900\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_049_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n9000\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_050_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n90001\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_051_input_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $15\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $15\n&& Loan Application Sender Account ID\n= Loan Status 80001\n\nReceiver Account ID\n\n90001\n\nAmount ($)\n\n3 :\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_052_click_Transfer.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nTransfer Funds\n\nYour Balance: $15\n\n>\n\nDashboard\nSender Account ID\n\n= Transfer Funds\n80001\n\n\u2018 Transactions\nReceiver Account ID\n#5 Loan Application\n90001\n& Loan Status\n\nAmount ($)\n\n5\n\nTra\n\nTransaction Successful!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_052_form_.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nTransfer Funds\n\nYour Balance: $10\n\n>\n\nDashboard\nSender Account ID\n\n= Transfer Funds\n80001\n\n\u2018 Transactions\nReceiver Account ID\n#5 Loan Application\n90001\n& Loan Status\n\nAmount ($)\n\n5\n\nTra\n\nTransaction Successful!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_052_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nTransfer Funds\n\nYour Balance: $10\n\n>\n\nDashboard\nSender Account ID\n\n= Transfer Funds\n80001\n\n\u2018 Transactions\nReceiver Account ID\n#5 Loan Application\n90001\n& Loan Status\n\nAmount ($)\n\n5\n\nTra\n\nTransaction Successful!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_056_human_verification.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nTransfer Funds\n\nYour Balance: $10\n\n>\n\nDashboard\nSender Account ID\n\n= Transfer Funds\n80001\n\n\u2018 Transactions\nReceiver Account ID\n#5 Loan Application\n90001\n& Loan Status\n\nAmount ($)\n\n5\n\nTra\n\nTransaction Successful!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_057_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nTransfer Funds\n\nYour Balance: $10\n\n>\n\nDashboard\nSender Account ID\n\n= Transfer Funds\n80001\n\n\u2018 Transactions\nReceiver Account ID\n#5 Loan Application\n90001\n& Loan Status\n\nAmount ($)\n\n5\n\nTra\n\nTransaction Successful!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_058_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nTransfer Funds\n\nYour Balance: $10\n\n>\n\nDashboard\nSender Account ID\n\n= Transfer Funds\n80001\n\n\u2018 Transactions\nReceiver Account ID\n#5 Loan Application\n90001\n& Loan Status\n\nAmount ($)\n\n5\n\nTra\n\nTransaction Successful!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_059_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "@\u00ae McLaren",
+        "king App Sesha @ Logout",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@\u00ae McLaren\n\nking App Sesha @ Logout\n\nMcLaren Banking\nApp\n\n@\u00ae Dashboard\n\nTransaction History\n\nDate Typ Amount Status\n\nTransfer Funds\n\ntl\n\nTransactions\n\n(c)\n\nLoan Application\n\n= Loan Status\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_059_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App Sesha @ Logout",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App Sesha @ Logout\n\nMcLaren Banking\nApp\n\nBalance: $10\n\n@\u00ae Dashboard\n\nTransaction History\n\nDate Type Amount Status\n\ndebit $5 completed\n= Transfer Funds\n11/21/2025, 3:38:14 PM debit $5 completed\n\u2018 Transactions\n11/18/2025, 8:08:26 PM debit $5 completed\n#5 Loan Application\n11/13/2025, 7:37:35 PM debit $50 completed\n& Loan Status\n11/12/2025, 10:25:06 PM debit $100 completed\n11/12/2025, 10:24:58 PM debit $100 completed\n11/12/2025, 10:24:46 PM debit $100 completed\n11/12/2025, 10:24:26 PM debit $100 completed\ndebit $100 completed\ndebit $100 completed\n11/5/2025, 2:02:15 PM debit $15 completed\n11/5/2025, 1:59:55 PM debit $10\n\nLearn Mode\n\n9/25/2025, 5:04:00 PM debit $100 comp!\n\n9/1/2025, 6:26:36 PM debit $100 completed\n7/15/2025, 12:08:28 PM debit $1000 completed\n7/15/2025, 11:35:45 AM debit $100 completed\n7/2/2025, 2:29:31 PM debit $20000 completed\n6/11/2025, 11:35:07 PM credit $1000 completed\n6/11/2025, 9:34:15 PM credit $10000 completed\n\n6/11/2025, 2:12:54 PM credit $1000 completed\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_064_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n\nBalance: $10\n\ne\n\nS tl\n\nDashboard\nTransfer Funds\n\nTransactions\n\nLoan Application\n\nLoan Status\n\nTransfer Funds\n\nSender Account ID\n\n80001\n\nReceiver Account ID\n\nAmount ($)\n\nLearn Mode\n\nSesha\n\n& Logout\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_064_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $10\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_069_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $10\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n9\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_070_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $10\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n92\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_071_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $10\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n922\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_072_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $10\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n9229\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_073_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $10\n= _Loan Application Sender Account ID\n\n= Loan Status 80001\n\nReceiver Account ID\n\n92290\n\nAmount ($)\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_074_input_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $10\n&& Loan Application Sender Account ID\n= Loan Status 80001\n\nReceiver Account ID\n\n92290\n\nAmount ($)\n\na :\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_075_input_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\nDashboard\n\n>\n\n= Transfer Funds Transfer Funds\n\n\u2018D Transactions Your Balance: $10\n&& Loan Application Sender Account ID\n= Loan Status 80001\n\nReceiver Account ID\n\n92290\n\nAmount ($)\n\nin z\n\nTra\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_076_click_Transfer.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n92290\nAmount ($)\n10\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_076_form_.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n92290\nAmount ($)\n10\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_076_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n92290\nAmount ($)\n10\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_079_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n9\nAmount ($)\n10\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_080_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n90\nAmount ($)\n10\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_081_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n900\nAmount ($)\n10\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_082_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n9000\nAmount ($)\n10\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_083_input_receiver_id.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n90001\nAmount ($)\n10\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_084_input_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n\nBalance: $10\n\n>\n\nDashboard\nTransfer Funds\nTransactions\n-Loan Application\n\nLoan Status\n\nTransfer Funds\n\nYour Balance: $10\nSender Account ID\n\n80001\n\nReceiver Account ID\n\n90001\n\nAmount ($)\n\n100\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\nSesha\n\n& Logout\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_085_input_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [
+        "| >< Transaction failed! Please try again."
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n\nBalance: $10\n\n>\n\nDashboard\nTransfer Funds\nTransactions\n-Loan Application\n\nLoan Status\n\nTransfer Funds\n\nYour Balance: $10\nSender Account ID\n\n80001\n\nReceiver Account ID\n\n90001\n\nAmount ($)\n\n| 1000\n\nTra\n\n| >< Transaction failed! Please try again.\n\nLearn Mode\n\nSesha\n\n& Logout\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_086_click_Transfer.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| Insufficient balance!"
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n90001\nAmount ($)\n1000\n\nTra\n\n| Insufficient balance!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_086_form_.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [
+        "| Insufficient balance!"
+      ],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n4 Dashboard Transfer Funds\n= Transfer Funds Your Balance: $10\n\n\u2018 Transactions Sender Account ID\n\n= Loan Application 80001\nSH Loan Status Receiver Account ID\n90001\nAmount ($)\n1000\n\nTra\n\n| Insufficient balance!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_088_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha G Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha G Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nWelcome, User \u00ab&\n\nUse the navigation to access your account features.\n\n$0.\n\n@\u00ae Dashboard\n= Transfer Funds\n\n*D Transactions . .\nTransfer Funds Transaction History Loan Status\n\n&& Loan Application Send money to other accounts. View your recent transactions. View the status of your loan\napplications.\n\n& Loan Status\n. vei\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_088_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\n@ Dashboard\n\n= Transfer Funds\n\u2018D Transactions\n\n= Loan Application\n\n= Loan Status\n\nWelcome, Sesha \u00ab&\n\nUse the navigation to access your account features.\n\nTransfer Funds\n\nSend money to other accounts.\n\nTransaction History\n\nView your recent transactions.\n\nSesha G Logout\n\nLoan Status\n\nView the status of your loan\napplications.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_091_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "History",
+        "Logout",
+        "McLaren",
+        "Sesha",
+        "Transaction"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App Sesha @ Logout",
+        "McLaren Banking",
+        "ae Transaction History"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App Sesha @ Logout\n\nMcLaren Banking\n\nae Transaction History\n\nBalance:\nDate Amount Status\n# Dashboard\n11/21/2025, 3:43:40 PM debit $5 completed\n= Transfer Funds\n11/21/2025, 3:38:14 PM debit $5 completed\n\u2018 Transactions\n11/18/2025, 8:08:26 PM debit $5 completed\n#5 Loan Application\n11/13/2025, 7:37:35 PM debit $50 completed\n& Loan Status\n11/12/2025, 10:25:06 PM debit $100 completed\n11/12/2025, 10:24:58 PM debit $100 completed\n11/12/2025, 10:24:46 PM debit $100 completed\n11/12/2025, 10:24:26 PM debit $100 completed\n11/12/2025, 10:04:05 PM debit $100 completed\n11/12/2025, 10:03:31 PM debit $100 completed\n11/5/2025, 2:02:15 PM debit $15 completed\n11/5/2025, 1:59:55 PM debit $10\nLeam Mode\n9/25/2025, 5:04:00 PM debit $100\n\n9/1/2025, 6:26:36 PM debit $100 completed\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_091_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App Sesha @ Logout",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App Sesha @ Logout\n\nMcLaren Banking\nApp\n\nBalance: $10\n\n@\u00ae Dashboard\n\nTransaction History\n\nDate Type Amount Status\n\ndebit $5 completed\n= Transfer Funds\n11/21/2025, 3:38:14 PM debit $5 completed\n\u2018 Transactions\n11/18/2025, 8:08:26 PM debit $5 completed\n#5 Loan Application\n11/13/2025, 7:37:35 PM debit $50 completed\n& Loan Status\n11/12/2025, 10:25:06 PM debit $100 completed\n11/12/2025, 10:24:58 PM debit $100 completed\n11/12/2025, 10:24:46 PM debit $100 completed\n11/12/2025, 10:24:26 PM debit $100 completed\ndebit $100 completed\ndebit $100 completed\n11/5/2025, 2:02:15 PM debit $15 completed\n11/5/2025, 1:59:55 PM debit $10\n\nLearn Mode\n\n9/25/2025, 5:04:00 PM debit $100 comp!\n\n9/1/2025, 6:26:36 PM debit $100 completed\n7/15/2025, 12:08:28 PM debit $1000 completed\n7/15/2025, 11:35:45 AM debit $100 completed\n7/2/2025, 2:29:31 PM debit $20000 completed\n6/11/2025, 11:35:07 PM credit $1000 completed\n6/11/2025, 9:34:15 PM credit $10000 completed\n\n6/11/2025, 2:12:54 PM credit $1000 completed\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_096_click_Logout.png",
+      "pageNameCandidates": [
+        "Dbiciick",
+        "Learn",
+        "Mode",
+        "QEEReaw",
+        "RightCtick",
+        "Shit"
+      ],
+      "primaryHeadings": [
+        "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)"
+      ],
+      "breadcrumbs": [
+        "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)\n\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_096_nav.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_TransferFunds_screens/step_096_req.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    }
+  ]
+}

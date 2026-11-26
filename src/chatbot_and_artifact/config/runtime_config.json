@@ -1,0 +1,57 @@
+{
+  "_description": "Centralized runtime configuration for all MSS QE scripts. Each section corresponds to specific modules.",
+  "_version": "1.0.0",
+
+  "llm_client": {
+    "_description": "LLM client configuration (llm_client.py)",
+    "default_temperature": 0.1,
+    "json_mode_temperature": 0.0,
+    "retry": {
+      "max_retries": 3,
+      "initial_delay_ms": 500,
+      "max_delay_ms": 10000,
+      "backoff_multiplier": 2.0,
+      "jitter_ms": 250,
+      "retry_on_status": [429, 500, 502, 503, 504],
+      "retry_on_timeout": true
+    },
+    "timeout": {
+      "connect_timeout": 30,
+      "read_timeout": 120
+    },
+    "chunking": {
+      "enabled": true,
+      "max_chunk_chars": 12000,
+      "overlap_chars": 200,
+      "join_strategy": "concatenate",
+      "hard_limit_chars": 48000
+    },
+    "azure_overrides": {
+      "_description": "Overrides for Azure provider to handle stricter limits",
+      "max_chunk_chars": 2000,
+      "read_timeout": 300
+    },
+    "json_safe_budget_chars": 32000
+  },
+
+  "generate_app_flow": {
+    "_description": "App flow generation settings (generate_app_flow.py)",
+    "retrieval_top_k": 20
+  },
+
+  "generate_business_rules": {
+    "_description": "Business rules generation settings (generate_business_rules.py)",
+    "retrieval_top_k": 15
+  },
+
+  "generate_roles": {
+    "_description": "Roles generation settings (generate_roles.py)",
+    "retrieval_top_k": 10
+  },
+
+  "generate_scenario_doc": {
+    "_description": "Scenario document generation settings (generate_scenario_doc.py)",
+    "retrieval_top_k": 20,
+    "keyword_extraction_top_k": 15
+  }
+}

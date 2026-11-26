@@ -1,0 +1,171 @@
+name: Journey automation
+
+on:
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: Website to test
+        type: choice
+        options: [local, saucedemo]
+        default: local
+      environment:
+        description: Auto selects Parity for local examples or Dev for SauceDemo
+        type: choice
+        options: [auto, par, dev]
+        default: auto
+      scenarios:
+        description: Optional comma-separated IDs; blank selects the suite defaults
+        type: string
+        default: ""
+        required: false
+      browsers:
+        description: Browser profiles
+        type: choice
+        options: ["firefox", "chromium", "webkit", "firefox,chromium", "firefox,chromium,webkit", "chrome,msedge"]
+        default: firefox,chromium
+      mode:
+        description: Browser execution mode
+        type: choice
+        options: [headless, headed]
+        default: headless
+      parallel_jobs:
+        description: Maximum simultaneous jobs
+        type: choice
+        options: ["1", "2", "4"]
+        default: "2"
+      failure_probe:
+        description: Intentionally fail to verify screenshots; workflow will be unsuccessful
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  prepare:
+    runs-on: windows-latest
+    outputs:
+      root: ${{ steps.matrix.outputs.root }}
+      matrix: ${{ steps.matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Prepare selected fixtures and matrix
+        id: matrix
+        env:
+          AUTOMATION_SUITE: ${{ inputs.suite }}
+          AUTOMATION_ENVIRONMENT: ${{ inputs.environment }}
+          AUTOMATION_SCENARIOS: ${{ inputs.scenarios }}
+          AUTOMATION_BROWSERS: ${{ inputs.browsers }}
+          AUTOMATION_MODE: ${{ inputs.mode }}
+        run: |
+          $root = if (Test-Path -LiteralPath './recorded_journey_pipeline.py') { '.' } else { 'github_action_for_automation/implementation/framework' }
+          "root=$root" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+          Set-Location -LiteralPath $root
+          $prepare = if ($env:AUTOMATION_SUITE -eq 'saucedemo') { 'prepare-saucedemo' } else { 'prepare-demo' }
+          python .\recorded_journey_pipeline.py $prepare --sync-runtime
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $browsers = @($env:AUTOMATION_BROWSERS.Split(',') | ForEach-Object { $_.Trim() })
+          $arguments = @('.\recorded_journey_pipeline.py', 'list-jobs', '--suite', $env:AUTOMATION_SUITE, '--mode', $env:AUTOMATION_MODE, '--github-output', $env:GITHUB_OUTPUT, '--browsers') + $browsers
+          if ($env:AUTOMATION_ENVIRONMENT -ne 'auto') { $arguments += @('--environment', $env:AUTOMATION_ENVIRONMENT) }
+          if (-not [string]::IsNullOrWhiteSpace($env:AUTOMATION_SCENARIOS)) {
+            $arguments += @('--scenarios') + @($env:AUTOMATION_SCENARIOS.Split(',') | ForEach-Object { $_.Trim() })
+          }
+          python @arguments
+          exit $LASTEXITCODE
+
+  execute:
+    needs: prepare
+    runs-on: windows-latest
+    timeout-minutes: 20
+    name: ${{ matrix.id }}
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJSON(inputs.parallel_jobs) }}
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    env:
+      AUTOMATION_ROOT: ${{ needs.prepare.outputs.root }}
+      AUTOMATION_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
+      AUTOMATION_SUITE: ${{ matrix.suite }}
+      AUTOMATION_ENVIRONMENT: ${{ matrix.environment }}
+      AUTOMATION_SCENARIO: ${{ matrix.scenario }}
+      AUTOMATION_BROWSER: ${{ matrix.browser }}
+      AUTOMATION_MODE: ${{ matrix.mode }}
+      AUTOMATION_FAILURE_PROBE: ${{ inputs.failure_probe }}
+      SAUCEDEMO_USERNAME: ${{ secrets.SAUCEDEMO_USERNAME || 'standard_user' }}
+      SAUCEDEMO_PASSWORD: ${{ secrets.SAUCEDEMO_PASSWORD || 'secret_sauce' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: ${{ env.AUTOMATION_ROOT }}/package-lock.json
+      - name: Install dependencies and selected browser
+        run: |
+          Set-Location -LiteralPath $env:AUTOMATION_ROOT
+          npm.cmd ci --ignore-scripts --no-audit --no-fund
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $env:PLAYWRIGHT_BROWSERS_PATH = Join-Path (Get-Location) 'ms-playwright'
+          "PLAYWRIGHT_BROWSERS_PATH=$env:PLAYWRIGHT_BROWSERS_PATH" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          node .\node_modules\playwright\cli.js install $env:AUTOMATION_BROWSER
+          exit $LASTEXITCODE
+      - name: Execute isolated journey
+        run: |
+          Set-Location -LiteralPath $env:AUTOMATION_ROOT
+          $prepare = if ($env:AUTOMATION_SUITE -eq 'saucedemo') { 'prepare-saucedemo' } else { 'prepare-demo' }
+          python .\recorded_journey_pipeline.py $prepare --sync-runtime
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $arguments = @('.\recorded_journey_pipeline.py', 'run-suite', '--suite', $env:AUTOMATION_SUITE, '--environment', $env:AUTOMATION_ENVIRONMENT, '--scenarios', $env:AUTOMATION_SCENARIO, '--browsers', $env:AUTOMATION_BROWSER, '--mode', $env:AUTOMATION_MODE, '--workers', '1', '--qe-home', '.', '--run-id', $env:AUTOMATION_RUN_ID)
+          if ($env:AUTOMATION_FAILURE_PROBE -eq 'true') { $arguments += '--failure-probe' }
+          python @arguments
+          exit $LASTEXITCODE
+      - name: Preserve available reports and failure evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: journey-${{ matrix.id }}-${{ github.run_attempt }}
+          path: ${{ env.AUTOMATION_ROOT }}/artifacts/${{ env.AUTOMATION_RUN_ID }}/
+          if-no-files-found: error
+          retention-days: 7
+
+  report:
+    needs: [prepare, execute]
+    if: ${{ always() && needs.prepare.result == 'success' }}
+    runs-on: windows-latest
+    env:
+      AUTOMATION_ROOT: ${{ needs.prepare.outputs.root }}
+      AUTOMATION_EXPECTED_MATRIX: ${{ needs.prepare.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Download available journey artifacts
+        continue-on-error: true
+        uses: actions/download-artifact@v8
+        with:
+          pattern: journey-*
+          path: ${{ env.AUTOMATION_ROOT }}/artifacts/downloads
+      - name: Build combined report and account for missing jobs
+        run: |
+          Set-Location -LiteralPath $env:AUTOMATION_ROOT
+          python .\recorded_journey_pipeline.py collect --inputs .\artifacts\downloads --output .\artifacts\combined
+          exit $LASTEXITCODE
+      - name: Preserve combined report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: combined-journey-report-${{ github.run_attempt }}
+          path: ${{ env.AUTOMATION_ROOT }}/artifacts/combined/
+          if-no-files-found: error
+          retention-days: 7

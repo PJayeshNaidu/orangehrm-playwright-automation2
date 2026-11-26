@@ -1,0 +1,86 @@
+{
+  "pages": {
+    "AspnetCoreWizardPage": {
+      "controls": {
+        "AspnetCoreWizardPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "AspnetCoreWizardPage_btn_Next": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Next' })",
+          "status": "real",
+          "text": "Next"
+        },
+        "AspnetCoreWizardPage_txt_PersonaldetailsFullname": {
+          "type": "TextBox",
+          "locator": "input#PersonalDetails.FullName",
+          "status": "real"
+        },
+        "AspnetCoreWizardPage_txt_PersonaldetailsCountry": {
+          "type": "TextBox",
+          "locator": "input#PersonalDetails.Country",
+          "status": "real"
+        },
+        "AspnetCoreWizardPage_opt_PersonaldetailsCountOption": {
+          "type": "DropdownOption",
+          "locator": "getByText('Germany')",
+          "status": "real",
+          "text": "Germany"
+        },
+        "AspnetCoreWizardPage_rdo_Gender": {
+          "type": "Radio",
+          "locator": "input#e9465aa6-3b6b-4f07-8321-4ea662c6b3fa",
+          "status": "real",
+          "text": "Female"
+        },
+        "AspnetCoreWizardPage_txt_PersonaldetailsAbout": {
+          "type": "TextBox",
+          "locator": "input#PersonalDetails.About",
+          "status": "real"
+        },
+        "AspnetCoreWizardPage_txt_PaymentdetailsCardnumber": {
+          "type": "TextBox",
+          "locator": "input#PaymentDetails.CardNumber",
+          "status": "real"
+        },
+        "AspnetCoreWizardPage_txt_PaymentdetailsCsvnumber": {
+          "type": "TextBox",
+          "locator": "input#PaymentDetails.CSVNumber",
+          "status": "real"
+        },
+        "AspnetCoreWizardPage_txt_PaymentdetailsExpirationdate": {
+          "type": "TextBox",
+          "locator": "input#PaymentDetails.ExpirationDate",
+          "status": "real"
+        },
+        "AspnetCoreWizardPage_txt_PaymentdetailsCardholdername": {
+          "type": "TextBox",
+          "locator": "input#PaymentDetails.CardHolderName",
+          "status": "real"
+        },
+        "AspnetCoreWizardPage_btn_Done": {
+          "type": "Button",
+          "locator": "div#wizard-2 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)",
+          "status": "real",
+          "text": "Done"
+        },
+        "AspnetCoreWizardPage_rdo_PaymentdetailsPaymenttype": {
+          "type": "Radio",
+          "locator": "input#visa",
+          "status": "real",
+          "text": "Visa"
+        },
+        "AspnetCoreWizardPage_btn_Ok": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'OK' })",
+          "status": "real",
+          "text": "OK"
+        }
+      },
+      "nextPage": null,
+      "waitFor": "AspnetCoreWizardPage_btn_Next"
+    }
+  }
+}

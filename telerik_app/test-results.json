@@ -1,0 +1,759 @@
+{
+  "config": {
+    "configFile": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\playwright.config.ts",
+    "rootDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/telerik_app/src/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/telerik_app/src/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chrome",
+        "name": "chrome",
+        "testDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/telerik_app/src/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "msedge",
+        "name": "msedge",
+        "testDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/telerik_app/src/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/temp/Packaged-mss-qe-scripts-generator-workflow/telerik_app/src/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "WizardDemo.spec.ts",
+      "file": "WizardDemo.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "WizardDemo",
+          "file": "WizardDemo.spec.ts",
+          "line": 16,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Scenario 1 - Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 61133,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\pages\\BasePage.ts",
+                            "column": 17,
+                            "line": 600
+                          },
+                          "message": "Error: ❌ All 10 strategies (including native fallback) failed for AspnetCoreWizardPage.Done.click():\n  1. Native Strategy 1 [data-role=\"button\"]: locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-role=\"button\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" type=\"button\" data-role=\"button\" data-wizard-next=\"\" class=\"k-button k-button-primary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    5 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n  2. Native Strategy 2 [role=\"Done\"]: locator.click: Test timeout of 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Done' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" type=\"submit\" data-role=\"button\" data-wizard-done=\"\" class=\"k-button k-button-primary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n  3. Native Strategy 3 [label=\"Done\"]: locator.click: Target page, context or browser has been closed\n  4. Native Strategy 4 [exact-text=\"Done\"]: locator.click: Target page, context or browser has been closed\n  5. Native Strategy 5 [text=\"Done\"]: locator.click: Target page, context or browser has been closed\n  6. Native Strategy 6 [xpath=\"//*[@id=\"wizard-2\"]/div[2]/span[2]/button[2]\"]: locator.click: Target page, context or browser has been closed\n  7. Native Strategy 7 [xpath=\"//*[@id=\"wizard\"]/div[2]/div[3]/div[2]/span[2]/button[2]\"]: locator.click: Target page, context or browser has been closed\n  8. Native Strategy 8 [css=\"button.k-button-primary.k-focus\"]: locator.click: Target page, context or browser has been closed\n  9. Native Strategy 9 [css=\"div#wizard-2 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)\"]: locator.click: Target page, context or browser has been closed\n  10. Native Strategy 10 [xpath-absolute=\"/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[2]/span[2]/button[2]\"]: locator.click: Target page, context or browser has been closed\n\n\u001b[90m   at \u001b[39m..\\pom\\pages\\BasePage.ts:600\n\n\u001b[0m \u001b[90m 598 |\u001b[39m\n \u001b[90m 599 |\u001b[39m         \u001b[36mif\u001b[39m (isLast) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 600 |\u001b[39m           \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\n \u001b[90m     |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 601 |\u001b[39m             \u001b[32m`❌ All ${field.strategies.length} strategies (including native fallback) failed for ${this.pageName}.${resolvedKey}.${action}():\\n`\u001b[39m \u001b[33m+\u001b[39m\n \u001b[90m 602 |\u001b[39m             errors\u001b[33m.\u001b[39mmap((e\u001b[33m,\u001b[39m idx) \u001b[33m=>\u001b[39m \u001b[32m`  ${idx + 1}. ${e}`\u001b[39m)\u001b[33m.\u001b[39mjoin(\u001b[32m\"\\n\"\u001b[39m)\n \u001b[90m 603 |\u001b[39m           )\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at AspnetCoreWizardPage.performAction (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\pages\\BasePage.ts:600:17)\u001b[22m\n\u001b[2m    at WizardDemoWorkflow.TestScenarioEndToEndRegistrationWizardCompletionWithValidDataRuleWdNav001WdNav003WdConf001 (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\workflows\\WizardDemoWorkflow.ts:57:7)\u001b[22m\n\u001b[2m    at C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\specs\\WizardDemo.spec.ts:26:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Next\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Next\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/11: Native click via data-role=\"button\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native click via data-role=\"button\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Full Name:\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Full Name:\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/16: Native fill via id=\"PersonalDetails.FullName\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native fill via id=\"PersonalDetails.FullName\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Country:\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/22: Native fill via id=\"PersonalDetails.Country\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native fill via id=\"PersonalDetails.Country\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Female\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Female\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/13: Native select_radio via id=\"e9465aa6-3b6b-4f07-8321-4ea662c6b3fa\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 2/13: Native select_radio via data-role=\"radiobutton\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 2: Native select_radio via data-role=\"radiobutton\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"About:(Optional)\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"About:(Optional)\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/14: Native fill via id=\"PersonalDetails.About\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native fill via id=\"PersonalDetails.About\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Next\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Next\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/11: Native click via data-role=\"button\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 2/11: Native click via role=\"Next\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 2: Native click via role=\"Next\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"PaymentDetails.PaymentType\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"PaymentDetails.PaymentType\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/8: Native select_radio via id=\"visa\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 2/8: Native select_radio via name=\"PaymentDetails.PaymentType\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 3/8: Native select_radio via xpath=\"//*[@id=\"wizard-2\"]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 4/8: Native select_radio via xpath=\"//*[@id=\"wizard\"]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 5/8: Native select_radio via css=\"#visa\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 6/8: Native select_radio via css=\"input.k-radio\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 6: Native select_radio via css=\"input.k-radio\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Card Number:\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Card Number:\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/18: Native fill via id=\"PaymentDetails.CardNumber\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native fill via id=\"PaymentDetails.CardNumber\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"CSV Number:\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"CSV Number:\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/18: Native fill via id=\"PaymentDetails.CSVNumber\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native fill via id=\"PaymentDetails.CSVNumber\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Expiration Date:\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Expiration Date:\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/16: Native fill via id=\"PaymentDetails.ExpirationDate\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native fill via id=\"PaymentDetails.ExpirationDate\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Card Holder Name:\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Card Holder Name:\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/16: Native fill via id=\"PaymentDetails.CardHolderName\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native fill via id=\"PaymentDetails.CardHolderName\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Done\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Done\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/10: Native click via data-role=\"button\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 2/10: Native click via role=\"Done\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 3/10: Native click via label=\"Done\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 4/10: Native click via exact-text=\"Done\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 5/10: Native click via text=\"Done\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 6/10: Native click via xpath=\"//*[@id=\"wizard-2\"]/div[2]/span[2]/button[2]\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 7/10: Native click via xpath=\"//*[@id=\"wizard\"]/div[2]/div[3]/div[2]/span[2]/button[2]\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 8/10: Native click via css=\"button.k-button-primary.k-focus\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 9/10: Native click via css=\"div#wizard-2 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 10/10: Native click via xpath-absolute=\"/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[2]/span[2]/button[2]\"\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "⚠ [PERFORM COMPONENT] Component \"autocomplete\" requested but not available in fixtures. Falling back to native.\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 1 failed for \"Female\" (id=\"e9465aa6-3b6b-4f07-8321-4ea662c6b3fa\"): locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#e9465aa6\\\\-3b6b\\\\-4f07\\\\-8321\\\\-4ea662c6b3fa').first()\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 1 failed for \"Next\" (data-role=\"button\"): locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-role=\"button\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" type=\"button\" data-role=\"button\" data-wizard-next=\"\" class=\"k-button k-button-primary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    5 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 1 failed for \"PaymentDetails.PaymentType\" (id=\"visa\"): locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#visa').first()\u001b[22m\n\u001b[2m    - locator resolved to <input id=\"visa\" required=\"\" type=\"radio\" value=\"Visa\" class=\"k-radio\" name=\"PaymentDetails.PaymentType\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    6 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 2 failed for \"PaymentDetails.PaymentType\" (name=\"PaymentDetails.PaymentType\"): locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[name=\"PaymentDetails\\\\.PaymentType\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input id=\"visa\" required=\"\" type=\"radio\" value=\"Visa\" class=\"k-radio\" name=\"PaymentDetails.PaymentType\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    6 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 3 failed for \"PaymentDetails.PaymentType\" (xpath=\"//*[@id=\"wizard-2\"]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]\"): locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//*[@id=\"wizard-2\"]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input id=\"visa\" required=\"\" type=\"radio\" value=\"Visa\" class=\"k-radio\" name=\"PaymentDetails.PaymentType\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    6 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 4 failed for \"PaymentDetails.PaymentType\" (xpath=\"//*[@id=\"wizard\"]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]\"): locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//*[@id=\"wizard\"]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input id=\"visa\" required=\"\" type=\"radio\" value=\"Visa\" class=\"k-radio\" name=\"PaymentDetails.PaymentType\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    5 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 5 failed for \"PaymentDetails.PaymentType\" (css=\"#visa\"): locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#visa').first()\u001b[22m\n\u001b[2m    - locator resolved to <input id=\"visa\" required=\"\" type=\"radio\" value=\"Visa\" class=\"k-radio\" name=\"PaymentDetails.PaymentType\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    6 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 1 failed for \"Done\" (data-role=\"button\"): locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-role=\"button\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" type=\"button\" data-role=\"button\" data-wizard-next=\"\" class=\"k-button k-button-primary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    5 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 2 failed for \"Done\" (role=\"Done\"): locator.click: Test timeout of 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Done' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" type=\"submit\" data-role=\"button\" data-wizard-done=\"\" class=\"k-button k-button-primary\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 3 failed for \"Done\" (label=\"Done\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 4 failed for \"Done\" (exact-text=\"Done\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 5 failed for \"Done\" (text=\"Done\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 6 failed for \"Done\" (xpath=\"//*[@id=\"wizard-2\"]/div[2]/span[2]/button[2]\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 7 failed for \"Done\" (xpath=\"//*[@id=\"wizard\"]/div[2]/div[3]/div[2]/span[2]/button[2]\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 8 failed for \"Done\" (css=\"button.k-button-primary.k-focus\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 9 failed for \"Done\" (css=\"div#wizard-2 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 10 failed for \"Done\" (xpath-absolute=\"/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[2]/span[2]/button[2]\"): locator.click: Target page, context or browser has been closed\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-11-18T09:18:26.939Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\test-results\\WizardDemo-WizardDemo-Scen-3fbe2-001-WD-NAV-003-WD-CONF-001--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\test-results\\WizardDemo-WizardDemo-Scen-3fbe2-001-WD-NAV-003-WD-CONF-001--firefox\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\test-results\\WizardDemo-WizardDemo-Scen-3fbe2-001-WD-NAV-003-WD-CONF-001--firefox\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "c35d597661843aa30867-57ece5656861658d6581",
+              "file": "WizardDemo.spec.ts",
+              "line": 22,
+              "column": 7
+            },
+            {
+              "title": "Scenario 2 - Test Scenario: Account details step blocks progression when invalid (Rule: WD-NAV-002, WD-VAL-004)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10673,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Next\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Next\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/11: Native click via data-role=\"button\"\n"
+                        },
+                        {
+                          "text": "✅ [PERFORM NATIVE] Success on attempt 1: Native click via data-role=\"button\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-18T09:19:30.294Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c35d597661843aa30867-e9c897735a98e756e63a",
+              "file": "WizardDemo.spec.ts",
+              "line": 29,
+              "column": 7
+            },
+            {
+              "title": "Scenario 3 - Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7883,
+                      "error": {
+                        "message": "Error: ❌ All 11 strategies (including native fallback) failed for AspnetCoreWizardPage.Next.click():\n  1. Native Strategy 1 [data-role=\"button\"]: locator.click: Target page, context or browser has been closed\n  2. Native Strategy 2 [role=\"Next\"]: locator.click: Target page, context or browser has been closed\n  3. Native Strategy 3 [label=\"Next\"]: locator.click: Target page, context or browser has been closed\n  4. Native Strategy 4 [exact-text=\"Next\"]: locator.click: Target page, context or browser has been closed\n  5. Native Strategy 5 [text=\"Next\"]: locator.click: Target page, context or browser has been closed\n  6. Native Strategy 6 [xpath=\"//*[@id=\"wizard-0\"]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed\n  7. Native Strategy 7 [xpath=\"//*[@id=\"wizard\"]/div[2]/div[1]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed\n  8. Native Strategy 8 [css=\"button.k-button-primary.k-focus\"]: locator.click: Target page, context or browser has been closed\n  9. Native Strategy 9 [css=\"div#wizard-0 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary\"]: locator.click: Target page, context or browser has been closed\n  10. Native Strategy 10 [css=\"div#wizard-1 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)\"]: locator.click: Target page, context or browser has been closed\n  11. Native Strategy 11 [xpath-absolute=\"/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[1]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed",
+                        "stack": "Error: ❌ All 11 strategies (including native fallback) failed for AspnetCoreWizardPage.Next.click():\n  1. Native Strategy 1 [data-role=\"button\"]: locator.click: Target page, context or browser has been closed\n  2. Native Strategy 2 [role=\"Next\"]: locator.click: Target page, context or browser has been closed\n  3. Native Strategy 3 [label=\"Next\"]: locator.click: Target page, context or browser has been closed\n  4. Native Strategy 4 [exact-text=\"Next\"]: locator.click: Target page, context or browser has been closed\n  5. Native Strategy 5 [text=\"Next\"]: locator.click: Target page, context or browser has been closed\n  6. Native Strategy 6 [xpath=\"//*[@id=\"wizard-0\"]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed\n  7. Native Strategy 7 [xpath=\"//*[@id=\"wizard\"]/div[2]/div[1]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed\n  8. Native Strategy 8 [css=\"button.k-button-primary.k-focus\"]: locator.click: Target page, context or browser has been closed\n  9. Native Strategy 9 [css=\"div#wizard-0 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary\"]: locator.click: Target page, context or browser has been closed\n  10. Native Strategy 10 [css=\"div#wizard-1 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)\"]: locator.click: Target page, context or browser has been closed\n  11. Native Strategy 11 [xpath-absolute=\"/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[1]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed\n    at AspnetCoreWizardPage.performAction (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\pages\\BasePage.ts:600:17)\n    at WizardDemoWorkflow.TestScenarioPersonalInformationStepValidationErrorsAndCorrectionLoopRuleWdPers001WdPers002WdPers003WdPers004 (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\workflows\\WizardDemoWorkflow.ts:79:7)\n    at C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\specs\\WizardDemo.spec.ts:40:5",
+                        "location": {
+                          "file": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\pages\\BasePage.ts",
+                          "column": 17,
+                          "line": 600
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\pom\\pages\\BasePage.ts:600\n\n\u001b[0m \u001b[90m 598 |\u001b[39m\n \u001b[90m 599 |\u001b[39m         \u001b[36mif\u001b[39m (isLast) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 600 |\u001b[39m           \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\n \u001b[90m     |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 601 |\u001b[39m             \u001b[32m`❌ All ${field.strategies.length} strategies (including native fallback) failed for ${this.pageName}.${resolvedKey}.${action}():\\n`\u001b[39m \u001b[33m+\u001b[39m\n \u001b[90m 602 |\u001b[39m             errors\u001b[33m.\u001b[39mmap((e\u001b[33m,\u001b[39m idx) \u001b[33m=>\u001b[39m \u001b[32m`  ${idx + 1}. ${e}`\u001b[39m)\u001b[33m.\u001b[39mjoin(\u001b[32m\"\\n\"\u001b[39m)\n \u001b[90m 603 |\u001b[39m           )\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\pages\\BasePage.ts",
+                            "column": 17,
+                            "line": 600
+                          },
+                          "message": "Error: ❌ All 11 strategies (including native fallback) failed for AspnetCoreWizardPage.Next.click():\n  1. Native Strategy 1 [data-role=\"button\"]: locator.click: Target page, context or browser has been closed\n  2. Native Strategy 2 [role=\"Next\"]: locator.click: Target page, context or browser has been closed\n  3. Native Strategy 3 [label=\"Next\"]: locator.click: Target page, context or browser has been closed\n  4. Native Strategy 4 [exact-text=\"Next\"]: locator.click: Target page, context or browser has been closed\n  5. Native Strategy 5 [text=\"Next\"]: locator.click: Target page, context or browser has been closed\n  6. Native Strategy 6 [xpath=\"//*[@id=\"wizard-0\"]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed\n  7. Native Strategy 7 [xpath=\"//*[@id=\"wizard\"]/div[2]/div[1]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed\n  8. Native Strategy 8 [css=\"button.k-button-primary.k-focus\"]: locator.click: Target page, context or browser has been closed\n  9. Native Strategy 9 [css=\"div#wizard-0 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary\"]: locator.click: Target page, context or browser has been closed\n  10. Native Strategy 10 [css=\"div#wizard-1 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)\"]: locator.click: Target page, context or browser has been closed\n  11. Native Strategy 11 [xpath-absolute=\"/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[1]/div[2]/span[2]/button[1]\"]: locator.click: Target page, context or browser has been closed\n\n\u001b[90m   at \u001b[39m..\\pom\\pages\\BasePage.ts:600\n\n\u001b[0m \u001b[90m 598 |\u001b[39m\n \u001b[90m 599 |\u001b[39m         \u001b[36mif\u001b[39m (isLast) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 600 |\u001b[39m           \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\n \u001b[90m     |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 601 |\u001b[39m             \u001b[32m`❌ All ${field.strategies.length} strategies (including native fallback) failed for ${this.pageName}.${resolvedKey}.${action}():\\n`\u001b[39m \u001b[33m+\u001b[39m\n \u001b[90m 602 |\u001b[39m             errors\u001b[33m.\u001b[39mmap((e\u001b[33m,\u001b[39m idx) \u001b[33m=>\u001b[39m \u001b[32m`  ${idx + 1}. ${e}`\u001b[39m)\u001b[33m.\u001b[39mjoin(\u001b[32m\"\\n\"\u001b[39m)\n \u001b[90m 603 |\u001b[39m           )\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at AspnetCoreWizardPage.performAction (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\pages\\BasePage.ts:600:17)\u001b[22m\n\u001b[2m    at WizardDemoWorkflow.TestScenarioPersonalInformationStepValidationErrorsAndCorrectionLoopRuleWdPers001WdPers002WdPers003WdPers004 (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\workflows\\WizardDemoWorkflow.ts:79:7)\u001b[22m\n\u001b[2m    at C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\specs\\WizardDemo.spec.ts:40:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "🔄 [PERFORM NATIVE] No component library used. Falling back to native strategies for \"Next\".\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Starting native fallback strategies for \"Next\"...\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 1/11: Native click via data-role=\"button\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 2/11: Native click via role=\"Next\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 3/11: Native click via label=\"Next\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 4/11: Native click via exact-text=\"Next\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 5/11: Native click via text=\"Next\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 6/11: Native click via xpath=\"//*[@id=\"wizard-0\"]/div[2]/span[2]/button[1]\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 7/11: Native click via xpath=\"//*[@id=\"wizard\"]/div[2]/div[1]/div[2]/span[2]/button[1]\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 8/11: Native click via css=\"button.k-button-primary.k-focus\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 9/11: Native click via css=\"div#wizard-0 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 10/11: Native click via css=\"div#wizard-1 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)\"\n"
+                        },
+                        {
+                          "text": "🔄 [PERFORM NATIVE] Attempt 11/11: Native click via xpath-absolute=\"/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[1]/div[2]/span[2]/button[1]\"\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 1 failed for \"Next\" (data-role=\"button\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 2 failed for \"Next\" (role=\"Next\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 3 failed for \"Next\" (label=\"Next\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 4 failed for \"Next\" (exact-text=\"Next\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 5 failed for \"Next\" (text=\"Next\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 6 failed for \"Next\" (xpath=\"//*[@id=\"wizard-0\"]/div[2]/span[2]/button[1]\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 7 failed for \"Next\" (xpath=\"//*[@id=\"wizard\"]/div[2]/div[1]/div[2]/span[2]/button[1]\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 8 failed for \"Next\" (css=\"button.k-button-primary.k-focus\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 9 failed for \"Next\" (css=\"div#wizard-0 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 10 failed for \"Next\" (css=\"div#wizard-1 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)\"): locator.click: Target page, context or browser has been closed\n"
+                        },
+                        {
+                          "text": "⚠ [PERFORM NATIVE] Attempt 11 failed for \"Next\" (xpath-absolute=\"/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[1]/div[2]/span[2]/button[1]\"): locator.click: Target page, context or browser has been closed\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-11-18T09:19:41.527Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\test-results\\WizardDemo-WizardDemo-Scen-c3f2f-02-WD-PERS-003-WD-PERS-004--firefox\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\telerik_app\\src\\pom\\pages\\BasePage.ts",
+                        "column": 17,
+                        "line": 600
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "c35d597661843aa30867-634c059b8383fd5dc1ab",
+              "file": "WizardDemo.spec.ts",
+              "line": 36,
+              "column": 7
+            },
+            {
+              "title": "Scenario 4 - Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "interrupted",
+                      "duration": 1363,
+                      "error": {
+                        "message": "Error: browserContext.close: Test ended.\nBrowser logs:\n\n<launching> C:\\Users\\PJayeshNaidu\\AppData\\Local\\ms-playwright\\firefox-1495\\firefox\\firefox.exe -no-remote -wait-for-browser -foreground -profile C:\\Users\\PJAYES~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-EflunS -juggler-pipe -silent\n<launched> pid=20144\n[pid=20144][err] JavaScript warning: resource://services-settings/Utils.sys.mjs, line 116: unreachable code after return statement\n[pid=20144][out] console.warn: services.settings: Ignoring preference override of remote settings server\n[pid=20144][out] console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment\n[pid=20144][out] \n[pid=20144][out] Juggler listening to the pipe\n[pid=20144][out] console.error: \"Warning: unrecognized command line flag\" \"-foreground\"\n[pid=20144][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]",
+                        "stack": "Error: browserContext.close: Test ended.\nBrowser logs:\n\n<launching> C:\\Users\\PJayeshNaidu\\AppData\\Local\\ms-playwright\\firefox-1495\\firefox\\firefox.exe -no-remote -wait-for-browser -foreground -profile C:\\Users\\PJAYES~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-EflunS -juggler-pipe -silent\n<launched> pid=20144\n[pid=20144][err] JavaScript warning: resource://services-settings/Utils.sys.mjs, line 116: unreachable code after return statement\n[pid=20144][out] console.warn: services.settings: Ignoring preference override of remote settings server\n[pid=20144][out] console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment\n[pid=20144][out] \n[pid=20144][out] Juggler listening to the pipe\n[pid=20144][out] console.error: \"Warning: unrecognized command line flag\" \"-foreground\"\n[pid=20144][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserContext.close: Test ended.\nBrowser logs:\n\n<launching> C:\\Users\\PJayeshNaidu\\AppData\\Local\\ms-playwright\\firefox-1495\\firefox\\firefox.exe -no-remote -wait-for-browser -foreground -profile C:\\Users\\PJAYES~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-EflunS -juggler-pipe -silent\n<launched> pid=20144\n[pid=20144][err] JavaScript warning: resource://services-settings/Utils.sys.mjs, line 116: unreachable code after return statement\n[pid=20144][out] console.warn: services.settings: Ignoring preference override of remote settings server\n[pid=20144][out] console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment\n[pid=20144][out] \n[pid=20144][out] Juggler listening to the pipe\n[pid=20144][out] console.error: \"Warning: unrecognized command line flag\" \"-foreground\"\n[pid=20144][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]"
+                        },
+                        {
+                          "message": "Error: browserContext.newPage: Test ended."
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-18T09:19:51.261Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "c35d597661843aa30867-7f32bcd394167af8b270",
+              "file": "WizardDemo.spec.ts",
+              "line": 43,
+              "column": 7
+            },
+            {
+              "title": "Scenario 5 - Test Scenario: Submission error handling and retry on wizard form (Rule: WD-NAV-003, WD-VAL-001)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "c35d597661843aa30867-055f4fa3fd0cc697574a",
+              "file": "WizardDemo.spec.ts",
+              "line": 50,
+              "column": 7
+            },
+            {
+              "title": "Scenario 6 - Test Scenario: Post-submission confirmation acknowledgment requirement (Rule: WD-NAV-004, WD-CONF-002)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "c35d597661843aa30867-7cddab0312d95e860379",
+              "file": "WizardDemo.spec.ts",
+              "line": 57,
+              "column": 7
+            },
+            {
+              "title": "Scenario 7 - Test Scenario: Viewer role read-only access to wizard steps (Rule: WD-SCOPE-001, WD-UX-001)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "c35d597661843aa30867-9b8050262c20f7ca1463",
+              "file": "WizardDemo.spec.ts",
+              "line": 64,
+              "column": 7
+            },
+            {
+              "title": "Scenario 8 - Raw log coverage: AspnetCoreWizardPage",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "c35d597661843aa30867-b122481aa8a1e4ebeea4",
+              "file": "WizardDemo.spec.ts",
+              "line": 71,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-18T09:18:25.865Z",
+    "duration": 87745.32900000001,
+    "expected": 1,
+    "skipped": 5,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

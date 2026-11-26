@@ -1,0 +1,19 @@
+{
+  "chains": [
+    {
+      "name": "hardcore_plan",
+      "browser": "chromium",
+      "driver_scenario": "HardcoreCheckoutFlow_Scenario1",
+      "data_strategy": "driver_round_robin",
+      "scenarios": [
+        {
+          "name": "HardcoreCheckoutFlow_Scenario1",
+          "tag": "@HardcoreCheckoutFlow_Scenario1",
+          "newBrowser": true,
+          "role": "Hardcore"
+        }
+      ],
+      "baseUrl": "https://www.saucedemo.com"
+    }
+  ]
+}

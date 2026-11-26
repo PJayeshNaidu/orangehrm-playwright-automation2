@@ -1,0 +1,73 @@
+name: OrangeHRM Cross-Browser Automation
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Browser execution mode"
+        type: choice
+        options: [headless, headed]
+        default: headless
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  test:
+    name: OrangeHRM - ${{ matrix.browser }} (${{ github.event.inputs.mode || 'headless' }})
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        browser: [firefox, chromium]
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Determine Framework Path
+        id: env-path
+        run: |
+          $root = if (Test-Path -LiteralPath './recorded_journey_pipeline.py') { '.' } else { 'github_action_for_automation/implementation/framework' }
+          "framework_root=$root" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
+      - name: Install Dependencies and Browser
+        run: |
+          Set-Location -LiteralPath "${{ steps.env-path.outputs.framework_root }}"
+          npm.cmd ci --ignore-scripts --no-audit --no-fund
+          $env:PLAYWRIGHT_BROWSERS_PATH = Join-Path (Get-Location) 'ms-playwright'
+          "PLAYWRIGHT_BROWSERS_PATH=$env:PLAYWRIGHT_BROWSERS_PATH" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          node .\node_modules\playwright\cli.js install ${{ matrix.browser }}
+
+      - name: Execute OrangeHRM Journey Test
+        run: |
+          Set-Location -LiteralPath "${{ steps.env-path.outputs.framework_root }}"
+          $modeFlag = if ('${{ github.event.inputs.mode }}' -eq 'headed') { '' } else { '--headless' }
+          $cmd = "python .\recorded_journey_pipeline.py run --out .\orangehrm_project\bundle_OHRM_Login --browser ${{ matrix.browser }} $modeFlag --qe-home ."
+          Invoke-Expression $cmd
+
+      - name: Upload Test Reports & Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: orangehrm-report-${{ matrix.browser }}
+          path: ${{ steps.env-path.outputs.framework_root }}/orangehrm_project/bundle_OHRM_Login/reports/
+          retention-days: 7

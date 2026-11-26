@@ -1,0 +1,232 @@
+{
+  "feature": "HardcoreCheckoutFlow",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end purchase and logout with valid standard_user credentials",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_lnk_Cart2Items",
+          "fieldKey": "2"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_Remove",
+          "fieldKey": "Remove"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_Checkout",
+          "fieldKey": "Checkout"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<firstname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<lastname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code",
+          "data": "<postalcode>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepTwoHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepTwoHtmlPage_btn_Finish",
+          "fieldKey": "Finish"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_btn_OpenMenu",
+          "fieldKey": "Open Menu"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_lnk_Logout",
+          "fieldKey": "Logout"
+        }
+      ],
+      "examples": [
+        {
+          "user_name": ""
+        },
+        {
+          "password": ""
+        },
+        {
+          "firstname": ""
+        },
+        {
+          "lastname": ""
+        },
+        {
+          "postalcode": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_AUTHENTICATED I want to Logs in, purchases a product, verifies confirmation, and logs out so that Completes a full purchase flow and terminates the session successfully \u2026 having permissions Access to login, inventory, cart, checkout, order confirmation, and logout functionality",
+        "- User navigates to the login page and verifies login form visibility and title\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User navigates to the login page and verifies login form visibility and title\">>",
+        "- User is navigated to the inventory page and verifies Products label\u2014 [InventoryHtmlPage | expect_visible]",
+        "- User clicks Add to cart for Sauce Labs Bike Light\u2014 [InventoryHtmlPage | click]",
+        "- Cart page displays both Sauce Labs Backpack and Sauce Labs Bike Light\u2014 [CartHtmlPage | expect_visible]",
+        "- Cart page shows only Sauce Labs Backpack remaining\u2014 [CartHtmlPage | expect_visible]",
+        "- Checkout information page is displayed\u2014 [CheckoutStepOneHtmlPage | expect_visible]",
+        "- Checkout overview page is displayed\u2014 [CheckoutStepTwoHtmlPage | expect_visible]",
+        "- Order items list shows Sauce Labs Backpack and does not show Sauce Labs Bike Light\u2014 [CheckoutStepTwoHtmlPage | expect_visible]",
+        "- Order confirmation page is displayed\u2014 [CheckoutCompleteHtmlPage | expect_visible]",
+        "- Confirmation message Thank you for your order! is visible\u2014 [CheckoutCompleteHtmlPage | expect_visible]",
+        "- User session is terminated and the login page is shown again\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User session is terminated and the login page is shown again\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login attempt with invalid credentials shows error and allows retry",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        }
+      ],
+      "examples": [
+        {
+          "user_name": ""
+        },
+        {
+          "password": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_AUTHENTICATED I want to Attempts login with invalid credentials and retries with valid ones so that Verifies error handling and retry path for authentication \u2026 having permissions Access to login functionality and error messaging on HomePage",
+        "- User is on the login page with username and password fields visible\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the login page with username and password fields visible\">>",
+        "- Login error message is displayed and user remains on the login page\u2014 [HomePage | expect_visible]",
+        "- User is navigated to the inventory page after successful retry\u2014 [InventoryHtmlPage | expect_visible]",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

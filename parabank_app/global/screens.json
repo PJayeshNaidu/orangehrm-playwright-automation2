@@ -1,0 +1,237 @@
+{
+  "screens": [
+    {
+      "screen_name": "https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC",
+      "stable_id": "HttpsParabankParasoftComParabank_272B53",
+      "fields": {
+        "username": {
+          "selector": "div#loginPanel > form > div.login:nth-of-type(1) > input.input",
+          "label": "username",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": true,
+          "user_marked_verification": false
+        },
+        "password": {
+          "selector": "div#loginPanel > form > div.login:nth-of-type(2) > input.input",
+          "label": "password",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": true,
+          "user_marked_verification": false
+        },
+        "field": {
+          "selector": "div#loginPanel > form > div.login:nth-of-type(3) > input.button",
+          "label": "field",
+          "value": "Log In",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "input": {
+          "selector": "input#amount",
+          "label": "$",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "fromaccountid": {
+          "selector": "select#fromAccountId",
+          "label": "From account # to account #",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "dropdown",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "toaccountid": {
+          "selector": "select#toAccountId",
+          "label": "From account # to account #",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "dropdown",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        }
+      },
+      "popups": [],
+      "messages": [
+        {
+          "selector": "div#showError > p.error",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "An internal error has occurred and has been logged.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#showError > p.error",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "An internal error has occurred and has been logged.",
+          "source": "learn"
+        },
+        {
+          "selector": "p#amount.errors",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "The amount cannot be empty.",
+          "source": "learn"
+        },
+        {
+          "selector": "p#amount.errors",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Please enter a valid amount.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#showError > p.error",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "An internal error has occurred and has been logged.",
+          "source": "learn"
+        }
+      ],
+      "verification_candidates": [],
+      "screenshot_samples": [
+        "app_json_ParaBankTransferFlow_screens/step_001_nav.png",
+        "app_json_ParaBankTransferFlow_screens/step_001_dom.png",
+        "app_json_ParaBankTransferFlow_screens/step_003_load.png"
+      ]
+    },
+    {
+      "screen_name": "https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC",
+      "stable_id": "HttpsParabankParasoftComParabank_272B53",
+      "fields": {
+        "username": {
+          "selector": "div#loginPanel > form > div.login:nth-of-type(1) > input.input",
+          "label": "username",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "password": {
+          "selector": "div#loginPanel > form > div.login:nth-of-type(2) > input.input",
+          "label": "password",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "field": {
+          "selector": "div#loginPanel > form > div.login:nth-of-type(3) > input.button",
+          "label": "field",
+          "value": "Log In",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "input": {
+          "selector": "input#amount",
+          "label": "$",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "fromaccountid": {
+          "selector": "select#fromAccountId",
+          "label": "From account # to account #",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "dropdown",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "toaccountid": {
+          "selector": "select#toAccountId",
+          "label": "From account # to account #",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "dropdown",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        }
+      },
+      "popups": [],
+      "messages": [
+        {
+          "selector": "div#showError > p.error",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "An internal error has occurred and has been logged.",
+          "source": "learn"
+        },
+        {
+          "selector": "p#amount.errors",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "The amount cannot be empty.",
+          "source": "learn"
+        },
+        {
+          "selector": "p#amount.errors",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Please enter a valid amount.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#showError > p.error",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "An internal error has occurred and has been logged.",
+          "source": "learn"
+        }
+      ],
+      "verification_candidates": [],
+      "screenshot_samples": [
+        "app_json_ParaBankTransferFlow_v2_screens/step_001_nav.png",
+        "app_json_ParaBankTransferFlow_v2_screens/step_001_dom.png",
+        "app_json_ParaBankTransferFlow_v2_screens/step_003_load.png"
+      ]
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-11-17T03:50:32.057284+00:00",
+    "source_app_json": [
+      "parabank_app\\raw_logs\\app_json_ParaBankTransferFlow.json",
+      "parabank_app\\raw_logs\\app_json_ParaBankTransferFlow_v2.json"
+    ],
+    "source_ocr_files": []
+  }
+}

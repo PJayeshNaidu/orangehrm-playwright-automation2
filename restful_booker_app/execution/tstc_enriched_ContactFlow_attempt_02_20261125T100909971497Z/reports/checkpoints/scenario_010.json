@@ -1,0 +1,9 @@
+{
+  "scenario": "Admin login failure with invalid credentials (Rule: CF-ADMIN-LOGIN-001)",
+  "url": "https://automationintesting.online/admin",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

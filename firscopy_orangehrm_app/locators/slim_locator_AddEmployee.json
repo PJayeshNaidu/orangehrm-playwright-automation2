@@ -1,0 +1,840 @@
+{
+  "pages": {
+    "WebPhpPimAddEmployeePage": {
+      "controls": {
+        "WebPhpPimAddEmployeePage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpPimAddEmployeePage_txt_Firstname": {
+          "type": "TextBox",
+          "locator": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(1) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real",
+          "fieldKey": "First Name",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "First Name",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "First Name"
+            },
+            {
+              "type": "name",
+              "value": "firstName"
+            },
+            {
+              "type": "placeholder",
+              "value": "First Name"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "input.oxd-input.oxd-input--focus.orangehrm-firstname"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"firstName\"]"
+            },
+            {
+              "type": "css",
+              "value": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(1) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "WebPhpPimAddEmployeePage_txt_Middlename": {
+          "type": "TextBox",
+          "locator": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(2) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real",
+          "fieldKey": "Middle Name",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Middle Name",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Middle Name"
+            },
+            {
+              "type": "name",
+              "value": "middleName"
+            },
+            {
+              "type": "placeholder",
+              "value": "Middle Name"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "input.oxd-input.oxd-input--focus.orangehrm-middlename"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"middleName\"]"
+            },
+            {
+              "type": "css",
+              "value": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(2) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/input[1]"
+            }
+          ]
+        },
+        "WebPhpPimAddEmployeePage_txt_Lastname": {
+          "type": "TextBox",
+          "locator": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(3) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real",
+          "fieldKey": "Last Name",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Last Name",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Last Name"
+            },
+            {
+              "type": "name",
+              "value": "lastName"
+            },
+            {
+              "type": "placeholder",
+              "value": "Last Name"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[2]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "input.oxd-input.oxd-input--focus.orangehrm-lastname"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"lastName\"]"
+            },
+            {
+              "type": "css",
+              "value": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(3) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[2]/input[1]"
+            }
+          ]
+        },
+        "WebPhpPimAddEmployeePage_btn_Save": {
+          "type": "Button",
+          "locator": "div.oxd-layout-context:nth-of-type(2) > div.orangehrm-background-container > div.orangehrm-card-container > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)",
+          "status": "real",
+          "text": "Save",
+          "fieldKey": "Save",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Save",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Save"
+            },
+            {
+              "type": "exact-text",
+              "value": "Save"
+            },
+            {
+              "type": "text",
+              "value": "Save"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[2]/button[2]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "button.oxd-button--medium.oxd-button--secondary.orangehrm-left-space"
+            },
+            {
+              "type": "css",
+              "value": "div.oxd-layout-context:nth-of-type(2) > div.orangehrm-background-container > div.orangehrm-card-container > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[2]/button[2]"
+            }
+          ]
+        }
+      },
+      "nextPage": "WebPhpPimViewPersonalDetailsEmpNumberPage",
+      "transitions": [
+        {
+          "to": "WebPhpPimViewPersonalDetailsEmpNumberPage"
+        }
+      ]
+    },
+    "WebPhpPimViewEmployeeListPage": {
+      "controls": {
+        "WebPhpPimViewEmployeeListPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpPimViewEmployeeListPage_btn_Add": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Add' })",
+          "status": "real",
+          "text": "Add",
+          "fieldKey": "Add",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Add",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Add"
+            },
+            {
+              "type": "exact-text",
+              "value": "Add"
+            },
+            {
+              "type": "text",
+              "value": "Add"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/button[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "button.oxd-button--medium.oxd-button--secondary"
+            },
+            {
+              "type": "css",
+              "value": "div.oxd-layout-container:nth-of-type(2) > div.oxd-layout-context:nth-of-type(2) > div.orangehrm-background-container > div.orangehrm-paper-container:nth-of-type(2) > div.orangehrm-header-container:nth-of-type(1) > button.oxd-button.oxd-button--medium"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/button[1]"
+            }
+          ]
+        },
+        "WebPhpPimViewEmployeeListPage_txt_TypeForHints": {
+          "type": "TextBox",
+          "locator": "div.oxd-grid-item.oxd-grid-item--gutters:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > div.oxd-autocomplete-wrapper > div.oxd-autocomplete-text-input.oxd-autocomplete-text-input--focus:nth-of-type(1) > input",
+          "status": "real",
+          "fieldKey": "Type for hints...",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Type for hints...",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Type for hints..."
+            },
+            {
+              "type": "placeholder",
+              "value": "Type for hints..."
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "div.oxd-grid-item.oxd-grid-item--gutters:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > div.oxd-autocomplete-wrapper > div.oxd-autocomplete-text-input.oxd-autocomplete-text-input--focus:nth-of-type(1) > input"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/input[1]"
+            }
+          ]
+        },
+        "WebPhpPimViewEmployeeListPage_btn_Rechercher": {
+          "type": "Button",
+          "locator": "div.orangehrm-background-container > div.oxd-table-filter:nth-of-type(1) > div.oxd-table-filter-area:nth-of-type(2) > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)",
+          "status": "real",
+          "text": "Rechercher",
+          "fieldKey": "Rechercher",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Rechercher",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Rechercher"
+            },
+            {
+              "type": "exact-text",
+              "value": "Rechercher"
+            },
+            {
+              "type": "text",
+              "value": "Rechercher"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "button.oxd-button--medium.oxd-button--secondary.orangehrm-left-space"
+            },
+            {
+              "type": "css",
+              "value": "div.orangehrm-background-container > div.oxd-table-filter:nth-of-type(1) > div.oxd-table-filter-area:nth-of-type(2) > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]"
+            }
+          ]
+        },
+        "WebPhpPimViewEmployeeListPage_mnu_Dconnexion": {
+          "type": "MenuItem",
+          "locator": "getByRole('menuitem', { name: 'D\u00e9connexion' })",
+          "status": "real",
+          "text": "D\u00e9connexion",
+          "fieldKey": "D\u00e9connexion",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "D\u00e9connexion",
+              "role": "menuitem"
+            },
+            {
+              "type": "label",
+              "value": "D\u00e9connexion"
+            },
+            {
+              "type": "exact-text",
+              "value": "D\u00e9connexion"
+            },
+            {
+              "type": "text",
+              "value": "D\u00e9connexion"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/header[1]/div[1]/div[3]/ul[1]/li[1]/ul[1]/li[4]/a[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "a.oxd-userdropdown-link"
+            },
+            {
+              "type": "css",
+              "value": "div.oxd-topbar-header-userarea:nth-of-type(3) > ul > li.--active.oxd-userdropdown > ul.oxd-dropdown-menu > li:nth-of-type(4) > a.oxd-userdropdown-link"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/ul[1]/li[1]/ul[1]/li[4]/a[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "WebPhpPimAddEmployeePage",
+      "transitions": [
+        {
+          "to": "WebPhpPimAddEmployeePage"
+        },
+        {
+          "to": "WebIndexPhpPimViewemployeelistPage",
+          "via": "WebPhpPimViewEmployeeListPage_mnu_Dconnexion"
+        },
+        {
+          "to": "WebPhpLoginPage"
+        }
+      ]
+    },
+    "WebIndexPhpDashboardIndexPage": {
+      "controls": {},
+      "nextPage": null,
+      "transitions": []
+    },
+    "WebPhpDashboardPage": {
+      "controls": {
+        "WebPhpDashboardPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpDashboardPage_mnu_Logout": {
+          "type": "MenuItem",
+          "locator": "getByRole('menuitem', { name: 'Logout' })",
+          "status": "real",
+          "text": "Logout"
+        },
+        "WebPhpDashboardPage_txt_Rechercher": {
+          "type": "TextBox",
+          "locator": "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > div.oxd-main-menu.--fixed > div.oxd-main-menu-search > input.oxd-input.oxd-input--focus",
+          "status": "real",
+          "fieldKey": "Rechercher",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Rechercher",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Rechercher"
+            },
+            {
+              "type": "placeholder",
+              "value": "Rechercher"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/div[1]/div[1]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "css",
+              "value": "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > div.oxd-main-menu.--fixed > div.oxd-main-menu-search > input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/div[1]/div[1]/input[1]"
+            }
+          ]
+        },
+        "WebPhpDashboardPage_lnk_MesInfos": {
+          "type": "Link",
+          "locator": "a[href='/web/index.php/pim/viewMyDetails']",
+          "status": "real",
+          "text": "Mes Infos",
+          "fieldKey": "Mes Infos",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Mes Infos",
+              "role": "link"
+            },
+            {
+              "type": "label",
+              "value": "Mes Infos"
+            },
+            {
+              "type": "exact-text",
+              "value": "Mes Infos"
+            },
+            {
+              "type": "text",
+              "value": "Mes Infos"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[6]/a[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "a.oxd-main-menu-item"
+            },
+            {
+              "type": "css",
+              "value": "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > ul.oxd-main-menu > li.oxd-main-menu-item-wrapper:nth-of-type(6) > a.oxd-main-menu-item"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[6]/a[1]"
+            }
+          ]
+        },
+        "WebPhpDashboardPage_lnk_Pim": {
+          "type": "Link",
+          "locator": "a[href='/web/index.php/pim/viewPimModule']",
+          "status": "real",
+          "text": "PIM",
+          "fieldKey": "PIM",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "PIM",
+              "role": "link"
+            },
+            {
+              "type": "label",
+              "value": "PIM"
+            },
+            {
+              "type": "exact-text",
+              "value": "PIM"
+            },
+            {
+              "type": "text",
+              "value": "PIM"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[2]/a[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "a.oxd-main-menu-item"
+            },
+            {
+              "type": "css",
+              "value": "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > ul.oxd-main-menu > li.oxd-main-menu-item-wrapper:nth-of-type(2) > a.oxd-main-menu-item"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[2]/a[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "WebIndexPhpDashboardIndexPage",
+      "transitions": [
+        {
+          "to": "WebIndexPhpDashboardIndexPage",
+          "via": "WebPhpDashboardPage_mnu_Logout"
+        },
+        {
+          "to": "WebPhpLoginPage"
+        },
+        {
+          "to": "WebIndexPhpDashboardIndexPage",
+          "via": "WebPhpDashboardPage_lnk_MesInfos"
+        },
+        {
+          "to": "WebPhpPimViewPersonalDetailsEmpNumberPage"
+        },
+        {
+          "to": "WebIndexPhpDashboardIndexPage",
+          "via": "WebPhpDashboardPage_lnk_Pim"
+        },
+        {
+          "to": "WebPhpPimViewEmployeeListPage"
+        }
+      ]
+    },
+    "WebPhpLoginPage": {
+      "controls": {
+        "WebPhpLoginPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpLoginPage_txt_Username": {
+          "type": "TextBox",
+          "locator": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real",
+          "fieldKey": "Nom d'utilisateur",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Nom d'utilisateur",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Nom d'utilisateur"
+            },
+            {
+              "type": "name",
+              "value": "username"
+            },
+            {
+              "type": "placeholder",
+              "value": "Nom d'utilisateur"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[1]/div[1]/div[2]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"username\"]"
+            },
+            {
+              "type": "css",
+              "value": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[1]/div[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "WebPhpLoginPage_txt_Password": {
+          "type": "TextBox",
+          "locator": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real",
+          "fieldKey": "Mot de passe",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Mot de passe",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Mot de passe"
+            },
+            {
+              "type": "name",
+              "value": "password"
+            },
+            {
+              "type": "placeholder",
+              "value": "Mot de passe"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[2]/div[1]/div[2]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"password\"]"
+            },
+            {
+              "type": "css",
+              "value": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[2]/div[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "WebPhpLoginPage_btn_Login": {
+          "type": "Button",
+          "locator": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium",
+          "status": "real",
+          "text": "Login",
+          "fieldKey": "Connexion",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Connexion",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Connexion"
+            },
+            {
+              "type": "exact-text",
+              "value": "Connexion"
+            },
+            {
+              "type": "text",
+              "value": "Connexion"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "button.oxd-button--medium.oxd-button--main.orangehrm-login-button"
+            },
+            {
+              "type": "css",
+              "value": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]"
+            }
+          ]
+        },
+        "WebPhpLoginPage_btn_Connexion": {
+          "type": "Button",
+          "locator": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium",
+          "status": "real",
+          "text": "Connexion"
+        }
+      },
+      "nextPage": "WebPhpDashboardPage",
+      "transitions": [
+        {
+          "to": "WebPhpDashboardPage"
+        }
+      ]
+    },
+    "WebIndexPhpPimViewemployeelistPage": {
+      "controls": {},
+      "nextPage": null,
+      "transitions": []
+    },
+    "WebPhpPimViewPersonalDetailsEmpNumberPage": {
+      "controls": {
+        "WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_Dashboard": {
+          "type": "Link",
+          "locator": "a[href='/web/index.php/dashboard/index']",
+          "status": "real",
+          "text": "Dashboard",
+          "fieldKey": "Dashboard",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Dashboard",
+              "role": "link"
+            },
+            {
+              "type": "label",
+              "value": "Dashboard"
+            },
+            {
+              "type": "exact-text",
+              "value": "Dashboard"
+            },
+            {
+              "type": "text",
+              "value": "Dashboard"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[8]/a[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "a.oxd-main-menu-item"
+            },
+            {
+              "type": "css",
+              "value": "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > ul.oxd-main-menu > li.oxd-main-menu-item-wrapper:nth-of-type(8) > a.oxd-main-menu-item"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[8]/a[1]"
+            }
+          ]
+        },
+        "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_EmployeeList": {
+          "type": "Link",
+          "locator": "a[href='#']",
+          "status": "real",
+          "text": "Employee List",
+          "fieldKey": "Employee List",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Employee List",
+              "role": "link"
+            },
+            {
+              "type": "label",
+              "value": "Employee List"
+            },
+            {
+              "type": "exact-text",
+              "value": "Employee List"
+            },
+            {
+              "type": "text",
+              "value": "Employee List"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/header[1]/div[2]/nav[1]/ul[1]/li[2]/a[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "a.oxd-topbar-body-nav-tab-item"
+            },
+            {
+              "type": "css",
+              "value": "header.oxd-topbar > div.oxd-topbar-body:nth-of-type(2) > nav.oxd-topbar-body-nav > ul > li.oxd-topbar-body-nav-tab.--visited:nth-of-type(2) > a.oxd-topbar-body-nav-tab-item"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[2]/nav[1]/ul[1]/li[2]/a[1]"
+            }
+          ]
+        },
+        "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_WebIndexPhpPimViewemployeelist": {
+          "type": "Link",
+          "locator": "a[href='/web/index.php/pim/viewEmployeeList']",
+          "status": "inferred"
+        }
+      },
+      "nextPage": "WebIndexPhpPimViewpersonaldetailsEmpnumberPage",
+      "transitions": [
+        {
+          "to": "WebIndexPhpPimViewpersonaldetailsEmpnumberPage",
+          "via": "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_Dashboard"
+        },
+        {
+          "to": "WebPhpDashboardPage"
+        },
+        {
+          "to": "WebIndexPhpPimViewpersonaldetailsEmpnumberPage",
+          "via": "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_EmployeeList"
+        },
+        {
+          "to": "WebPhpPimViewEmployeeListPage",
+          "via": "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_WebIndexPhpPimViewemployeelist"
+        },
+        {
+          "to": "WebPhpPimViewEmployeeListPage"
+        }
+      ]
+    },
+    "WebIndexPhpPimViewpersonaldetailsEmpnumberPage": {
+      "controls": {},
+      "nextPage": null,
+      "transitions": []
+    }
+  }
+}

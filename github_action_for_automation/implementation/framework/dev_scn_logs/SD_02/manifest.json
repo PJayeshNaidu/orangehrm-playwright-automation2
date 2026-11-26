@@ -1,0 +1,45 @@
+{
+  "fixture_kind": "public_saucedemo",
+  "synthetic": false,
+  "target_url": "https://www.saucedemo.com/",
+  "environment": "dev",
+  "scenario": "SD_02",
+  "origin": "Hand-authored public-demo smoke tests; not a captured browser recording",
+  "selected_inputs": {
+    "test_case": {
+      "path": "inputs/test_case.json",
+      "sha256": "eb73840f473cba680f226634e81c4f020599436ca3e9b0716e30b52be346bf07"
+    }
+  },
+  "generated_feature": "generated/features/recorded_journey.feature",
+  "refined_feature": "refined/features/recorded_journey.feature",
+  "stage_status": {
+    "inputs": "hand_authored",
+    "generated": "authored_baseline",
+    "refined": "public_demo_fixture",
+    "execution": "public_demo_executed"
+  },
+  "latest_demo_run": {
+    "id": "saucedemo-cross-browser",
+    "scope": "public_saucedemo_fixture",
+    "production_review_approved": false,
+    "jobs": [
+      {
+        "id": "dev-SD_02-chromium-headless",
+        "browser": "chromium",
+        "mode": "headless",
+        "status": "passed",
+        "exit_code": 0,
+        "attempt_path": "execution/saucedemo-cross-browser-chromium-headless"
+      },
+      {
+        "id": "dev-SD_02-firefox-headless",
+        "browser": "firefox",
+        "mode": "headless",
+        "status": "passed",
+        "exit_code": 0,
+        "attempt_path": "execution/saucedemo-cross-browser-firefox-headless"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+You are a test automation generator.
+Produce a STRICT JSON (and ONLY JSON) with keys: feature, scenarios[].
+Each scenario has: name, steps[], examples[].
+Each step has: given_when_then (Given|When|Then|And), action, control, data (optional).
+Use ONLY control aliases present in the provided locator map. Do not invent aliases.
+
+Rules:
+- Return ONLY JSON (no code fences, no commentary).
+- Include multiple scenarios where possible: primary happy path, at least one alternate path (e.g., different navigation or data variations), and one validation/negative case.
+- Do NOT include escaped newline sequences like `\\n` in any string fields; use plain text.
+
+Use Case:
+{{ usecase }}
+
+User Story:
+{{ userstory }}
+
+Locator Map JSON:
+{{ locator_json }}
+
+Component Library JSON:
+{{ component_json }}

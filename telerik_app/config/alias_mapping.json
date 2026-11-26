@@ -1,0 +1,17 @@
+{
+  "aspnet-core/wizard": "lnk_AspnetCoreWizard",
+  "next": "ctrl_Next",
+  "personaldetails.fullname": "txt_PersonaldetailsFullname",
+  "personaldetails.country": "txt_PersonaldetailsCountry",
+  "france": "ctrl_France",
+  "gender:": "ctrl_Gender",
+  "personaldetails.about": "txt_PersonaldetailsAbout",
+  "paymentdetails.cardnumber": "txt_PaymentdetailsCardnumber",
+  "paymentdetails.csvnumber": "txt_PaymentdetailsCsvnumber",
+  "paymentdetails.expirationdate": "txt_PaymentdetailsExpirationdate",
+  "paymentdetails.cardholdername": "txt_PaymentdetailsCardholdername",
+  "done": "ctrl_Done",
+  "paymentdetails.paymenttype": "ctrl_PaymentdetailsPaymenttype",
+  "ok": "ctrl_Ok",
+  "germany": "ctrl_Germany"
+}

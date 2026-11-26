@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "app": "UNKNOWN_APP",
+    "updatedAt": "2025-11-25T06:00:25.894385Z",
+    "updatedBy": "system",
+    "lastScan": {
+      "inputDir": "C:\\mss-qe-scripts-generator-workflow\\sample_app\\locators",
+      "stepdefsDir": "C:\\mss-qe-scripts-generator-workflow\\steps",
+      "pomDir": "C:\\mss-qe-scripts-generator-workflow\\pom",
+      "utilsDir": "C:\\mss-qe-scripts-generator-workflow\\utils",
+      "featuresDir": "C:\\mss-qe-scripts-generator-workflow\\features",
+      "fixtures": "C:\\mss-qe-scripts-generator-workflow\\testdata",
+      "componentsDir": "C:\\mss-qe-scripts-generator-workflow\\components",
+      "uiComponentsDir": "C:\\mss-qe-scripts-generator-workflow\\ui_components"
+    }
+  },
+  "components": {
+    "ui": {}
+  },
+  "conventions": {
+    "naming": {
+      "ui": "camelCase",
+      "workflow": "PascalCase",
+      "stepDef": "snake_case",
+      "pom": "PascalCase"
+    },
+    "folderStructure": {
+      "pages": "pages/",
+      "workflows": "workflows/",
+      "components": "components/",
+      "fixtures": "fixtures/"
+    },
+    "stepDefinitions": {
+      "patterns": []
+    },
+    "utils": {
+      "functions": []
+    }
+  },
+  "libraries": {
+    "steps": [],
+    "poms": [],
+    "components": [],
+    "ui_components": [],
+    "fixtures": [],
+    "utils": [],
+    "helpers": []
+  }
+}

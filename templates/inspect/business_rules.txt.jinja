@@ -1,0 +1,20 @@
+# Business Rules
+
+{%- if feature_name %}
+Feature: {{ feature_name }}
+
+{%- endif %}
+{%- if rules and rules|length > 0 %}
+{%- for r in rules %}
+{{ loop.index }}. {%- if r.id %}[{{ r.id }}] {% endif -%}{{ r.description if r.description else r }}
+{%- if r.validation %}
+   - Validation: {{ r.validation }}
+{%- endif %}
+{%- if r.impact %}
+   - Impact: {{ r.impact }}
+{%- endif %}
+
+{%- endfor %}
+{%- else %}
+_No rules available._
+{%- endif %}

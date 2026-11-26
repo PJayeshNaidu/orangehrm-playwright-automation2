@@ -1,0 +1,146 @@
+{
+  "Button": [
+    {
+      "gherkin": "I click on the button {string}",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Button.ts",
+      "action": "click"
+    },
+    {
+      "gherkin": "I click on the exact button {string}",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Button.ts",
+      "action": "clickExact"
+    },
+    {
+      "gherkin": "I click on the first button {string}",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Button.ts",
+      "action": "clickFirst"
+    },
+    {
+      "gherkin": "I click on the last button {string}",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Button.ts",
+      "action": "clickLast"
+    },
+    {
+      "gherkin": "I hover on the button {string}",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Button.ts",
+      "action": "hover"
+    },
+    {
+      "gherkin": "the button {string} should be visible",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Button.ts",
+      "action": "isVisible"
+    },
+    {
+      "gherkin": "the button {string} should be disabled",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Button.ts",
+      "action": "isDisabled"
+    }
+  ],
+  "Card": [
+    {
+      "gherkin": "I click the card {string}",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Card.ts",
+      "action": "click"
+    },
+    {
+      "gherkin": "the card {string} should be visible",
+      "parameters": [
+        "identifier"
+      ],
+      "file": "components\\Card.ts",
+      "action": "visible"
+    }
+  ],
+  "Dropdown": [
+    {
+      "gherkin": "I select {string} from {string}",
+      "parameters": [
+        "option",
+        "identifier"
+      ],
+      "file": "components\\Dropdown.ts",
+      "action": "select"
+    },
+    {
+      "gherkin": "the dropdown {string} should have value {string}",
+      "parameters": [
+        "identifier",
+        "value"
+      ],
+      "file": "components\\Dropdown.ts",
+      "action": "verifySelected"
+    }
+  ],
+  "Input": [
+    {
+      "gherkin": "I enter in {string} the value {string}",
+      "parameters": [
+        "field",
+        "value"
+      ],
+      "file": "components\\Input.ts",
+      "action": "fill"
+    },
+    {
+      "gherkin": "I clear the input {string}",
+      "parameters": [
+        "field"
+      ],
+      "file": "components\\Input.ts",
+      "action": "clear"
+    },
+    {
+      "gherkin": "the input {string} should contain {string}",
+      "parameters": [
+        "field",
+        "value"
+      ],
+      "file": "components\\Input.ts",
+      "action": "verify"
+    }
+  ],
+  "Table": [
+    {
+      "gherkin": "I verify row with text {string} exists in table {string}",
+      "parameters": [
+        "text",
+        "tableName"
+      ],
+      "file": "components\\Table.ts",
+      "action": "verifyRow"
+    },
+    {
+      "gherkin": "I click table cell with text {string} in table {string}",
+      "parameters": [
+        "text",
+        "tableName"
+      ],
+      "file": "components\\Table.ts",
+      "action": "clickCell"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "feature": "LoginAndDashboard",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end login to dashboard and logout (Rule: BR-NAV-001, BR-NAV-003)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<Admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<admin123>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpDashboardPage",
+          "action": "visible",
+          "control": "WebPhpDashboardPage_ctrl_auto",
+          "fieldKey": "WebPhpDashboardPage_ctrl_auto",
+          "success_indicator": "- System loads dashboard content including the search field and user profile dropdown\u2014 [WebPhpDashboardPage | expect_visible | WebPhpDashboardPage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpDashboardPage",
+          "action": "click",
+          "control": "WebPhpDashboardPage_mnu_Logout",
+          "fieldKey": "Logout"
+        }
+      ],
+      "examples": [
+        {
+          "Admin": ""
+        },
+        {
+          "admin123": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Logs in with valid credentials, views the dashboard, and logs out so that Verifies full authenticated navigation from login to dashboard and back to login after logout \u2026 having permissions Requires ability to authenticate, view dashboard in read-only mode, access user profile dropdown, and invoke logout",
+        "- User navigates to the login page at \"/web/index.php/auth/login\"\u2014 [WebPhpLoginPage | navigate | data: /web/index.php/auth/login]",
+        "- User views the login form on the login page\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User views the login form on the login page\">>",
+        "- User verifies the \"Username\" field is visible on the login page\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_txt_Username]",
+        "- User verifies the \"Password\" field is visible on the login page\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_txt_Password]",
+        "- User verifies the \"Login\" button is visible on the login page\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_btn_Login]",
+        "- System validates the submitted credentials and establishes an authenticated session\u2014 [WebPhpLoginPage | assert_text]",
+        "- System redirects the user to the dashboard page at \"/web/index.php/dashboard/index\" after successful login\u2014 [WebPhpDashboardPage | navigate | data: /web/index.php/dashboard/index]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System loads dashboard content including the search field and user profile dropdown\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User views the dashboard page content\">>",
+        "[SKIP_PLACEHOLDER_CONTROL] - User opens the user profile dropdown from the top navigation header\u2014 [WebPhpDashboardPage | click | WebPhpDashboardPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User opens the user profile dropdown from the top navigation header\">>",
+        "- System processes logout and redirects the user back to the login page at \"/web/index.php/auth/login\"\u2014 [WebPhpLoginPage | navigate | data: /web/index.php/auth/login]",
+        "- System logs the login attempt, successful login, and logout action with actor and timestamps\u2014 [WebPhpLoginPage | assert_text]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login page form elements and required inputs (Rule: BR-INPUT-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<Admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<admin123>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Login"
+        }
+      ],
+      "examples": [
+        {
+          "Admin": ""
+        },
+        {
+          "admin123": ""
+        }
+      ],
+      "notes": [
+        "As a USER I want to Verifies login form elements and submits with valid inputs so that Ensures login form fields and controls are present and accept valid input before authentication \u2026 having permissions Requires ability to view login page and submit login form",
+        "- User navigates to the login page at \"/web/index.php/auth/login\"\u2014 [WebPhpLoginPage | navigate | data: /web/index.php/auth/login]",
+        "- User verifies the presence of the hidden \"token\" field on the login form\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the presence of the hidden \"token\" field on the login form\">>",
+        "- User verifies the \"Username\" and \"Password\" fields and the \"Login\" button are present\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the \"Username\" and \"Password\" fields and the \"Login\" button are present\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login with missing username shows error (Rule: BR-ERROR-001, BR-INPUT-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Username"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<admin123>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpLoginPage",
+          "action": "visible",
+          "control": "WebPhpLoginPage_ctrl_auto",
+          "fieldKey": "WebPhpLoginPage_ctrl_auto",
+          "success_indicator": "- System displays an error indicating that the username is required\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "admin123": ""
+        }
+      ],
+      "notes": [
+        "As a USER I want to Attempts login without entering a username so that Verifies that missing username prevents authentication and shows an actionable error \u2026 having permissions Requires ability to view login page and submit login form",
+        "- User is on the login page at \"/web/index.php/auth/login\"\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the login page at \"/web/index.php/auth/login\"\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System displays an error indicating that the username is required\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login with missing password shows error (Rule: BR-ERROR-001, BR-INPUT-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<Admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Password"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpLoginPage",
+          "action": "visible",
+          "control": "WebPhpLoginPage_ctrl_auto",
+          "fieldKey": "WebPhpLoginPage_ctrl_auto",
+          "success_indicator": "- System displays an error indicating that the password is required\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "Admin": ""
+        }
+      ],
+      "notes": [
+        "As a USER I want to Attempts login without entering a password so that Verifies that missing password prevents authentication and shows an actionable error \u2026 having permissions Requires ability to view login page and submit login form",
+        "- User is on the login page at \"/web/index.php/auth/login\"\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the login page at \"/web/index.php/auth/login\"\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System displays an error indicating that the password is required\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login with invalid credentials shows authentication error (Rule: BR-ERROR-001, BR-AUTH-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<Admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<admin123>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpLoginPage",
+          "action": "visible",
+          "control": "WebPhpLoginPage_ctrl_auto",
+          "fieldKey": "WebPhpLoginPage_ctrl_auto",
+          "success_indicator": "- System displays an error indicating that the credentials are invalid\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "Admin": ""
+        },
+        {
+          "admin123": ""
+        }
+      ],
+      "notes": [
+        "As a USER I want to Attempts login with syntactically valid but incorrect credentials so that Ensures invalid credentials do not grant access and show a clear error message \u2026 having permissions Requires ability to view login page and submit login form",
+        "- User is on the login page at \"/web/index.php/auth/login\"\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the login page at \"/web/index.php/auth/login\"\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System displays an error indicating that the credentials are invalid\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login blocked when hidden token is invalid or missing (Rule: BR-INPUT-002)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<Admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<admin123>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpLoginPage",
+          "action": "visible",
+          "control": "WebPhpLoginPage_ctrl_auto",
+          "fieldKey": "WebPhpLoginPage_ctrl_auto",
+          "success_indicator": "- System displays an error indicating that the login request could not be processed and the user should retry\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "Admin": ""
+        },
+        {
+          "admin123": ""
+        }
+      ],
+      "notes": [
+        "As a USER I want to Attempts login when the hidden token is invalid or absent so that Verifies that token validation prevents login and shows an appropriate error \u2026 having permissions Requires ability to view login page and submit login form",
+        "- User is on the login page at \"/web/index.php/auth/login\" with an invalid or missing hidden token\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the login page at \"/web/index.php/auth/login\" with an invalid or missing hidden token\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System displays an error indicating that the login request could not be processed and the user should retry\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Dashboard access requires valid authenticated session (Rule: BR-AUTH-001, BR-NAV-002)",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Attempts to access the dashboard directly without a valid session so that Ensures unauthenticated access to the dashboard is blocked and redirected to login \u2026 having permissions Requires ability to navigate to dashboard URL; no authenticated session present",
+        "- User has no active authenticated session\u2014 [WebPhpLoginPage | assert_text]",
+        "- User navigates directly to the dashboard URL \"/web/index.php/dashboard/index\"\u2014 [WebPhpDashboardPage | navigate | data: /web/index.php/dashboard/index]",
+        "- System denies access and redirects the user to the login page at \"/web/index.php/auth/login\"\u2014 [WebPhpLoginPage | navigate | data: /web/index.php/auth/login]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Dashboard renders correctly after successful login (Rule: BR-DASH-001)",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Logs in successfully and inspects dashboard controls so that Verifies dashboard page loads with primary controls after authentication \u2026 having permissions Requires valid authenticated session and access to dashboard in read-only mode",
+        "- User has successfully logged in and is redirected to \"/web/index.php/dashboard/index\"\u2014 [WebPhpDashboardPage | expect_visible | WebPhpDashboardPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User has successfully logged in and is redirected to \"/web/index.php/dashboard/index\"\">>",
+        "- User verifies that the dashboard search field is visible\u2014 [WebPhpDashboardPage | expect_visible | WebPhpDashboardPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies that the dashboard search field is visible\">>",
+        "- User verifies that the user profile dropdown is visible in the top navigation header\u2014 [WebPhpDashboardPage | expect_visible | WebPhpDashboardPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies that the user profile dropdown is visible in the top navigation header\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Logout from dashboard terminates session and redirects to login (Rule: BR-NAV-003, BR-SESSION-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpDashboardPage",
+          "action": "click",
+          "control": "WebPhpDashboardPage_mnu_Logout",
+          "fieldKey": "Logout"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Uses the user profile dropdown to log out from the dashboard so that Ensures logout invalidates the session and returns the user to the login page \u2026 having permissions Requires active authenticated session and access to dashboard and logout functionality",
+        "- User is on the dashboard page at \"/web/index.php/dashboard/index\" with an active session\u2014 [WebPhpDashboardPage | expect_visible | WebPhpDashboardPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the dashboard page at \"/web/index.php/dashboard/index\" with an active session\">>",
+        "[SKIP_PLACEHOLDER_CONTROL] - User opens the user profile dropdown in the top navigation header\u2014 [WebPhpDashboardPage | click | WebPhpDashboardPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User opens the user profile dropdown in the top navigation header\">>",
+        "- System redirects the user to the login page at \"/web/index.php/auth/login\" after logout\u2014 [WebPhpLoginPage | navigate | data: /web/index.php/auth/login]",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+Generate a comprehensive application flow (Mermaid only) for the feature: {feature_name}
+
+Navigation Locators (UI Elements):
+{navigation_data}
+
+Functional Context (may include a steps flow extracted from browser recording with page transitions, user actions, form fields, API calls, dialogs, and verifications):
+{functional_context}
+
+Output:
+- Only a Mermaid flowchart (no additional text) using proper Mermaid flowchart syntax
+- Use flowchart TD (top-to-bottom) or graph TD
+- User actions in rounded boxes
+- System processes in rectangular boxes
+- Decision points in diamond shapes: {{Decision?}}
+- Label arrows when useful
+- Clear Start and End nodes
+- Do not include URLs; keep the diagram clean
+- When the context includes a steps-flow from a browser recording, use the page transitions, clicks, form submissions, and navigations to build an accurate flow
+- Include error/failure paths if dialogs or error messages appear in the context
+
+Scope constraints:
+- Strictly focus on this feature only: {feature_name}
+- Ignore any unrelated endpoints/pages in the context
+- Do not introduce flows not explicitly tied to this feature (e.g., do not include Transfer Funds unless explicitly part of {feature_name})
+- CRITICAL: Do NOT use double quotes (") or curly braces inside ANY node label — they break the Mermaid parser.
+  - WRONG: E(Click "Login")   — this causes a parse error
+  - RIGHT: E(Click Login)     — no quotes
+  - RIGHT: E[Form submit via Login]  — no quotes
+  - WRONG: H{{Dialog: "Invalid username or password"}}  — quotes inside diamond
+  - RIGHT: H{{Invalid username or password?}}  — no quotes
+  - Use single quotes or remove quotes entirely. Replace curly-brace placeholders with colon syntax (e.g., /loans/:loanId).
+- CRITICAL: Do NOT use URL paths like /dashboard or / as bare node labels — the leading slash breaks Mermaid syntax.
+  - WRONG: G(/dashboard)  — the /d triggers Mermaid trapezoid parsing
+  - WRONG: S[/]           — / alone is invalid
+  - RIGHT: G[Dashboard Page]  — use a descriptive name instead
+  - RIGHT: S[Login Page]      — describe what the page is
+- CRITICAL: Do NOT use `end` or `END` as a node identifier — `end` is a reserved Mermaid keyword (case-insensitive; closes `subgraph` blocks), and using it as a node id makes the parser treat the edge as a subgraph terminator and break.
+  - WRONG: END([End])   ...   A10 --> END        — Mermaid sees `END` and aborts parsing
+  - RIGHT: ENDNODE([End])  ... A10 --> ENDNODE   — display text is still "End"
+  - RIGHT: STOP([End])     ... A10 --> STOP
+  - The same applies to any case variant: `end`, `End`, `END` — none of them are safe as a node id.
+
+Focus on creating an accurate, detailed diagram that captures the complete user journey and system interactions for this feature.
+

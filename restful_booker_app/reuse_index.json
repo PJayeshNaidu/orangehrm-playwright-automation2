@@ -1,0 +1,66 @@
+{
+  "steps": [],
+  "poms": [],
+  "ui_components": [],
+  "utils": [],
+  "locators": {
+    "AdminRoomsPage_ctrl_auto": "",
+    "AdminRoomsPage_btn_Logout": "getByRole('button', { name: 'Logout' })",
+    "HomePage_ctrl_auto": "",
+    "HomePage_txt_Name": "input#name",
+    "HomePage_txt_Email": "input#email",
+    "HomePage_txt_Phone": "input#phone",
+    "HomePage_txt_Subject": "input#subject",
+    "HomePage_txt_Description": "textarea#description",
+    "HomePage_btn_Submit": "getByRole('button', { name: 'Submit' })",
+    "HomePage_lnk_AdminPanel": "a[href='/admin']",
+    "AdminPage_ctrl_auto": "",
+    "AdminPage_txt_Username": "input#username",
+    "AdminPage_txt_Password": "input#password",
+    "AdminPage_btn_Login": "button#doLogin"
+  },
+  "reverse": {
+    "adminroomspagectrlauto": [
+      "alias:AdminRoomsPage_ctrl_auto"
+    ],
+    "adminroomspagebtnlogout": [
+      "alias:AdminRoomsPage_btn_Logout"
+    ],
+    "homepagectrlauto": [
+      "alias:HomePage_ctrl_auto"
+    ],
+    "homepagetxtname": [
+      "alias:HomePage_txt_Name"
+    ],
+    "homepagetxtemail": [
+      "alias:HomePage_txt_Email"
+    ],
+    "homepagetxtphone": [
+      "alias:HomePage_txt_Phone"
+    ],
+    "homepagetxtsubject": [
+      "alias:HomePage_txt_Subject"
+    ],
+    "homepagetxtdescription": [
+      "alias:HomePage_txt_Description"
+    ],
+    "homepagebtnsubmit": [
+      "alias:HomePage_btn_Submit"
+    ],
+    "homepagelnkadminpanel": [
+      "alias:HomePage_lnk_AdminPanel"
+    ],
+    "adminpagectrlauto": [
+      "alias:AdminPage_ctrl_auto"
+    ],
+    "adminpagetxtusername": [
+      "alias:AdminPage_txt_Username"
+    ],
+    "adminpagetxtpassword": [
+      "alias:AdminPage_txt_Password"
+    ],
+    "adminpagebtnlogin": [
+      "alias:AdminPage_btn_Login"
+    ]
+  }
+}

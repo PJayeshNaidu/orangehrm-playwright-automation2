@@ -1,0 +1,280 @@
+{
+  "pages": {
+    "HomePage": {
+      "controls": {
+        "HomePage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "HomePage_txt_UserName": {
+          "type": "TextBox",
+          "locator": "input#user-name",
+          "status": "real"
+        },
+        "HomePage_txt_Password": {
+          "type": "TextBox",
+          "locator": "input#password",
+          "status": "real"
+        },
+        "HomePage_btn_Login": {
+          "type": "Button",
+          "locator": "button#login-button",
+          "status": "real",
+          "text": "Login"
+        },
+        "HomePage_btn_Submit": {
+          "type": "Button",
+          "locator": "input#login-button",
+          "status": "real"
+        },
+        "HomePage_lnk_SignUp": {
+          "type": "Link",
+          "locator": "a[href='/sign-up']",
+          "status": "inferred"
+        },
+        "HomePage_lnk_CheckoutCompleteHtml": {
+          "type": "Link",
+          "locator": "a[href='/checkout-complete.html']",
+          "status": "inferred"
+        }
+      },
+      "nextPage": "InventoryHtmlPage",
+      "waitFor": "HomePage_btn_Login",
+      "transitions": [
+        {
+          "to": "InventoryHtmlPage"
+        },
+        {
+          "to": "SignUpPage",
+          "via": "HomePage_lnk_SignUp"
+        },
+        {
+          "to": "SignUpPage"
+        },
+        {
+          "to": "CheckoutCompleteHtmlPage",
+          "via": "HomePage_lnk_CheckoutCompleteHtml"
+        },
+        {
+          "to": "CheckoutCompleteHtmlPage"
+        }
+      ]
+    },
+    "InventoryHtmlPage": {
+      "controls": {
+        "InventoryHtmlPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "InventoryHtmlPage_btn_AddToCart": {
+          "type": "Button",
+          "locator": "button#add-to-cart-sauce-labs-backpack",
+          "status": "real",
+          "text": "Add to cart"
+        },
+        "InventoryHtmlPage_lnk_Cart1Items": {
+          "type": "Link",
+          "locator": "button#Cart, 1 items",
+          "status": "real",
+          "text": "1"
+        },
+        "InventoryHtmlPage_lnk_Cart2Items": {
+          "type": "Link",
+          "locator": "button#Cart, 2 items",
+          "status": "real",
+          "text": "2"
+        },
+        "InventoryHtmlPage_lnk_Cart3Items": {
+          "type": "Link",
+          "locator": "button#Cart, 3 items",
+          "status": "real",
+          "text": "3"
+        },
+        "InventoryHtmlPage_lnk_Cart4Items": {
+          "type": "Link",
+          "locator": "button#Cart, 4 items",
+          "status": "real",
+          "text": "4"
+        },
+        "InventoryHtmlPage_btn_Remove": {
+          "type": "Button",
+          "locator": "button#remove-sauce-labs-backpack",
+          "status": "real",
+          "text": "Remove"
+        }
+      },
+      "nextPage": "CartHtmlPage",
+      "waitFor": "InventoryHtmlPage_btn_AddToCart",
+      "transitions": [
+        {
+          "to": "CartHtmlPage"
+        }
+      ]
+    },
+    "CartHtmlPage": {
+      "controls": {
+        "CartHtmlPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "CartHtmlPage_btn_Checkout": {
+          "type": "Button",
+          "locator": "button#checkout",
+          "status": "real",
+          "text": "Checkout"
+        },
+        "CartHtmlPage_btn_Remove": {
+          "type": "Button",
+          "locator": "button#remove-sauce-labs-bike-light",
+          "status": "real",
+          "text": "Remove"
+        },
+        "CartHtmlPage_btn_ContinueShopping": {
+          "type": "Button",
+          "locator": "button#continue-shopping",
+          "status": "real",
+          "text": "Continue Shopping"
+        }
+      },
+      "nextPage": "CheckoutStepOneHtmlPage",
+      "waitFor": "CartHtmlPage_btn_Checkout",
+      "transitions": [
+        {
+          "to": "CheckoutStepOneHtmlPage"
+        },
+        {
+          "to": "InventoryHtmlPage"
+        }
+      ]
+    },
+    "CheckoutStepOneHtmlPage": {
+      "controls": {
+        "CheckoutStepOneHtmlPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "CheckoutStepOneHtmlPage_txt_Firstname": {
+          "type": "TextBox",
+          "locator": "input#first-name",
+          "status": "real"
+        },
+        "CheckoutStepOneHtmlPage_txt_Lastname": {
+          "type": "TextBox",
+          "locator": "input#last-name",
+          "status": "real"
+        },
+        "CheckoutStepOneHtmlPage_txt_Postalcode": {
+          "type": "TextBox",
+          "locator": "input#postal-code",
+          "status": "real"
+        },
+        "CheckoutStepOneHtmlPage_btn_Continue": {
+          "type": "Button",
+          "locator": "button#continue",
+          "status": "real",
+          "text": "Continue"
+        },
+        "CheckoutStepOneHtmlPage_btn_Submit": {
+          "type": "Button",
+          "locator": "input#continue",
+          "status": "real"
+        }
+      },
+      "nextPage": "CheckoutStepTwoHtmlPage",
+      "waitFor": "CheckoutStepOneHtmlPage_btn_Continue",
+      "transitions": [
+        {
+          "to": "CheckoutStepTwoHtmlPage"
+        }
+      ]
+    },
+    "CheckoutStepTwoHtmlPage": {
+      "controls": {
+        "CheckoutStepTwoHtmlPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "CheckoutStepTwoHtmlPage_btn_Finish": {
+          "type": "Button",
+          "locator": "button#finish",
+          "status": "real",
+          "text": "Finish"
+        }
+      },
+      "nextPage": "CheckoutCompleteHtmlPage",
+      "waitFor": "CheckoutStepTwoHtmlPage_btn_Finish",
+      "transitions": [
+        {
+          "to": "CheckoutCompleteHtmlPage"
+        }
+      ]
+    },
+    "CheckoutCompleteHtmlPage": {
+      "controls": {
+        "CheckoutCompleteHtmlPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "CheckoutCompleteHtmlPage_btn_OpenMenu": {
+          "type": "Button",
+          "locator": "button#react-burger-menu-btn",
+          "status": "real",
+          "text": "Open Menu"
+        },
+        "CheckoutCompleteHtmlPage_lnk_Logout": {
+          "type": "Link",
+          "locator": "button#logout_sidebar_link",
+          "status": "real",
+          "text": "Logout"
+        },
+        "CheckoutCompleteHtmlPage_lnk_About": {
+          "type": "Link",
+          "locator": "a[href='https://saucelabs.com/']",
+          "status": "real",
+          "text": "About"
+        }
+      },
+      "nextPage": "HomePage",
+      "waitFor": "CheckoutCompleteHtmlPage_btn_OpenMenu",
+      "transitions": [
+        {
+          "to": "HomePage",
+          "via": "CheckoutCompleteHtmlPage_lnk_Logout"
+        },
+        {
+          "to": "HomePage"
+        }
+      ]
+    },
+    "SignUpPage": {
+      "controls": {
+        "SignUpPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "SignUpPage_lnk_": {
+          "type": "Link",
+          "locator": "a[href='/']",
+          "status": "inferred"
+        }
+      },
+      "nextPage": "HomePage",
+      "transitions": [
+        {
+          "to": "HomePage",
+          "via": "SignUpPage_lnk_"
+        },
+        {
+          "to": "HomePage"
+        }
+      ]
+    }
+  }
+}

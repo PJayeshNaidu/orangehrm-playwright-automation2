@@ -1,0 +1,1446 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "contactus;end-to-end-authenticated-contact-inquiry-and-admin-rooms-access-(rule:-br-auth-01,-br-session-01,-br-form-06,-br-admin-01)",
+        "keyword": "Scenario Outline",
+        "line": 27,
+        "name": "End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 8066506699
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 970799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 198947099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I fill \"Jane Doe\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 291518499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I fill \"jane.doe@example.com\" into \"Email\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 231563299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I fill \"012345678901\" into \"Phone\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 179274099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I fill \"Booking Inquiry for Suite\" into \"Subject\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 193590198
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I fill \"Hello, I would like to inquire about suite availability and check-in policies.\" into \"description\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 174985998
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 270339699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "I expect_visible \"HomePage_ctrl_auto\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24858000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I click \"Admin panel\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 370080799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I expect_visible \"Username\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 513282999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I fill \"admin\" into \"Username\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 187538500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I fill \"passwrod\" into \"Password\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 176578999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I click \"Login\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 287978400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I fill \"password\" into \"Password\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 271584999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I click \"Login\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 43924986299,
+              "error_message": "Error: ❌ All 10 strategies (including native fallback) failed for AdminPage.Login.click():\n  1. Native Strategy 1 [id=\"doLogin\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#doLogin').first()\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"doLogin\" type=\"submit\" class=\"btn btn-primary mt-3\">Login</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://automationintesting.online/admin/rooms\"\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n\n  2. Native Strategy 2 [role=\"Login\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Login' }).first()\u001b[22m\n\n  3. Native Strategy 3 [label=\"Login\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Login').first()\u001b[22m\n\n  4. Native Strategy 4 [exact-text=\"Login\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('Login', { exact: true }).first()\u001b[22m\n\n  5. Native Strategy 5 [text=\"Login\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('Login').first()\u001b[22m\n\n  6. Native Strategy 6 [xpath=\"//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/button[1]\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/button[1]').first()\u001b[22m\n\n  7. Native Strategy 7 [css=\"#doLogin\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#doLogin').first()\u001b[22m\n\n  8. Native Strategy 8 [css=\"button.btn.mt-3\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button.btn.mt-3').first()\u001b[22m\n\n  9. Native Strategy 9 [css=\"button#doLogin\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button#doLogin').first()\u001b[22m\n\n  10. Native Strategy 10 [xpath-absolute=\"/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/button[1]\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('xpath=/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/button[1]').first()\u001b[22m\n\n    at AdminPage.performAction (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\restful_booker_app\\src\\pom\\pages\\BasePage.ts:620:17)\n    at async TestWorld.<anonymous> (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\restful_booker_app\\src\\steps\\generic.steps.ts:125:5)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "I expect_visible \"AdminRoomsPage_ctrl_auto\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 22,
+            "name": "I click \"Logout\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "I expect_visible \"HomePage_ctrl_auto\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1031599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario1",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;contact-section-visibility-and-loading-in-viewport-(rule:-br-session-01,-br-log-01)",
+        "keyword": "Scenario",
+        "line": 30,
+        "name": "Contact section visibility and loading in viewport (Rule: BR-SESSION-01, BR-LOG-01)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario2",
+            "line": 29
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;contact-form-valid-submission-with-all-required-fields-(rule:-br-form-01-to-br-form-06)",
+        "keyword": "Scenario Outline",
+        "line": 45,
+        "name": "Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 34,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 35,
+            "name": "I fill \"Jane Doe\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "I fill \"jane.doe@example.com\" into \"Email\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 37,
+            "name": "I fill \"012345678901\" into \"Phone\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 38,
+            "name": "I fill \"Booking Inquiry for Suite\" into \"Subject\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "I fill \"Hello, I would like to inquire about suite availability and check-in policies.\" into \"description\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 40,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 41,
+            "name": "I expect_visible \"HomePage_ctrl_auto\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario3",
+            "line": 32
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;contact-form-blocked-when-name-field-is-invalid-(rule:-br-form-01,-br-form-06)",
+        "keyword": "Scenario Outline",
+        "line": 55,
+        "name": "Contact form blocked when Name field is invalid (Rule: BR-FORM-01, BR-FORM-06)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 49,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 50,
+            "name": "I fill \"value\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 51,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario4",
+            "line": 47
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;contact-form-blocked-when-email-field-is-invalid-(rule:-br-form-02,-br-form-06)",
+        "keyword": "Scenario Outline",
+        "line": 65,
+        "name": "Contact form blocked when Email field is invalid (Rule: BR-FORM-02, BR-FORM-06)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 59,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 60,
+            "name": "I fill \"jane.doe@example.com\" into \"Email\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 61,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario5",
+            "line": 57
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;contact-form-blocked-when-phone-field-is-invalid-(rule:-br-form-03,-br-form-06)",
+        "keyword": "Scenario Outline",
+        "line": 75,
+        "name": "Contact form blocked when Phone field is invalid (Rule: BR-FORM-03, BR-FORM-06)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 69,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 70,
+            "name": "I fill \"012345678901\" into \"Phone\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 71,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario6",
+            "line": 67
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;contact-form-blocked-when-subject-field-is-invalid-(rule:-br-form-04,-br-form-06)",
+        "keyword": "Scenario Outline",
+        "line": 85,
+        "name": "Contact form blocked when Subject field is invalid (Rule: BR-FORM-04, BR-FORM-06)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 79,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 80,
+            "name": "I fill \"Hi\" into \"Subject\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 81,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario7",
+            "line": 77
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;contact-form-blocked-when-description-field-is-invalid-(rule:-br-form-05,-br-form-06)",
+        "keyword": "Scenario Outline",
+        "line": 95,
+        "name": "Contact form blocked when Description field is invalid (Rule: BR-FORM-05, BR-FORM-06)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 89,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 90,
+            "name": "I fill \"Short\" into \"description\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 91,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario8",
+            "line": 87
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;contact-form-submission-blocked-when-session-expires-before-submit-(rule:-br-session-01,-br-form-06)",
+        "keyword": "Scenario Outline",
+        "line": 105,
+        "name": "Contact form submission blocked when session expires before submit (Rule: BR-SESSION-01, BR-FORM-06)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 99,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 100,
+            "name": "I fill \"Hello, I would like to inquire about suite availability and check-in policies.\" into \"description\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 101,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario9",
+            "line": 97
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;unauthenticated-user-blocked-from-using-contact-form-(rule:-br-auth-01)",
+        "keyword": "Scenario",
+        "line": 108,
+        "name": "Unauthenticated user blocked from using contact form (Rule: BR-AUTH-01)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario10",
+            "line": 107
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;navigation-to-admin-panel-from-homepage-and-access-control-(rule:-br-nav-01,-br-log-03)",
+        "keyword": "Scenario",
+        "line": 111,
+        "name": "Navigation to admin panel from homepage and access control (Rule: BR-NAV-01, BR-LOG-03)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 112,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 113,
+            "name": "I click \"Admin panel\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 114,
+            "name": "I expect_visible \"Username\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario11",
+            "line": 110
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;admin-login-failure-with-incorrect-password-(rule:-br-admin-01,-br-log-04)",
+        "keyword": "Scenario Outline",
+        "line": 125,
+        "name": "Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 118,
+            "name": "I am on \"AdminPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 119,
+            "name": "I fill \"admin\" into \"Username\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 120,
+            "name": "I fill \"passwrod\" into \"Password\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 121,
+            "name": "I click \"Login\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario12",
+            "line": 116
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;admin-login-success-with-correct-credentials-and-rooms-overview-access-(rule:-br-admin-01,-br-log-04)",
+        "keyword": "Scenario Outline",
+        "line": 137,
+        "name": "Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 129,
+            "name": "I am on \"AdminPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 130,
+            "name": "I fill \"admin\" into \"Username\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 131,
+            "name": "I fill \"password\" into \"Password\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 132,
+            "name": "I click \"Login\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 133,
+            "name": "I expect_visible \"AdminRoomsPage_ctrl_auto\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario13",
+            "line": 127
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;rooms-overview-dashboard-fields-presence-and-loading-state",
+        "keyword": "Scenario",
+        "line": 140,
+        "name": "Rooms overview dashboard fields presence and loading state",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario14",
+            "line": 139
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactus;admin-logout-terminates-session-and-redirects-to-homepage-(rule:-br-admin-02,-br-log-04)",
+        "keyword": "Scenario",
+        "line": 143,
+        "name": "Admin logout terminates session and redirects to homepage (Rule: BR-ADMIN-02, BR-LOG-04)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 144,
+            "name": "I am on \"AdminRoomsPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 145,
+            "name": "I click \"Logout\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 146,
+            "name": "I expect_visible \"HomePage_ctrl_auto\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactUs",
+            "line": 1
+          },
+          {
+            "name": "@ContactUs_Scenario15",
+            "line": 142
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "contactus",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "ContactUs",
+    "tags": [
+      {
+        "name": "@ContactUs",
+        "line": 1
+      }
+    ],
+    "uri": "features\\tstc_enriched_ContactUs.feature"
+  }
+]

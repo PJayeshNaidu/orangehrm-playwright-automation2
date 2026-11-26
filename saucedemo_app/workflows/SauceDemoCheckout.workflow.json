@@ -1,0 +1,738 @@
+{
+  "feature": "SauceDemoCheckout",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "InventoryHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart",
+          "data": "<three_products>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_lnk_Cart3Items",
+          "fieldKey": "3"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CartHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_ContinueShopping",
+          "fieldKey": "CartHtmlPage_btn_ContinueShopping"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "InventoryHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart",
+          "data": "<one_product>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_lnk_Cart4Items",
+          "fieldKey": "4"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CartHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_ContinueShopping",
+          "fieldKey": "CartHtmlPage_btn_ContinueShopping"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_Remove",
+          "fieldKey": "Remove",
+          "data": "<target_product>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart",
+          "data": "<another_product>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_lnk_Cart4Items",
+          "fieldKey": "4"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_Checkout",
+          "fieldKey": "Checkout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<firstname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<lastname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code",
+          "data": "<postalcode>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CheckoutStepTwoHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepTwoHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepTwoHtmlPage_btn_Finish",
+          "fieldKey": "Finish"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_btn_OpenMenu",
+          "fieldKey": "Open Menu"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_lnk_About",
+          "fieldKey": "About"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_btn_OpenMenu",
+          "fieldKey": "Open Menu"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_lnk_Logout",
+          "fieldKey": "Logout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "user_name": ""
+        },
+        {
+          "password": ""
+        },
+        {
+          "three_products": ""
+        },
+        {
+          "one_product": ""
+        },
+        {
+          "target_product": ""
+        },
+        {
+          "another_product": ""
+        },
+        {
+          "firstname": ""
+        },
+        {
+          "lastname": ""
+        },
+        {
+          "postalcode": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_AUTHENTICATED I want to Logs in, completes a full checkout, navigates via menu, and logs out so that Verifies successful purchase completion and proper session termination \u2026 having permissions Authenticated access to inventory, cart, checkout, and session navigation"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "InventoryHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "user_name": ""
+        },
+        {
+          "password": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_AUTHENTICATED I want to Submits valid login credentials so that Gains access to the inventory page after successful authentication \u2026 having permissions Permission to authenticate and access inventory"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<invalid_user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<invalid_password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        }
+      ],
+      "examples": [
+        {
+          "invalid_user_name": ""
+        },
+        {
+          "invalid_password": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_AUTHENTICATED I want to Attempts to log in with invalid credentials so that Is blocked from accessing inventory and sees an actionable error message \u2026 having permissions Permission to attempt authentication without gaining access"
+      ]
+    },
+    {
+      "name": "Test Scenario: Inventory page positive flow for adding items to cart",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "InventoryHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart",
+          "data": "<target_product>"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "InventoryHtmlPage",
+          "action": "visible",
+          "control": "InventoryHtmlPage_lnk_Cart3Items",
+          "fieldKey": "3",
+          "success_indicator": "- Verify the updated cart count indicator in the header\u2014 [InventoryHtmlPage | expect_visible | InventoryHtmlPage_lnk_Cart3Items]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "target_product": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_INVENTORY I want to Adds items to the cart from the inventory page so that Cart count reflects added items and product details remain unchanged \u2026 having permissions Authenticated access to inventory and cart operations"
+      ]
+    },
+    {
+      "name": "Test Scenario: Inventory page negative flow for removing items from cart",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_Remove",
+          "fieldKey": "Remove",
+          "data": "<target_product>"
+        }
+      ],
+      "examples": [
+        {
+          "target_product": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_INVENTORY I want to Removes items from the cart via inventory page controls so that Cart count decreases and no unauthorized product modifications occur \u2026 having permissions Authenticated access to inventory and cart operations",
+        "- Verify the inventory page is loaded with at least one item already in the cart\u2014 [InventoryHtmlPage | expect_visible | InventoryHtmlPage_lnk_Cart3Items]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Cart page positive flow for viewing and continuing shopping",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CartHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_ContinueShopping",
+          "fieldKey": "CartHtmlPage_btn_ContinueShopping"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a STANDARD_USER_CART I want to Views cart contents and continues shopping so that Cart shows correct items and user can return to inventory \u2026 having permissions Authenticated access to cart and inventory"
+      ]
+    },
+    {
+      "name": "Test Scenario: Cart page negative flow for updating cart items",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CartHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_Remove",
+          "fieldKey": "CartHtmlPage_btn_Remove",
+          "data": "<target_cart_item>"
+        }
+      ],
+      "examples": [
+        {
+          "target_cart_item": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_CART I want to Removes items from the cart page so that Cart updates correctly and does not allow catalog or pricing changes \u2026 having permissions Authenticated access to cart operations"
+      ]
+    },
+    {
+      "name": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<firstname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<lastname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code",
+          "data": "<postalcode>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        }
+      ],
+      "examples": [
+        {
+          "firstname": ""
+        },
+        {
+          "lastname": ""
+        },
+        {
+          "postalcode": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_CHECKOUT_INFO I want to Enters valid checkout information and proceeds so that Successfully navigates to checkout overview when all required fields are valid \u2026 having permissions Authenticated access to checkout information and overview pages"
+      ]
+    },
+    {
+      "name": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<lastname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code",
+          "data": "<postalcode>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        }
+      ],
+      "examples": [
+        {
+          "lastname": ""
+        },
+        {
+          "postalcode": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_CHECKOUT_INFO I want to Attempts to proceed with incomplete checkout information so that Is blocked from proceeding and sees validation messaging \u2026 having permissions Authenticated access to checkout information page"
+      ]
+    },
+    {
+      "name": "Test Scenario: Checkout overview page positive flow for verifying items and finishing order",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CheckoutStepTwoHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepTwoHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepTwoHtmlPage_btn_Finish",
+          "fieldKey": "Finish"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a STANDARD_USER_CHECKOUT_OVERVIEW I want to Reviews order items and finalizes the order so that Order is completed and user is taken to the confirmation page \u2026 having permissions Authenticated access to checkout overview and completion pages"
+      ]
+    },
+    {
+      "name": "Test Scenario: Checkout complete page positive flow for verifying confirmation",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a STANDARD_USER_CHECKOUT_COMPLETE I want to Views checkout completion and confirmation details so that Confirms that the order has been successfully completed \u2026 having permissions Authenticated access to checkout completion page"
+      ]
+    },
+    {
+      "name": "Test Scenario: Session navigation and logout via menu (Rule: Significant actions must be logged with actor and timestamp)",
+      "steps": [
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_btn_OpenMenu",
+          "fieldKey": "Open Menu"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_lnk_Logout",
+          "fieldKey": "Logout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "expect_visible",
+          "control": "",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a STANDARD_USER_SESSION_NAVIGATION I want to Uses the application menu to navigate and log out so that Session is terminated and authenticated pages become inaccessible \u2026 having permissions Authenticated access to session navigation and logout functionality",
+        "Roles (reused across scenarios):"
+      ]
+    },
+    {
+      "name": "Raw log coverage: InventoryHtmlPage",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "select",
+          "control": "sort_products",
+          "fieldKey": "sort_products",
+          "coverage_control_id": "inventoryhtmlpage::sortproducts",
+          "coverage_generated": true,
+          "data": "<coverage_sort_products>"
+        }
+      ],
+      "examples": [
+        {
+          "coverage_sort_products": "az"
+        }
+      ],
+      "notes": [
+        "[AUTO_GENERATED_RAW_LOG_COVERAGE]"
+      ],
+      "coverage_generated": true
+    }
+  ]
+}

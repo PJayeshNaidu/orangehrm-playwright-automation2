@@ -1,0 +1,339 @@
+Online Provider Enrollment application creation and submission
+@scenario_end_to_end_enrollment_creation_with_verification_code_failure_blocking_submission
+Test Scenario: End-to-end enrollment creation with verification code failure blocking submission
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Create and complete an online provider enrollment application through all sections up to Agreement/Submit so that Verify full workflow behavior, business rules, and that verification-code generation failure blocks submission … having permissions Can create and edit provider enrollment applications through all sections, manage documents, and save drafts, but cannot submit applications for processing.
+   - User navigates to the Welcome Enrollment page at "/ProviderEnrollment/EnrollmentCreate"— [HomePage | click | HomePage_lnk_ProviderenrollmentEnrollmentcreate | data: /ProviderEnrollment/EnrollmentCreate]
+      - Clicking the ProviderEnrollmentPage enrollment create link loads the ProviderEnrollmentPage without navigation errors.
+      - Browser URL matches "/ProviderEnrollment/EnrollmentCreate" and the ProviderEnrollmentPage_ctrl_auto root control is visible.
+   - User verifies the Welcome page content and actions are displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User verifies the Welcome page content and actions are displayed">>
+      - ProviderEnrollmentPage_ctrl_auto is visible indicating the Welcome Enrollment content has rendered.
+      - ProviderEnrollmentPage_btn_Start is visible and enabled as the primary action on the Welcome page.
+   - User verifies the instructional and pre-checklist HTML block is rendered— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User verifies the instructional and pre-checklist HTML block is rendered">>
+      - ProviderEnrollmentPage_ctrl_auto displays non-empty instructional/pre-checklist content region.
+      - No client-side script or rendering errors are present in the browser console when the instructional block is displayed.
+   - User verifies both "Start Enrollment" and "Generate Pre-Checklist" actions are available— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_Start]
+      - ProviderEnrollmentPage_btn_Start is visible, enabled, and has fieldKey "Start".
+      - Any additional pre-checklist action control (e.g., ProviderEnrollmentPage_ctrl_auto region) is present and clickable without error.
+   - User clicks the "Start" action to begin enrollment— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_Start | data: Start]
+      - Clicking ProviderEnrollmentPage_btn_Start triggers navigation to the registration form section on ProviderEnrollmentPage.
+      - Browser URL remains within the "/ProviderEnrollment" path and no error message is displayed after the click.
+   - Registration form for general information is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma]
+      - ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma and ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPas are visible and enabled for input.
+      - ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPro is visible indicating provider reference field is available.
+   - User enters "<email_address>" and confirmation "<email_address_confirmation>" in the email fields— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma | data: enrollmentcreatecredentials_ema]
+      - ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma value equals test data key "enrollmentcreatecredentials_ema".
+      - No email format validation error message is displayed for the entered email value.
+   - User enters "<password_value>" and confirmation "<password_confirmation_value>" in the password fields— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPas | data: enrollmentcreatecredentials_pas]
+      - ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPas value equals test data key "enrollmentcreatecredentials_pas".
+      - No password policy validation error message is displayed for the entered password value.
+   - User enters "<provider_reference_value>" in the provider reference field— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPro | data: enrollmentcreatecredentials_pro]
+      - ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPro value equals test data key "enrollmentcreatecredentials_pro".
+      - No validation error message is displayed for the provider reference field after input.
+   - User clicks the "Register" button to submit registration— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_Register | data: Register]
+      - Clicking ProviderEnrollmentPage_btn_Register submits the registration form without client-side errors.
+      - A new enrollment context is created and the page transitions to show general information content on ProviderEnrollmentPage.
+   - System issues an Application Tracking Number (ATN) for the enrollment— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_Okbutton]
+      - A completion modal containing the ATN is displayed above the ProviderEnrollmentPage content.
+      - The ATN value is present in the modal and can be programmatically retrieved from the DOM (non-empty).
+   - General Information page is loaded after successful registration— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption]
+      - ProviderEnrollmentPage controls for provider type and address (e.g., ProviderEnrollmentPage_opt_EnrollmentcreatecredOption and ProviderEnrollmentPage_opt_EnrollmentcreatecredOption3) are visible.
+      - No registration form controls (e.g., ProviderEnrollmentPage_btn_Register) remain visible, indicating transition to General Information section.
+   - System does not send a registration confirmation notification and this failure is captured— [ProviderEnrollmentPage | expect_visible]
+      - No confirmation notification UI element is displayed on ProviderEnrollmentPage after registration.
+      - System logs or audit records (accessible via test harness) indicate notification send failure for the new enrollment.
+   - Completion modal displays the issued ATN to the user— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_Okbutton]
+      - ProviderEnrollmentPage_btn_Okbutton is visible within the completion modal indicating ATN confirmation is required.
+      - The modal content includes a non-empty ATN value associated with the current enrollment context.
+   - User clicks "OK" on the completion modal to confirm the ATN— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_Okbutton | data: OK]
+      - Clicking ProviderEnrollmentPage_btn_Okbutton closes the completion modal.
+      - ProviderEnrollmentPage general information content remains visible and the ATN context is preserved in the session.
+   - User selects provider type "Individual" on the General Information page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption | data: Individual]
+      - ProviderEnrollmentPage_opt_EnrollmentcreatecredOption is clickable and becomes selected as provider type.
+      - No validation error message appears when "Individual" is selected as provider type.
+   - User confirms the "Individual" provider type selection— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption]
+      - ProviderEnrollmentPage_opt_EnrollmentcreatecredOption remains selected after any save or refresh on the General Information section.
+      - Provider type field is locked or not editable once "Individual" is confirmed, as per business rules.
+   - User selects provider subtype "Physician"— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2 | data: type_here_to_search_2]
+      - ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2 is clickable and becomes selected as provider subtype.
+      - No validation error message appears when "Physician" is selected as provider subtype.
+   - User confirms the "Physician" provider subtype selection— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2]
+      - ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2 remains selected after any save or refresh on the General Information section.
+      - General Information summary reflects "Physician" as the chosen provider subtype.
+   - User selects the Address section tab on the General Information page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption3 | data: AddressMCE]
+      - Clicking ProviderEnrollmentPage_opt_EnrollmentcreatecredOption3 activates the AddressMCE section on ProviderEnrollmentPage.
+      - ProviderEnrollmentPage_txt_ProviderProvidernamePersonname and other address-related controls become visible after the tab selection.
+   - User enters provider first name "<provider_first_name>" and last name "<provider_last_name>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ProviderProvidernamePersonname | data: provider_providername_personname]
+      - ProviderEnrollmentPage_txt_ProviderProvidernamePersonname value equals test data key "provider_providername_personname".
+      - No validation error message is displayed for the provider name fields after input.
+   - User enters provider birth date "<provider_birth_date>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ProviderIndividualproviderBirt | data: provider_individualprovider_birt]
+      - ProviderEnrollmentPage_txt_ProviderIndividualproviderBirt value equals test data key "provider_individualprovider_birt".
+      - Birth date passes date format and age validation; no date-related error message is displayed.
+   - User enters National Provider Identifier "<provider_npi_value>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ProviderNationalprovideridenti | data: provider_nationalprovideridenti]
+      - ProviderEnrollmentPage_txt_ProviderNationalprovideridenti value equals test data key "provider_nationalprovideridenti".
+      - NPI field enforces numeric-only and correct length; no NPI validation error message is displayed.
+   - User enters Tax Identification SSN "<provider_ssn_value>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ProviderTaxidentificationSsn | data: provider_taxidentification_ssn]
+      - ProviderEnrollmentPage_txt_ProviderTaxidentificationSsn value equals test data key "provider_taxidentification_ssn".
+      - SSN field enforces numeric-only and correct length; no SSN validation error message is displayed.
+   - User selects preferred language "English" for the provider— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_ProviderTaxidentificOption | data: English]
+      - ProviderEnrollmentPage_opt_ProviderTaxidentificOption is clickable and becomes selected as preferred language.
+      - No validation error message appears when "English" is selected as preferred language.
+   - User enters applicant contact first name "<contact_first_name>" and last name "<contact_last_name>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ApplicantcontactContactnameFir | data: applicantcontact_contactname_fir]
+      - ProviderEnrollmentPage_txt_ApplicantcontactContactnameFir value equals test data key "applicantcontact_contactname_fir".
+      - ProviderEnrollmentPage_txt_ApplicantcontactContactnameLas value equals test data key "applicantcontact_contactname_las" when filled in a subsequent or parallel operation, and no name validation errors are shown.
+   - User enters applicant contact address line1 "<contact_address_line1>" and city "<contact_city>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ApplicantcontactAddressLine1 | data: applicantcontact_address_line1]
+      - ProviderEnrollmentPage_txt_ApplicantcontactAddressLine1 value equals test data key "applicantcontact_address_line1".
+      - ProviderEnrollmentPage_txt_ApplicantcontactAddressCity value equals test data key "applicantcontact_address_city" and no address validation errors are displayed.
+   - User selects contact state "District of Columbia"— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_ApplicantcontactAddrOption | data: District of Columbia]
+      - ProviderEnrollmentPage_opt_ApplicantcontactAddrOption is clickable and becomes selected as contact state.
+      - No validation error message appears for the selected state value.
+   - User enters contact postal code "<contact_postal_code>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ApplicantcontactAddressPostalc | data: applicantcontact_address_postalc]
+      - ProviderEnrollmentPage_txt_ApplicantcontactAddressPostalc value equals test data key "applicantcontact_address_postalc".
+      - Postal code field enforces numeric-only and correct length; no postal code validation error message is displayed.
+   - User selects phone type "Work" for the contact phone— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_ApplicantcontactAddrOption2 | data: Work]
+      - ProviderEnrollmentPage_opt_ApplicantcontactAddrOption2 is clickable and becomes selected as contact phone type.
+      - No validation error message appears for the selected phone type.
+   - User enters contact phone number "<contact_phone_number>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ApplicantcontactPhonenumberPho | data: applicantcontact_phonenumber_pho]
+      - ProviderEnrollmentPage_txt_ApplicantcontactPhonenumberPho value equals test data key "applicantcontact_phonenumber_pho".
+      - Phone number field enforces numeric-only and correct length; no phone number validation error message is displayed.
+   - User enters contact email "<contact_email_address>" and confirmation "<contact_email_confirmation>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_ApplicantcontactEmailaddress | data: applicantcontact_emailaddress]
+      - ProviderEnrollmentPage_txt_ApplicantcontactEmailaddress value equals test data key "applicantcontact_emailaddress".
+      - ProviderEnrollmentPage_txt_ApplicantcontactEmailaddressco value equals test data key "applicantcontact_emailaddressco" and both email fields match without format validation errors.
+   - User selects preferred contact method "Email"— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption | data: Email]
+      - ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption is clickable and becomes selected as preferred contact method.
+      - No validation error message appears when "Email" is selected as preferred contact method.
+   - User clicks "Save and Continue" on the General Information page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue persists General Information data without server-side validation errors.
+      - Workflow advances to the Specialties section; specialty-related controls (e.g., ProviderEnrollmentPage_btn_AddNewSpecialty) become visible.
+   - Specialties page at "/ProviderEnrollment/Specialities/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_AddNewSpecialty]
+      - ProviderEnrollmentPage_btn_AddNewSpecialty is visible and enabled indicating the Specialties page is active.
+      - Browser URL matches "/ProviderEnrollment/Specialities/" or equivalent route for specialties.
+   - User verifies navigation labels show "General Information" and "Specialties"— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User verifies navigation labels show "General Information" and "Specialties"">>
+      - Navigation region within ProviderEnrollmentPage_ctrl_auto lists General Information and Specialties steps.
+      - General Information is marked as completed and Specialties as current in the navigation.
+   - User verifies that primary specialty is mandatory before continuing— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_Isprimary]
+      - ProviderEnrollmentPage_chk_Isprimary is visible indicating primary specialty designation is required.
+      - Attempting to click ProviderEnrollmentPage_btn_SaveAndContinue without a primary specialty selection results in a validation error message and no navigation.
+   - User validates that specialty effective date must be on or before requested effective date "<requested_effective_date>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_Effectivedate | data: effectivedate]
+      - ProviderEnrollmentPage_txt_Effectivedate accepts the test data key "effectivedate" and displays it in correct date format.
+      - Entering an effective date later than requested_effective_date in ProviderEnrollmentPage_txt_Effectivedate triggers a validation error and prevents save.
+   - User verifies duplicate specialty cards and duplicate additional taxonomy rows are rejected— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_AddNewSpecialty]
+      - Attempting to create a duplicate specialty card via ProviderEnrollmentPage_btn_AddNewSpecialty results in an error or rejection and no duplicate card is persisted.
+      - Attempting to add duplicate additional taxonomy rows results in an error or rejection and only unique rows remain in the grid.
+   - User saves a primary specialty "<primary_specialty_value>" and primary taxonomy "<primary_taxonomy_value>"— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SelectAValue | data: type_here_to_search]
+      - Clicking ProviderEnrollmentPage_btn_SelectAValue opens the specialty selection dropdown and allows choosing a primary specialty matching test data key "type_here_to_search".
+      - After selecting primary specialty and taxonomy, ProviderEnrollmentPage_chk_Isprimary is checked and ProviderEnrollmentPage_btn_Save persists the record without validation errors.
+   - User saves an additional specialty "<additional_specialty_value>" and taxonomy "<additional_taxonomy_value>"— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_lnk_AddNewSpecialty]
+      - Clicking ProviderEnrollmentPage_lnk_AddNewSpecialty adds a new specialty card row for additional specialty.
+      - Selecting additional specialty and taxonomy via ProviderEnrollmentPage_btn_SelectAValue and saving with ProviderEnrollmentPage_btn_Save persists the additional specialty without validation errors.
+   - User verifies the saved specialty effective date equals requested effective date "<requested_effective_date>"— [ProviderEnrollmentPage | assert_text | ProviderEnrollmentPage_txt_Effectivedate | data: effectivedate]
+      - ProviderEnrollmentPage_txt_Effectivedate displays a value equal to requested_effective_date (test data key "effectivedate").
+      - No discrepancy or warning is shown between specialty effective date and requested effective date.
+   - User cleans up duplicate additional taxonomy rows so only one valid row remains— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_DeleteCard]
+      - Clicking ProviderEnrollmentPage_btn_DeleteCard removes duplicate additional taxonomy rows from the specialties grid.
+      - After cleanup, exactly one valid additional taxonomy row remains and grid displays no duplicates.
+   - User clicks "Save and Continue" on the Specialties page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue on the Specialties page saves specialty data without server-side errors.
+      - Workflow advances to the Service Location section; service location controls (e.g., ProviderEnrollmentPage_btn_CreateNew) become visible.
+   - Service Location page at "/ProviderEnrollment/EnrollmentServiceLocation/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_CreateNew]
+      - ProviderEnrollmentPage_btn_CreateNew is visible and enabled indicating the Service Location page is active.
+      - Browser URL matches "/ProviderEnrollment/EnrollmentServiceLocation/" or equivalent route for service location.
+   - User verifies specialty and taxonomy rules have been enforced before service location creation— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_CreateNew]
+      - Service Location page is only reachable after at least one valid primary specialty and taxonomy record exists.
+      - If specialty rules are violated, ProviderEnrollmentPage_btn_CreateNew is not enabled or navigation to Service Location is blocked.
+   - User creates a service location with a validated suggested address "<service_location_address_value>"— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_LocationidentityName | data: locationidentity_name]
+      - ProviderEnrollmentPage_txt_LocationidentityName value equals test data key "locationidentity_name" and address fields (ProviderEnrollmentPage_txt_AddressLine1, ProviderEnrollmentPage_txt_AddressCity, ProviderEnrollmentPage_txt_AddressPostalcode) are populated with service location data.
+      - Address suggestion/validation completes successfully and no address-related error messages are displayed before save.
+   - System sets the created service location as Primary— [ProviderEnrollmentPage | check | ProviderEnrollmentPage_chk_Isprimarylocation]
+      - ProviderEnrollmentPage_chk_Isprimarylocation is checked for the created service location record.
+      - No other service location record is marked as primary at this point in the workflow.
+   - User clicks "Save and Continue" on the Service Location page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue on the Service Location page saves the service location record without errors.
+      - Workflow advances to the Addresses section; address-related controls (e.g., ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr) become visible.
+   - Addresses page at "/ProviderEnrollment/Addresses/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr]
+      - ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr is visible indicating the Addresses page is active.
+      - Browser URL matches "/ProviderEnrollment/Addresses/" or equivalent route for addresses.
+   - User selects "Same as Service Location" for the Pay To address— [ProviderEnrollmentPage | check | ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr | data: Same as Service Location]
+      - Checking ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr populates Pay To address fields with Primary Service Location data.
+      - Pay To address fields become read-only after copy and cannot be edited.
+   - User verifies the Pay To address is populated and read-only— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_AddressLine1Option5]
+      - Pay To address fields display values matching the Primary Service Location address.
+      - UI indicates Pay To fields are disabled or read-only and attempts to modify them are blocked.
+   - User selects "Same as Service Location" for the Mail To address— [ProviderEnrollmentPage | check | ProviderEnrollmentPage_chk_LocationpaytoLocationmodelCopy | data: Same as Service Location]
+      - Checking ProviderEnrollmentPage_chk_LocationpaytoLocationmodelCopy populates Mail To address fields with Primary Service Location data.
+      - Mail To address fields become read-only after copy and cannot be edited.
+   - User verifies the Mail To address is populated and read-only— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_AddressLine1Option5]
+      - Mail To address fields display values matching the Primary Service Location address.
+      - UI indicates Mail To fields are disabled or read-only and attempts to modify them are blocked.
+   - User selects "Same as Service Location" for the Remit To address— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_AddressLine1Option6 | data: Service Location]
+      - Selecting ProviderEnrollmentPage_opt_AddressLine1Option6 populates Remit To address fields with Primary Service Location data.
+      - Remit To address fields reflect the copied address and no validation errors are displayed.
+   - User selects "Same as Service Location" for the Doing Business As address— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_AddressLine1Option7 | data: Service Location]
+      - Selecting ProviderEnrollmentPage_opt_AddressLine1Option7 populates Doing Business As address fields with Primary Service Location data.
+      - Doing Business As address fields reflect the copied address and no validation errors are displayed.
+   - User selects "Same as Service Location" for the Medical Records Request address— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_opt_AddressLine1Option8 | data: Service Location]
+      - Selecting ProviderEnrollmentPage_opt_AddressLine1Option8 populates Medical Records Request address fields with Primary Service Location data.
+      - Medical Records Request address fields reflect the copied address and no validation errors are displayed.
+   - User clicks "Save and Continue" on the Addresses page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue on the Addresses page saves address data without errors.
+      - Workflow advances to the Credential Information navigation page; credential-related controls become visible.
+   - Credential Information navigation page at "/ProviderEnrollment/CredentialInformation/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Maximummedicaidmembercount]
+      - ProviderEnrollmentPage_txt_Maximummedicaidmembercount and other credential-related controls are visible indicating Credential Information page is active.
+      - Browser URL matches "/ProviderEnrollment/CredentialInformation/" or equivalent route for credential information.
+   - User verifies the Capacity page is present in conditional navigation— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Maximummedicaidmembercount]
+      - Navigation region lists Capacity as a conditional page within Credential Information.
+      - Capacity page can be selected from navigation when applicable.
+   - User verifies the Organization page is present in conditional navigation— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Licensenumber]
+      - Navigation region lists Organization as a conditional page within Credential Information.
+      - Organization page can be selected from navigation when applicable.
+   - User verifies the Associations page is present in conditional navigation— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Deanumber]
+      - Navigation region lists Associations as a conditional page within Credential Information.
+      - Associations page can be selected from navigation when applicable.
+   - Flow advances past conditional pages to the Credentials page— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_ProviderEnrollmentediinformati]
+      - ProviderEnrollmentPage_rdo_ProviderEnrollmentediinformati and other credential controls are visible indicating Credentials page is active.
+      - Navigation highlights Credentials as the current page after conditional pages.
+   - Credentials page is current and displayed with ATN context— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_ProviderEnrollmentediinformati]
+      - Credentials page shows the current ATN tracking number in its header or summary region.
+      - All prior sections are marked as completed in navigation while Credentials is current.
+   - User clicks "Save and Continue" on the Credentials page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue on the Credentials page saves credential information without errors.
+      - Workflow advances to the Provider Type Information page; CLIA-related controls become visible.
+   - Provider Type Information page at "/ProviderEnrollment/ProviderTypeInformation/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Clianumber]
+      - ProviderEnrollmentPage_txt_Clianumber and related CLIA controls are visible indicating Provider Type Information page is active.
+      - Browser URL matches "/ProviderEnrollment/ProviderTypeInformation/" or equivalent route for provider type information.
+   - User verifies a CLIA certification record is present before continuing— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Clianumber]
+      - ProviderEnrollmentPage_txt_Clianumber displays a non-empty CLIA Number value (test data key "clianumber").
+      - If no CLIA record exists, ProviderEnrollmentPage_btn_SaveAndContinue is disabled or a validation error prevents continuation.
+   - User clicks "Save and Continue" on the Provider Type Information page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue on Provider Type Information saves CLIA and related data without errors.
+      - Workflow advances to the EFT page; EFT-related controls become visible.
+   - EFT page at "/ProviderEnrollment/EFT/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_ProviderMedicaidprogramsMedica]
+      - ProviderEnrollmentPage_rdo_ProviderMedicaidprogramsMedica and EFT panel controls are visible indicating EFT page is active.
+      - Browser URL matches "/ProviderEnrollment/EFT/" or equivalent route for EFT.
+   - User verifies the EFT panel is present and the current selection is "No"— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_ProviderMedicaidprogramsMedica]
+      - EFT panel region is visible on ProviderEnrollmentPage.
+      - ProviderEnrollmentPage_rdo_ProviderMedicaidprogramsMedica is selected with fieldKey "No" as the current EFT selection.
+   - User verifies the current step/page context for EFT is indicated— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User verifies the current step/page context for EFT is indicated">>
+      - Navigation or step indicator within ProviderEnrollmentPage_ctrl_auto highlights EFT as the current step.
+      - EFT step is correctly ordered within the overall workflow sequence in the navigation.
+   - User verifies Print Preview shows the Credentials step available— [ProviderEnrollmentPage | hover | ProviderEnrollmentPage_hov_PrintPreview]
+      - Hovering ProviderEnrollmentPage_hov_PrintPreview reveals the Print Preview menu.
+      - Print Preview menu lists Credentials as an available step when opened.
+   - User verifies Print Preview shows the Provider Type step available— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_mnu_PrintPreview | data: selection_printpreview]
+      - Clicking ProviderEnrollmentPage_mnu_PrintPreview opens the Print Preview dialog or page.
+      - Within Print Preview, Provider Type step is listed as selected or available.
+   - User verifies Print Preview shows the Other step available— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_mnu_PrintPreview2 | data: selection_printpreview2]
+      - Clicking ProviderEnrollmentPage_mnu_PrintPreview2 navigates or focuses to additional Print Preview options.
+      - Within Print Preview, Other step is listed as selected or available.
+   - User clicks "Save and Continue" on the EFT page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue on the EFT page saves EFT information without errors.
+      - Workflow advances to the Disclosures page; disclosure-related controls become visible.
+   - Disclosures page at "/ProviderEnrollment/Disclosures/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_Enrollmentselfdisclosuregroups]
+      - ProviderEnrollmentPage_rdo_Enrollmentselfdisclosuregroups and other disclosure controls are visible indicating Disclosures page is active.
+      - Browser URL matches "/ProviderEnrollment/Disclosures/" or equivalent route for disclosures.
+   - User verifies the disclosure form set for this enrollment type is presented— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User verifies the disclosure form set for this enrollment type is presented">>
+      - Disclosures page lists Provider Self Disclosure, Sub-Contractor Disclosure, Ownership and Control Interest, Managing Employees, and Business Transaction forms with status indicators.
+      - Each required disclosure form has a visible status control indicating completion state.
+   - User verifies that Save and Continue is blocked when required disclosure forms are not completed— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue while at least one required disclosure form is incomplete does not navigate away from Disclosures page.
+      - An error or warning message is displayed indicating that all required disclosure forms must be completed before continuing.
+   - User completes the Provider Self Disclosure form— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups | data: enrollmentselfdisclosuregroups]
+      - ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups and related controls are filled with valid data (e.g., test data key "enrollmentselfdisclosuregroups").
+      - Provider Self Disclosure form status indicator changes to completed and no validation errors remain.
+   - User completes the Sub-Contractor Disclosure form— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups | data: enrollmentselfdisclosuregroups_2]
+      - Sub-Contractor Disclosure fields are populated with valid data (e.g., test data key "enrollmentselfdisclosuregroups_2").
+      - Sub-Contractor Disclosure form status indicator changes to completed and no validation errors remain.
+   - User completes the Ownership and Control Interest form— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups | data: enrollmentselfdisclosuregroups_3]
+      - Ownership and Control Interest fields are populated with valid data (e.g., test data key "enrollmentselfdisclosuregroups_3").
+      - Ownership and Control Interest form status indicator changes to completed and no validation errors remain.
+   - User completes the Managing Employees form— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_FullnameTitle | data: fullname_title]
+      - Managing Employees form fields (e.g., ProviderEnrollmentPage_txt_FullnameTitle, ProviderEnrollmentPage_txt_FullnameFirst, ProviderEnrollmentPage_txt_FullnameLast, ProviderEnrollmentPage_txt_Ssncode, ProviderEnrollmentPage_txt_Birthdate) are populated with valid data from test data keys.
+      - Managing Employees form status indicator changes to completed and no validation errors remain.
+   - User completes the Business Transaction form— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_rdo_Enrollbusinesstransactiondetai]
+      - Business Transaction form questions (e.g., ProviderEnrollmentPage_rdo_Enrollbusinesstransactiondetai) are answered with valid selections.
+      - Business Transaction form status indicator changes to completed and no validation errors remain.
+   - System recognizes all required disclosure forms as completed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_SaveAndContinue]
+      - All required disclosure forms show a completed status in the Disclosures page summary.
+      - ProviderEnrollmentPage_btn_SaveAndContinue becomes enabled for navigation after all required forms are completed.
+   - User clicks "Save and Continue" on the Disclosures page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue on the Disclosures page saves disclosure data without errors.
+      - Workflow advances to the Enrollment Attachment page; attachment-related controls become visible.
+   - Enrollment Attachment page at "/ProviderEnrollment/EnrollmentAttachment/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_SelectFiles]
+      - ProviderEnrollmentPage_btn_SelectFiles and ProviderEnrollmentPage_txt_Files are visible indicating Enrollment Attachment page is active.
+      - Browser URL matches "/ProviderEnrollment/EnrollmentAttachment/" or equivalent route for attachments.
+   - User verifies required attachment conditions are met— [ProviderEnrollmentPage | fill | ProviderEnrollmentPage_txt_Files | data: files]
+      - Required attachment types (e.g., File Transfer, Federal W-9 Form, License) are present and uploaded via ProviderEnrollmentPage_btn_SelectFiles and ProviderEnrollmentPage_txt_Files using test data keys (files, files_2).
+      - Attachment validation passes without errors and required attachment indicators show completed status.
+   - User clicks "Save and Continue" on the Enrollment Attachment page— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue on the Enrollment Attachment page saves attachment information without errors.
+      - Workflow advances to the Agreement and Submit page; agreement-related controls become visible.
+   - Agreement and Submit page at "/ProviderEnrollment/Submit/" is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp]
+      - ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp, ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon, and ProviderEnrollmentPage_btn_RequestVerificationCode are visible indicating Agreement and Submit page is active.
+      - Browser URL matches "/ProviderEnrollment/Submit/" or equivalent route for submission.
+   - User verifies MCO Consent is presented in the enrollment table of contents for this application— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon]
+      - Enrollment table of contents lists MCO Consent as a step for this application.
+      - ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon is visible and can be checked to indicate consent.
+   - User verifies the workflow is at the end with no Fees or Additional Information step appearing in the TOC— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User verifies the workflow is at the end with no Fees or Additional Information step appearing in the TOC">>
+      - Enrollment TOC does not list any Fees or Additional Information step.
+      - Agreement and Submit is indicated as the final step in the workflow in the navigation.
+   - User verifies the current page context is Agreement and Submit after prior steps— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp]
+      - Navigation highlights Agreement and Submit as the current page.
+      - All prior sections are shown as completed in the TOC while Agreement and Submit is active.
+   - User verifies the identity block is populated on the Agreement and Submit page— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_ProviderAgreementFirst]
+      - Identity block displays provider identity details such as ProviderEnrollmentPage_txt_ProviderAgreementFirst, ProviderEnrollmentPage_txt_ProviderAgreementLast, and ProviderEnrollmentPage_txt_ProviderAgreementTitle populated from test data keys.
+      - No required identity fields in the identity block are blank or missing.
+   - User verifies the service location block is populated on the Agreement and Submit page— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_LocationidentityName]
+      - Service location block displays Primary Service Location details such as ProviderEnrollmentPage_txt_LocationidentityName and address fields populated from earlier sections.
+      - No required service location fields in the block are blank or missing.
+   - System attempts to generate a verification code for submission— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_RequestVerificationCode | data: Request Verification Code]
+      - Clicking ProviderEnrollmentPage_btn_RequestVerificationCode sends a verification code generation request to the backend.
+      - System logs or UI indicate that a verification code generation attempt has been initiated for the current enrollment.
+   - System fails to generate the verification code and this failure blocks submission— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_ProviderAgreementVerificationc]
+      - ProviderEnrollmentPage_txt_ProviderAgreementVerificationc remains empty or displays an error state indicating verification code generation failure.
+      - Submission controls (e.g., ProviderEnrollmentPage_btn_Proceed or any submit button) remain disabled or submission is prevented due to the verification code failure.
+@scenario_required_disclosures_incomplete_blocks_save_and_continue
+Test Scenario: Required disclosures incomplete blocks Save and Continue
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Attempt to progress from Disclosures page with one or more required disclosure forms incomplete so that Verify that Save and Continue is blocked until all required disclosure forms are completed … having permissions Can create and edit provider enrollment applications through all sections, manage documents, and save drafts, but cannot submit applications for processing.
+   - User is on the Disclosures page at "/ProviderEnrollment/Disclosures/" with an in-progress enrollment— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_Enrollmentselfdisclosuregroups]
+      - ProviderEnrollmentPage_rdo_Enrollmentselfdisclosuregroups and other disclosure controls are visible indicating Disclosures page is active.
+      - Browser URL matches "/ProviderEnrollment/Disclosures/" and enrollment status is in-progress.
+   - User verifies the required disclosure forms are listed with their current statuses— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User verifies the required disclosure forms are listed with their current statuses">>
+      - Disclosures page lists Provider Self Disclosure, Sub-Contractor Disclosure, Ownership and Control Interest, Managing Employees, and Business Transaction forms.
+      - At least one required disclosure form shows a status of incomplete in the UI.
+   - User leaves at least one required disclosure form incomplete— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User leaves at least one required disclosure form incomplete">>
+      - At least one disclosure form section remains with incomplete or missing required fields.
+      - Status indicator for that form remains in incomplete state and does not change to completed.
+   - User clicks "Save and Continue" on the Disclosures page with incomplete required forms— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_SaveAndContinue | data: Save and Continue]
+      - Clicking ProviderEnrollmentPage_btn_SaveAndContinue does not navigate away from Disclosures page when required forms are incomplete.
+      - An error or warning message is displayed indicating that all required disclosure forms must be completed before continuing.
+@scenario_verification_code_success_allows_application_submission
+Test Scenario: Verification code success allows application submission
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION SUBMITTER I want to Submit a completed enrollment application when verification code generation succeeds so that Verify that successful verification code generation enables submission and results in application submitted status … having permissions Can review completed applications in read-only mode, validate readiness, sign, and submit applications, and view submission confirmations and statuses, but cannot create or edit application content.
+   - User with submitter role accesses the Agreement and Submit page at "/ProviderEnrollment/Submit/" for a completed application— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp]
+      - Agreement and Submit page controls (ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp, ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon, ProviderEnrollmentPage_btn_RequestVerificationCode) are visible.
+      - Application TOC shows all prior sections as completed and content for those sections is read-only.
+   - User verifies MCO Consent is present and completed in the enrollment table of contents— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon]
+      - Enrollment TOC lists MCO Consent as a step for the application.
+      - MCO Consent step shows a completed status and ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon is checked.
+   - User verifies the identity and service location blocks are populated on the Agreement and Submit page— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_ProviderAgreementFirst]
+      - Identity block displays provider identity details such as ProviderEnrollmentPage_txt_ProviderAgreementFirst, ProviderEnrollmentPage_txt_ProviderAgreementLast, and ProviderEnrollmentPage_txt_ProviderAgreementTitle populated from prior sections.
+      - Service location block displays Primary Service Location details such as ProviderEnrollmentPage_txt_LocationidentityName and address fields with no missing required values.
+   - System generates a verification code for submission successfully— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_RequestVerificationCode | data: Request Verification Code]
+      - Clicking ProviderEnrollmentPage_btn_RequestVerificationCode results in a verification code being generated without error.
+      - ProviderEnrollmentPage_txt_ProviderAgreementVerificationc is populated with a non-empty verification code value associated with the current submission attempt.
+   - User clicks the "Submit Enrollment Application" button— [ProviderEnrollmentPage | click | ProviderEnrollmentPage_btn_Proceed | data: Proceed]
+      - ProviderEnrollmentPage_btn_Proceed is enabled only after a valid verification code is present in ProviderEnrollmentPage_txt_ProviderAgreementVerificationc.
+      - Clicking ProviderEnrollmentPage_btn_Proceed sends a submission request using the generated verification code and no client-side errors occur.
+   - Application is successfully submitted and a confirmation with tracking ID is displayed— [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_OpenPdf]
+      - Application status changes to Submitted or In Review in the UI and is reflected in any status indicator on ProviderEnrollmentPage.
+      - A submission confirmation message or PDF (opened via ProviderEnrollmentPage_btn_OpenPdf) displays the tracking ID (ATN) for the application.
+Roles (reused across scenarios):
+- ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR: Can create and edit provider enrollment applications through all sections, manage documents, and save drafts, but cannot submit applications for processing.
+- ONLINE PROVIDER ENROLLMENT APPLICATION SUBMITTER: Can review completed applications in read-only mode, validate readiness, sign, and submit applications, and view submission confirmations and statuses, but cannot create or edit application content.

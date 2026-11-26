@@ -1,0 +1,170 @@
+{
+  "generic.steps": [
+    {
+      "gherkin": "I am on {string} page",
+      "parameters": [
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I am on {string}",
+      "parameters": [
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I click {string} on {string} page",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I click {string} on {string}",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I click button {string} on {string} page",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I click button {string} on {string}",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I fill {string} into {string} on {string}",
+      "parameters": [
+        "value",
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I fill {string} into {string} on {string} page",
+      "parameters": [
+        "value",
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I type {string} into input {string} on {string} page",
+      "parameters": [
+        "value",
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I type {string} into input {string} on {string}",
+      "parameters": [
+        "value",
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I fill {string} with {string} on {string} page",
+      "parameters": [
+        "fieldKey",
+        "value",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I fill {string} with {string} on {string}",
+      "parameters": [
+        "fieldKey",
+        "value",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I check {string} on {string} page",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I check {string} on {string}",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I uncheck {string} on {string} page",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I uncheck {string} on {string}",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I select {string} in {string} on {string} page",
+      "parameters": [
+        "optionValue",
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I select {string} in {string} on {string}",
+      "parameters": [
+        "optionValue",
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I hover over {string} on {string} page",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    },
+    {
+      "gherkin": "I hover over {string} on {string}",
+      "parameters": [
+        "fieldKey",
+        "pageName"
+      ],
+      "file": "generic.steps.ts"
+    }
+  ]
+}

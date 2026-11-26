@@ -1,0 +1,58 @@
+{
+  "schema": "synthetic_starter_manifest_v1",
+  "synthetic": true,
+  "created_at": "2026-11-26T09:06:05.677055+00:00",
+  "environment": "par",
+  "scenario": "PS_01",
+  "source_identifier": "PS-01",
+  "selected_inputs": {
+    "raw": {
+      "path": "inputs/app_json_PS-01.json",
+      "sha256": "0244e73bd0837fbed2c7af9dd19f39297ba162d35ee356b0cc82b75c26e72c87"
+    },
+    "report_json": {
+      "path": "inputs/report.json",
+      "sha256": "3fe532d02f2ec3482f2848ad765147d128c25f544587d8912559fb811f09eed4"
+    },
+    "report_html": {
+      "path": "inputs/report.html",
+      "sha256": "7fc76d57af514d6b6ca5aa54b5b1450abcfc5641c7ae2cd84a9fed7f2170f81d"
+    }
+  },
+  "generation_command": [
+    "python",
+    "recorded_journey_pipeline.py",
+    "generate",
+    "--raw-log",
+    "par_scn_logs/PS_01/inputs/app_json_PS-01.json",
+    "--scenario",
+    "PS_01",
+    "--out",
+    "par_scn_logs/PS_01/generated"
+  ],
+  "generated_feature": "generated/features/recorded_journey.feature",
+  "refined_feature": "refined/features/recorded_journey.feature",
+  "review_path": "refined/validation/review.json",
+  "execution_path": "execution/",
+  "stage_status": {
+    "inputs": "synthetic_examples",
+    "generated": "generated_from_synthetic_input",
+    "refined": "copied_pending_review",
+    "execution": "synthetic_demo_executed"
+  },
+  "latest_demo_run": {
+    "id": "20261126T111512-e8a0162d",
+    "scope": "synthetic_demo_only",
+    "production_review_approved": false,
+    "jobs": [
+      {
+        "id": "par-PS_01-firefox-headless",
+        "browser": "firefox",
+        "mode": "headless",
+        "status": "passed",
+        "exit_code": 0,
+        "attempt_path": "execution/20261126T111512-e8a0162d-firefox-headless"
+      }
+    ]
+  }
+}

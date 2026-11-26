@@ -1,0 +1,795 @@
+{
+  "schema_version": "1.0",
+  "raw_log": "orangehrm_app\\raw_logs\\app_json_AddEmployee_pruned_version.json",
+  "workflow": "orangehrm_app\\workflows\\AddEmployee.workflow.json",
+  "summary": {
+    "raw_controls": 16,
+    "tested_controls": 16,
+    "untested_controls": 0,
+    "coverage_rate": 100.0,
+    "raw_coverage_rate": 100.0,
+    "is_padded": false
+  },
+  "tested_controls": [
+    {
+      "id": "webphpauthloginpage::clickconnexion",
+      "page": "WebPhpAuthLoginPage",
+      "control": "click_Connexion",
+      "candidates": [
+        "click_Connexion",
+        "Connexion",
+        "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium",
+        "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]",
+        "button.oxd-button--medium.oxd-button--main.orangehrm-login-button",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "label": "Connexion"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 21,
+          "action": "selectmuioption"
+        },
+        {
+          "scenario": "Test Scenario: Login input validation with empty username (Rule: BR-AUTH-002, BR-UX-001)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login input validation with empty password (Rule: BR-AUTH-003, BR-UX-001)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Authentication failure with invalid credentials (Rule: BR-AUTH-004)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Logout terminates session and blocks further PIM access (Rule: BR-SESSION-002)",
+          "step": 1,
+          "action": "selectmuioption"
+        }
+      ]
+    },
+    {
+      "id": "webphpauthloginpage::password",
+      "page": "WebPhpAuthLoginPage",
+      "control": "password",
+      "candidates": [
+        "password",
+        "input_password",
+        "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+        "Mot de passe",
+        "input[name=\"password\"]",
+        "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[2]/div[1]/div[2]/input[1]",
+        "input.oxd-input.oxd-input--focus",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[2]/div[1]/div[2]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "admin123",
+      "metadata": {
+        "tag": "input",
+        "name": "password",
+        "label": "Mot de passe",
+        "selector": "input[name=\"password\"]",
+        "value": "[REDACTED]"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login input validation with empty username (Rule: BR-AUTH-002, BR-UX-001)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Authentication failure with invalid credentials (Rule: BR-AUTH-004)",
+          "step": 2,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "webphpauthloginpage::username",
+      "page": "WebPhpAuthLoginPage",
+      "control": "username",
+      "candidates": [
+        "username",
+        "input_username",
+        "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+        "Nom d'utilisateur",
+        "input[name=\"username\"]",
+        "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[1]/div[1]/div[2]/input[1]",
+        "input.oxd-input.oxd-input--focus",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[1]/div[1]/div[2]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Admin",
+      "metadata": {
+        "tag": "input",
+        "name": "username",
+        "label": "Nom d'utilisateur",
+        "selector": "input[name=\"username\"]",
+        "value": "Admin"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login input validation with empty password (Rule: BR-AUTH-003, BR-UX-001)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Authentication failure with invalid credentials (Rule: BR-AUTH-004)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "webphpdashboardpage::rechercher",
+      "page": "WebPhpDashboardPage",
+      "control": "Rechercher",
+      "candidates": [
+        "Rechercher",
+        "input_Rechercher",
+        "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > div.oxd-main-menu.--fixed > div.oxd-main-menu-search > input.oxd-input.oxd-input--focus",
+        "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/div[1]/div[1]/input[1]",
+        "input.oxd-input.oxd-input--focus",
+        "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/div[1]/div[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "input",
+        "label": "Rechercher"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 5,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 19,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search with valid name and no results (Rule: BR-SEARCH-001, BR-SEARCH-002)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search input invalid characters (Rule: BR-SEARCH-001, BR-UX-001)",
+          "step": 2,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "webphpdashboardpage::clickmesinfos",
+      "page": "WebPhpDashboardPage",
+      "control": "click_Mes_Infos",
+      "candidates": [
+        "click_Mes_Infos",
+        "Mes Infos",
+        "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > ul.oxd-main-menu > li.oxd-main-menu-item-wrapper:nth-of-type(6) > a.oxd-main-menu-item",
+        "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[6]/a[1]",
+        "a.oxd-main-menu-item",
+        "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[6]/a[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "a",
+        "label": "Mes Infos"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 6,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "webphpdashboardpage::clickpim",
+      "page": "WebPhpDashboardPage",
+      "control": "click_PIM",
+      "candidates": [
+        "click_PIM",
+        "PIM",
+        "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > ul.oxd-main-menu > li.oxd-main-menu-item-wrapper:nth-of-type(2) > a.oxd-main-menu-item",
+        "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[2]/a[1]",
+        "a.oxd-main-menu-item",
+        "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[2]/a[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "a",
+        "label": "PIM"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 8,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "webphppimaddemployeepage::clicksave",
+      "page": "WebPhpPimAddEmployeePage",
+      "control": "click_Save",
+      "candidates": [
+        "click_Save",
+        "Save",
+        "div.oxd-layout-context:nth-of-type(2) > div.orangehrm-background-container > div.orangehrm-card-container > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)",
+        "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[2]/button[2]",
+        "button.oxd-button--medium.oxd-button--secondary.orangehrm-left-space",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[2]/button[2]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "label": "Save"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 15,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee mandatory first name validation (Rule: BR-EMP-001, BR-EMP-004)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee mandatory last name validation (Rule: BR-EMP-002, BR-EMP-004)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee middle name optional validation (Rule: BR-EMP-003)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee invalid characters in middle name (Rule: BR-EMP-003, BR-UX-001)",
+          "step": 4,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "webphppimaddemployeepage::firstname",
+      "page": "WebPhpPimAddEmployeePage",
+      "control": "firstName",
+      "candidates": [
+        "firstName",
+        "input_firstName",
+        "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(1) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+        "First Name",
+        "input[name=\"firstName\"]",
+        "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/input[1]",
+        "input.oxd-input.oxd-input--focus.orangehrm-firstname",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Sarah",
+      "metadata": {
+        "tag": "input",
+        "name": "firstName",
+        "label": "First Name",
+        "selector": "input[name=\"firstName\"]",
+        "value": "Sarah"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 12,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee mandatory last name validation (Rule: BR-EMP-002, BR-EMP-004)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee middle name optional validation (Rule: BR-EMP-003)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee invalid characters in middle name (Rule: BR-EMP-003, BR-UX-001)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "webphppimaddemployeepage::lastname",
+      "page": "WebPhpPimAddEmployeePage",
+      "control": "lastName",
+      "candidates": [
+        "lastName",
+        "input_lastName",
+        "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(3) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+        "Last Name",
+        "input[name=\"lastName\"]",
+        "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[2]/input[1]",
+        "input.oxd-input.oxd-input--focus.orangehrm-lastname",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[2]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Conor",
+      "metadata": {
+        "tag": "input",
+        "name": "lastName",
+        "label": "Last Name",
+        "selector": "input[name=\"lastName\"]",
+        "value": "Conor"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 14,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee mandatory first name validation (Rule: BR-EMP-001, BR-EMP-004)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee middle name optional validation (Rule: BR-EMP-003)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee invalid characters in middle name (Rule: BR-EMP-003, BR-UX-001)",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "webphppimaddemployeepage::middlename",
+      "page": "WebPhpPimAddEmployeePage",
+      "control": "middleName",
+      "candidates": [
+        "middleName",
+        "input_middleName",
+        "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(2) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+        "Middle Name",
+        "input[name=\"middleName\"]",
+        "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/input[1]",
+        "input.oxd-input.oxd-input--focus.orangehrm-middlename",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Jane",
+      "metadata": {
+        "tag": "input",
+        "name": "middleName",
+        "label": "Middle Name",
+        "selector": "input[name=\"middleName\"]",
+        "value": "Jane"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 13,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee mandatory first name validation (Rule: BR-EMP-001, BR-EMP-004)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee mandatory last name validation (Rule: BR-EMP-002, BR-EMP-004)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Add Employee invalid characters in middle name (Rule: BR-EMP-003, BR-UX-001)",
+          "step": 2,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "webphppimviewemployeelistpage::typeforhints",
+      "page": "WebPhpPimViewEmployeeListPage",
+      "control": "Type_for_hints...",
+      "candidates": [
+        "Type_for_hints...",
+        "input_Type_for_hints_",
+        "div.oxd-grid-item.oxd-grid-item--gutters:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > div.oxd-autocomplete-wrapper > div.oxd-autocomplete-text-input.oxd-autocomplete-text-input--focus:nth-of-type(1) > input",
+        "Type for hints...",
+        "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/input[1]",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Sarah Conor",
+      "metadata": {
+        "tag": "input",
+        "label": "Type for hints...",
+        "value": "Sarah Conor"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 18,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search with valid name and no results (Rule: BR-SEARCH-001, BR-SEARCH-002)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search input invalid characters (Rule: BR-SEARCH-001, BR-UX-001)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "webphppimviewemployeelistpage::clickadd",
+      "page": "WebPhpPimViewEmployeeListPage",
+      "control": "click_Add",
+      "candidates": [
+        "click_Add",
+        "Add",
+        "div.oxd-layout-container:nth-of-type(2) > div.oxd-layout-context:nth-of-type(2) > div.orangehrm-background-container > div.orangehrm-paper-container:nth-of-type(2) > div.orangehrm-header-container:nth-of-type(1) > button.oxd-button.oxd-button--medium",
+        "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/button[1]",
+        "button.oxd-button--medium.oxd-button--secondary",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "label": "Add"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 10,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "webphppimviewemployeelistpage::clickdconnexion",
+      "page": "WebPhpPimViewEmployeeListPage",
+      "control": "click_D_connexion",
+      "candidates": [
+        "click_D_connexion",
+        "D\u00e9connexion",
+        "div.oxd-topbar-header-userarea:nth-of-type(3) > ul > li.--active.oxd-userdropdown > ul.oxd-dropdown-menu > li:nth-of-type(4) > a.oxd-userdropdown-link",
+        "//*[@id=\"app\"]/div[1]/div[1]/header[1]/div[1]/div[3]/ul[1]/li[1]/ul[1]/li[4]/a[1]",
+        "a.oxd-userdropdown-link",
+        "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/ul[1]/li[1]/ul[1]/li[4]/a[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "a",
+        "role": "menuitem",
+        "label": "D\u00e9connexion"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 21,
+          "action": "selectmuioption"
+        },
+        {
+          "scenario": "Test Scenario: Login input validation with empty username (Rule: BR-AUTH-002, BR-UX-001)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login input validation with empty password (Rule: BR-AUTH-003, BR-UX-001)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Authentication failure with invalid credentials (Rule: BR-AUTH-004)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Logout terminates session and blocks further PIM access (Rule: BR-SESSION-002)",
+          "step": 1,
+          "action": "selectmuioption"
+        }
+      ]
+    },
+    {
+      "id": "webphppimviewemployeelistpage::clickrechercher",
+      "page": "WebPhpPimViewEmployeeListPage",
+      "control": "click_Rechercher",
+      "candidates": [
+        "click_Rechercher",
+        "Rechercher",
+        "div.orangehrm-background-container > div.oxd-table-filter:nth-of-type(1) > div.oxd-table-filter-area:nth-of-type(2) > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)",
+        "//*[@id=\"app\"]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+        "button.oxd-button--medium.oxd-button--secondary.orangehrm-left-space",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "label": "Rechercher"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 5,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 19,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search with valid name and no results (Rule: BR-SEARCH-001, BR-SEARCH-002)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search input invalid characters (Rule: BR-SEARCH-001, BR-UX-001)",
+          "step": 2,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "webphppimviewpersonaldetailsempnumber275page::clickemployeelist",
+      "page": "WebPhpPimViewPersonalDetailsEmpNumber275Page",
+      "control": "click_Employee_List",
+      "candidates": [
+        "click_Employee_List",
+        "Employee List",
+        "header.oxd-topbar > div.oxd-topbar-body:nth-of-type(2) > nav.oxd-topbar-body-nav > ul > li.oxd-topbar-body-nav-tab.--visited:nth-of-type(2) > a.oxd-topbar-body-nav-tab-item",
+        "//*[@id=\"app\"]/div[1]/div[1]/header[1]/div[2]/nav[1]/ul[1]/li[2]/a[1]",
+        "a.oxd-topbar-body-nav-tab-item",
+        "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[2]/nav[1]/ul[1]/li[2]/a[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "a",
+        "label": "Employee List"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 9,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 10,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 17,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 18,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 19,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 20,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 21,
+          "action": "selectmuioption"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search with valid name and no results (Rule: BR-SEARCH-001, BR-SEARCH-002)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search with valid name and no results (Rule: BR-SEARCH-001, BR-SEARCH-002)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search with valid name and no results (Rule: BR-SEARCH-001, BR-SEARCH-002)",
+          "step": 3,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search input invalid characters (Rule: BR-SEARCH-001, BR-UX-001)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Employee List search input invalid characters (Rule: BR-SEARCH-001, BR-UX-001)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Logout terminates session and blocks further PIM access (Rule: BR-SESSION-002)",
+          "step": 1,
+          "action": "selectmuioption"
+        }
+      ]
+    },
+    {
+      "id": "webphppimviewpersonaldetailsempnumber7page::clickdashboard",
+      "page": "WebPhpPimViewPersonalDetailsEmpNumber7Page",
+      "control": "click_Dashboard",
+      "candidates": [
+        "click_Dashboard",
+        "Dashboard",
+        "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > ul.oxd-main-menu > li.oxd-main-menu-item-wrapper:nth-of-type(8) > a.oxd-main-menu-item",
+        "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[8]/a[1]",
+        "a.oxd-main-menu-item",
+        "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/ul[1]/li[8]/a[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "a",
+        "label": "Dashboard"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 4,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 5,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 6,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 7,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+          "step": 8,
+          "action": "click"
+        }
+      ]
+    }
+  ],
+  "untested_controls": [],
+  "synthesized_steps": 0
+}

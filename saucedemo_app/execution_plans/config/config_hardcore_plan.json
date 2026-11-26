@@ -1,0 +1,12 @@
+{
+  "plan_name": "hardcore_plan",
+  "baseUrl": "https://www.saucedemo.com",
+  "browser": "chromium",
+  "test_data_strategy": "driver_round_robin",
+  "driver_scenario": "HardcoreCheckoutFlow_Scenario1",
+  "scenario_chain": [
+    "HardcoreCheckoutFlow_Scenario1"
+  ],
+  "new_browser_scenarios": [],
+  "auto_role_detection": true
+}

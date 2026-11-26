@@ -1,0 +1,77 @@
+{
+  "pages": {
+    "ParabankPage": {
+      "controls": {
+        "ParabankPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "ParabankPage_txt_Username": {
+          "type": "TextBox",
+          "locator": "div#loginPanel > form > div.login:nth-of-type(1) > input.input",
+          "status": "real"
+        },
+        "ParabankPage_txt_Password": {
+          "type": "TextBox",
+          "locator": "div#loginPanel > form > div.login:nth-of-type(2) > input.input",
+          "status": "real"
+        },
+        "ParabankPage_btn_LogIn": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Log In' })",
+          "status": "real",
+          "text": "Log In"
+        },
+        "ParabankPage_btn_Submit": {
+          "type": "Button",
+          "locator": "form#transferForm > div:nth-of-type(2) > input.button",
+          "status": "real"
+        },
+        "ParabankPage_lnk_TransferFunds": {
+          "type": "Link",
+          "locator": "a[href='transfer.htm']",
+          "status": "real",
+          "text": "Transfer Funds"
+        },
+        "ParabankPage_txt_Input": {
+          "type": "TextBox",
+          "locator": "input#amount",
+          "status": "real"
+        },
+        "ParabankPage_btn_Transfer": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Transfer' })",
+          "status": "real",
+          "text": "Transfer"
+        },
+        "ParabankPage_lnk_LogOut": {
+          "type": "Link",
+          "locator": "a[href='logout.htm']",
+          "status": "real",
+          "text": "Log Out"
+        }
+      },
+      "nextPage": "ParabankOverviewHtmPage",
+      "waitFor": "ParabankPage_btn_LogIn",
+      "transitions": [
+        {
+          "to": "ParabankOverviewHtmPage",
+          "via": "ParabankPage_lnk_TransferFunds"
+        },
+        {
+          "to": "ParabankTransferHtmPage",
+          "via": "ParabankPage_lnk_LogOut"
+        }
+      ]
+    },
+    "ParabankOverviewHtmPage": {
+      "controls": {},
+      "nextPage": null
+    },
+    "ParabankTransferHtmPage": {
+      "controls": {},
+      "nextPage": null
+    }
+  }
+}

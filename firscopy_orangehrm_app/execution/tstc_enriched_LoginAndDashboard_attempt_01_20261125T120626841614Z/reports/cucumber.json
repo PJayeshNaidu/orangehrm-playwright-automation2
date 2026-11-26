@@ -1,0 +1,883 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "loginanddashboard;end-to-end-login-to-dashboard-and-logout-(rule:-br-nav-001,-br-nav-003)",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "End-to-end login to dashboard and logout (Rule: BR-NAV-001, BR-NAV-003)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 7798909800
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 411299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 106598698
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I fill \"Admin\" into \"Username\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 130440899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I fill \"admin123\" into \"Password\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 112235499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I click \"Login\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 36616527499,
+              "error_message": "Error: ❌ All 8 strategies (including native fallback) failed for WebPhpLoginPage.Login.click():\n  1. Native Strategy 1 [role=\"Login\"]: locator.click: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Login' }).first()\u001b[22m\n\n  2. Native Strategy 2 [label=\"Login\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Login').first()\u001b[22m\n\n  3. Native Strategy 3 [exact-text=\"Login\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('Login', { exact: true }).first()\u001b[22m\n\n  4. Native Strategy 4 [text=\"Login\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('Login').first()\u001b[22m\n\n  5. Native Strategy 5 [xpath=\"//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]').first()\u001b[22m\n\n  6. Native Strategy 6 [css=\"button.oxd-button--medium.oxd-button--main.orangehrm-login-button\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button.oxd-button--medium.oxd-button--main.orangehrm-login-button').first()\u001b[22m\n\n  7. Native Strategy 7 [css=\"div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium').first()\u001b[22m\n\n  8. Native Strategy 8 [xpath-absolute=\"/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]\"]: locator.click: Timeout 2500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('xpath=/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]').first()\u001b[22m\n\n    at WebPhpLoginPage.performAction (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\orangehrm_app\\src\\pom\\pages\\BasePage.ts:620:17)\n    at async TestWorld.<anonymous> (C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\orangehrm_app\\src\\steps\\generic.steps.ts:125:5)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I expect_visible \"WebPhpDashboardPage_ctrl_auto\" on \"WebPhpDashboardPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "I click \"Logout\" on \"WebPhpDashboardPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 524299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario1",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "loginanddashboard;login-page-form-elements-and-required-inputs-(rule:-br-input-001)",
+        "keyword": "Scenario Outline",
+        "line": 26,
+        "name": "Login page form elements and required inputs (Rule: BR-INPUT-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 19,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I fill \"Admin\" into \"Username\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I fill \"admin123\" into \"Password\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I click \"Login\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario2",
+            "line": 17
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "loginanddashboard;login-with-missing-username-shows-error-(rule:-br-error-001,-br-input-001)",
+        "keyword": "Scenario Outline",
+        "line": 38,
+        "name": "Login with missing username shows error (Rule: BR-ERROR-001, BR-INPUT-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 30,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 31,
+            "name": "I fill \"value\" into \"Username\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "I fill \"admin123\" into \"Password\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "I click \"Login\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "I expect_visible \"WebPhpLoginPage_ctrl_auto\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario3",
+            "line": 28
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "loginanddashboard;login-with-missing-password-shows-error-(rule:-br-error-001,-br-input-001)",
+        "keyword": "Scenario Outline",
+        "line": 50,
+        "name": "Login with missing password shows error (Rule: BR-ERROR-001, BR-INPUT-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 42,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 43,
+            "name": "I fill \"Admin\" into \"Username\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 44,
+            "name": "I fill \"value\" into \"Password\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 45,
+            "name": "I click \"Login\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 46,
+            "name": "I expect_visible \"WebPhpLoginPage_ctrl_auto\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario4",
+            "line": 40
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "loginanddashboard;login-with-invalid-credentials-shows-authentication-error-(rule:-br-error-001,-br-auth-001)",
+        "keyword": "Scenario Outline",
+        "line": 62,
+        "name": "Login with invalid credentials shows authentication error (Rule: BR-ERROR-001, BR-AUTH-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 54,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 55,
+            "name": "I fill \"Admin\" into \"Username\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 56,
+            "name": "I fill \"admin123\" into \"Password\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 57,
+            "name": "I click \"Login\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 58,
+            "name": "I expect_visible \"WebPhpLoginPage_ctrl_auto\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario5",
+            "line": 52
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "loginanddashboard;login-blocked-when-hidden-token-is-invalid-or-missing-(rule:-br-input-002)",
+        "keyword": "Scenario Outline",
+        "line": 74,
+        "name": "Login blocked when hidden token is invalid or missing (Rule: BR-INPUT-002)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 66,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 67,
+            "name": "I fill \"Admin\" into \"Username\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 68,
+            "name": "I fill \"admin123\" into \"Password\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 69,
+            "name": "I click \"Login\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 70,
+            "name": "I expect_visible \"WebPhpLoginPage_ctrl_auto\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario6",
+            "line": 64
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "loginanddashboard;dashboard-access-requires-valid-authenticated-session-(rule:-br-auth-001,-br-nav-002)",
+        "keyword": "Scenario",
+        "line": 77,
+        "name": "Dashboard access requires valid authenticated session (Rule: BR-AUTH-001, BR-NAV-002)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 78,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 79,
+            "name": "the \"WebPhpLoginPage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario7",
+            "line": 76
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "loginanddashboard;dashboard-renders-correctly-after-successful-login-(rule:-br-dash-001)",
+        "keyword": "Scenario",
+        "line": 82,
+        "name": "Dashboard renders correctly after successful login (Rule: BR-DASH-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 83,
+            "name": "I am on \"WebPhpDashboardPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 84,
+            "name": "the \"WebPhpDashboardPage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario8",
+            "line": 81
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "loginanddashboard;logout-from-dashboard-terminates-session-and-redirects-to-login-(rule:-br-nav-003,-br-session-001)",
+        "keyword": "Scenario",
+        "line": 87,
+        "name": "Logout from dashboard terminates session and redirects to login (Rule: BR-NAV-003, BR-SESSION-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 88,
+            "name": "I am on \"WebPhpDashboardPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 89,
+            "name": "I click \"Logout\" on \"WebPhpDashboardPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario9",
+            "line": 86
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "loginanddashboard",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "LoginAndDashboard",
+    "tags": [
+      {
+        "name": "@LoginAndDashboard",
+        "line": 1
+      }
+    ],
+    "uri": "features\\tstc_enriched_LoginAndDashboard.feature"
+  }
+]

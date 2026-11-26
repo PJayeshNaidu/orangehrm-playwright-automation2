@@ -1,0 +1,298 @@
+{
+  "feature": "HardcoreCheckoutFlow_v3",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end standard user checkout with cart update and logout",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart",
+          "data": "<Sauce Labs Backpack>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart",
+          "data": "<Sauce Labs Bike Light>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_lnk_Cart2Items",
+          "fieldKey": "2"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_Remove",
+          "fieldKey": "Remove",
+          "data": "<Sauce Labs Bike Light>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_Checkout",
+          "fieldKey": "Checkout"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<firstname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<lastname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code",
+          "data": "<postalcode>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepTwoHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepTwoHtmlPage_btn_Finish",
+          "fieldKey": "Finish"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_btn_OpenMenu",
+          "fieldKey": "Open Menu"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_lnk_Logout",
+          "fieldKey": "Logout"
+        }
+      ],
+      "examples": [
+        {
+          "user_name": ""
+        },
+        {
+          "password": ""
+        },
+        {
+          "Sauce Labs Backpack": ""
+        },
+        {
+          "Sauce Labs Bike Light": ""
+        },
+        {
+          "firstname": ""
+        },
+        {
+          "lastname": ""
+        },
+        {
+          "postalcode": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_CHECKOUT_ACTOR I want to Logs in, performs full checkout with cart modification, verifies confirmation, and logs out so that Validate complete HardcoreCheckoutFlow v3 including authentication, cart state, checkout data, order completion, and session termination \u2026 having permissions Standard user with full checkout and logout capabilities",
+        "- Navigate to the login page\u2014 [HomePage | navigate | data: /]",
+        "- Verify the products inventory page is displayed\u2014 [InventoryHtmlPage | expect_visible]",
+        "- Verify both Sauce Labs Backpack and Sauce Labs Bike Light are listed in the cart\u2014 [CartHtmlPage | assert_text | data: Sauce Labs Backpack, Sauce Labs Bike Light]",
+        "- Verify the cart shows only Sauce Labs Backpack remaining\u2014 [CartHtmlPage | assert_text | data: Sauce Labs Backpack]",
+        "- Verify the checkout information page is displayed\u2014 [CheckoutStepOneHtmlPage | expect_visible]",
+        "- Verify the checkout overview page with order items is displayed\u2014 [CheckoutStepTwoHtmlPage | expect_visible]",
+        "- Verify the order confirmation page is displayed\u2014 [CheckoutCompleteHtmlPage | expect_visible]",
+        "- Verify the confirmation message Thank you for your order! is displayed\u2014 [CheckoutCompleteHtmlPage | assert_text | data: Thank you for your order!]",
+        "- Verify the user is returned to the login page and cannot access /inventory.html without logging in again\u2014 [HomePage | expect_visible]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Invalid login attempt with incorrect credentials",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<invalid_username>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        }
+      ],
+      "examples": [
+        {
+          "invalid_username": ""
+        },
+        {
+          "password": ""
+        },
+        {
+          "user_name": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_CHECKOUT_ACTOR I want to Attempts to log in with invalid credentials and retries so that Ensure invalid credentials do not grant access and error message is shown with ability to retry \u2026 having permissions Standard user with login access but currently unauthenticated",
+        "- Navigate to the login page\u2014 [HomePage | navigate | data: /]",
+        "- Verify error message is displayed and user remains on login page\u2014 [HomePage | expect_visible]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Prevent checkout continuation when required information is missing",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<lastname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code",
+          "data": "<postalcode>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        }
+      ],
+      "examples": [
+        {
+          "lastname": ""
+        },
+        {
+          "postalcode": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_USER_CHECKOUT_ACTOR I want to Attempts to continue checkout without providing all required fields so that Ensure checkout-step-one enforces required fields and blocks navigation to checkout-step-two \u2026 having permissions Authenticated standard user on checkout information page",
+        "- Assume user is authenticated and on the checkout information page\u2014 [CheckoutStepOneHtmlPage | expect_visible]",
+        "- Verify error message indicates required checkout information and user stays on checkout-step-one\u2014 [CheckoutStepOneHtmlPage | expect_visible]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Observer can only view pages without interacting",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a STANDARD_USER_CHECKOUT_OBSERVER I want to Views each page of the checkout flow without performing actions so that Validate that observer role is read-only and cannot modify state or advance the flow \u2026 having permissions Observer role with view-only access to checkout-related pages",
+        "- Observer navigates to the login page\u2014 [HomePage | navigate | data: /]",
+        "- Observer views the inventory page at /inventory.html after actor has logged in\u2014 [InventoryHtmlPage | expect_visible]",
+        "- Observer views the cart page at /cart.html after the actor opens the cart\u2014 [CartHtmlPage | expect_visible]",
+        "- Observer cannot trigger Remove (CartHtmlPage_btn_Remove) or Checkout (CartHtmlPage_btn_Checkout) actions due to read-only permissions",
+        "- Observer views the checkout information page at /checkout-step-one.html\u2014 [CheckoutStepOneHtmlPage | expect_visible]",
+        "- Observer views the checkout overview page at /checkout-step-two.html\u2014 [CheckoutStepTwoHtmlPage | expect_visible]",
+        "- Observer views the checkout complete page at /checkout-complete.html\u2014 [CheckoutCompleteHtmlPage | expect_visible]",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

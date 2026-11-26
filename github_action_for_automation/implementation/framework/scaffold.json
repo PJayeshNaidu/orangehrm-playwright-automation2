@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-11-26T09:06:05.677055+00:00",
+  "kind": "synthetic_starter",
+  "browser_executed": false,
+  "cases": [
+    {
+      "environment": "dev",
+      "scenario": "PS_01"
+    },
+    {
+      "environment": "par",
+      "scenario": "PS_01"
+    },
+    {
+      "environment": "par",
+      "scenario": "PS_02"
+    },
+    {
+      "environment": "par",
+      "scenario": "PS_05"
+    }
+  ],
+  "copied_sources": [
+    {
+      "path": "recorded_journey_pipeline.py",
+      "sha256": "e47f3ac1f0fd485692c45743aef291767f05a47b0346cf322bdb1abae9999e67"
+    },
+    {
+      "path": "docs/FRAMEWORK.md",
+      "sha256": "4a7ee26d0be694c4686f36a2028d23acc0f62f9875ceb0b9a099a48674753f8b"
+    },
+    {
+      "path": "docs/recorded_pipeline_reference.md",
+      "sha256": "89fe52e730daf8d8ed6ef3e5eb0152ace9c1a94c1b73f37dfdafbd75e3716c92"
+    }
+  ]
+}

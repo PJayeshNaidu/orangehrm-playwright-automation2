@@ -1,0 +1,659 @@
+{
+  "feature": "ContactUs",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name",
+          "data": "<Jane Doe>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Email",
+          "fieldKey": "Email",
+          "data": "<jane.doe@example.com>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Phone",
+          "fieldKey": "Phone",
+          "data": "<phone>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Subject",
+          "fieldKey": "Subject",
+          "data": "<Booking Inquiry for Suite>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Description",
+          "fieldKey": "description",
+          "data": "<Hello, I would like to inquire about suite availability and check-in policies.>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "visible",
+          "control": "HomePage_ctrl_auto",
+          "fieldKey": "HomePage_ctrl_auto",
+          "success_indicator": "- System confirms successful inquiry submission and displays a confirmation message to the guest user\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_lnk_AdminPanel",
+          "fieldKey": "Admin panel"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminPage",
+          "action": "visible",
+          "control": "AdminPage_txt_Username",
+          "fieldKey": "Username",
+          "success_indicator": "- System loads the admin login page at \"/admin\" showing Username and Password fields\u2014 [AdminPage | expect_visible | AdminPage_txt_Username]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<passwrod>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "click",
+          "control": "AdminPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "click",
+          "control": "AdminPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminRoomsPage",
+          "action": "visible",
+          "control": "AdminRoomsPage_ctrl_auto",
+          "fieldKey": "AdminRoomsPage_ctrl_auto",
+          "success_indicator": "- System navigates the authenticated admin user to the rooms overview dashboard at \"/admin/rooms\"\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminRoomsPage",
+          "action": "click",
+          "control": "AdminRoomsPage_btn_Logout",
+          "fieldKey": "Logout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "visible",
+          "control": "HomePage_ctrl_auto",
+          "fieldKey": "HomePage_ctrl_auto",
+          "success_indicator": "- System redirects the user back to the landing page at \"/\" after logout\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "Jane Doe": ""
+        },
+        {
+          "jane.doe@example.com": ""
+        },
+        {
+          "phone": ""
+        },
+        {
+          "Booking Inquiry for Suite": ""
+        },
+        {
+          "Hello, I would like to inquire about suite availability and check-in policies.": ""
+        },
+        {
+          "admin": ""
+        },
+        {
+          "passwrod": ""
+        },
+        {
+          "password": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Submits a booking inquiry and then accesses the admin rooms overview after authenticating as admin so that Ensures the full flow from contact form usage through admin dashboard access works under authentication and session rules \u2026 having permissions Guest access to homepage and contact form under authentication rules; admin access to /admin and /admin/rooms after successful authentication",
+        "- Guest user navigates to the hotel website landing page at \"/\"\u2014 [HomePage | navigate | data: /]",
+        "[SKIP_PLACEHOLDER_CONTROL] - Guest user scrolls down the page to reach the contact section\u2014 [HomePage | hover | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Guest user scrolls down the page to reach the contact section\">>",
+        "- System verifies the user is authenticated before displaying the contact form fields\u2014 [HomePage | expect_visible | HomePage_txt_Name]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System confirms successful inquiry submission and displays a confirmation message to the guest user\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System navigates the authenticated admin user to the rooms overview dashboard at \"/admin/rooms\"\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Admin user verifies that the rooms overview dashboard with fields roomname, type, accessible, roomprice, and featurecheck is displayed\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System redirects the user back to the landing page at \"/\" after logout\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact section visibility and loading in viewport (Rule: BR-SESSION-01, BR-LOG-01)",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a GUEST_USER I want to Scrolls the homepage until the contact section is visible and fully loaded so that Verifies that the contact section appears correctly in the viewport under a valid session and is logged \u2026 having permissions Guest access to homepage with a valid session; contact section visibility under session rules",
+        "- Guest user is on the homepage at \"/\" with an active session\u2014 [HomePage | navigate | data: /]",
+        "[SKIP_PLACEHOLDER_CONTROL] - Guest user scrolls down the page towards the contact section\u2014 [HomePage | hover | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Guest user scrolls down the page towards the contact section\">>",
+        "- System ensures the contact section is fully loaded with all form fields visible\u2014 [HomePage | expect_visible | HomePage_txt_Name]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name",
+          "data": "<Jane Doe>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Email",
+          "fieldKey": "Email",
+          "data": "<jane.doe@example.com>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Phone",
+          "fieldKey": "Phone",
+          "data": "<phone>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Subject",
+          "fieldKey": "Subject",
+          "data": "<Booking Inquiry for Suite>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Description",
+          "fieldKey": "description",
+          "data": "<Hello, I would like to inquire about suite availability and check-in policies.>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "visible",
+          "control": "HomePage_ctrl_auto",
+          "fieldKey": "HomePage_ctrl_auto",
+          "success_indicator": "- System displays a success confirmation message for the inquiry submission\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "Jane Doe": ""
+        },
+        {
+          "jane.doe@example.com": ""
+        },
+        {
+          "phone": ""
+        },
+        {
+          "Booking Inquiry for Suite": ""
+        },
+        {
+          "Hello, I would like to inquire about suite availability and check-in policies.": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Fills all required contact form fields with valid data and submits so that Ensures that a fully valid contact form passes field-level and form-level validation and submits successfully \u2026 having permissions Authenticated guest session required to use and submit the contact form",
+        "- Authenticated guest user views the contact form on \"/\" with all fields visible\u2014 [HomePage | expect_visible | HomePage_txt_Name]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System displays a success confirmation message for the inquiry submission\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form blocked when Name field is invalid (Rule: BR-FORM-01, BR-FORM-06)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Name",
+          "fieldKey": "Name"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a GUEST_USER I want to Attempts to submit the contact form with an invalid Name value so that Verifies that invalid Name input prevents submission and shows an error message \u2026 having permissions Authenticated guest session required to access the contact form; form validation must enforce Name requirements",
+        "- Authenticated guest user views the contact form on \"/\"\u2014 [HomePage | expect_visible | HomePage_txt_Name]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form blocked when Email field is invalid (Rule: BR-FORM-02, BR-FORM-06)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Email",
+          "fieldKey": "Email",
+          "data": "<invalid-email-format>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        }
+      ],
+      "examples": [
+        {
+          "invalid-email-format": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Attempts to submit the contact form with an invalid Email value so that Ensures invalid email format prevents submission and shows an appropriate error \u2026 having permissions Authenticated guest session required to access the contact form; form validation must enforce Email requirements",
+        "- Authenticated guest user views the contact form on \"/\"\u2014 [HomePage | expect_visible | HomePage_txt_Email]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form blocked when Phone field is invalid (Rule: BR-FORM-03, BR-FORM-06)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Phone",
+          "fieldKey": "Phone",
+          "data": "<invalid-phone>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        }
+      ],
+      "examples": [
+        {
+          "invalid-phone": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Attempts to submit the contact form with an invalid Phone value so that Verifies that malformed phone numbers prevent submission and trigger an error message \u2026 having permissions Authenticated guest session required to access the contact form; form validation must enforce Phone requirements",
+        "- Authenticated guest user views the contact form on \"/\"\u2014 [HomePage | expect_visible | HomePage_txt_Phone]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form blocked when Subject field is invalid (Rule: BR-FORM-04, BR-FORM-06)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Subject",
+          "fieldKey": "Subject",
+          "data": "<Hi>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        }
+      ],
+      "examples": [
+        {
+          "Hi": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Attempts to submit the contact form with an invalid Subject value so that Ensures that missing or too-short subject values prevent submission and show an error \u2026 having permissions Authenticated guest session required to access the contact form; form validation must enforce Subject requirements",
+        "- Authenticated guest user views the contact form on \"/\"\u2014 [HomePage | expect_visible | HomePage_txt_Subject]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form blocked when Description field is invalid (Rule: BR-FORM-05, BR-FORM-06)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Description",
+          "fieldKey": "description",
+          "data": "<Short>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        }
+      ],
+      "examples": [
+        {
+          "Short": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Attempts to submit the contact form with an invalid Description value so that Verifies that missing or too-short descriptions prevent submission and show an error \u2026 having permissions Authenticated guest session required to access the contact form; form validation must enforce Description requirements",
+        "- Authenticated guest user views the contact form on \"/\"\u2014 [HomePage | expect_visible | HomePage_txt_Description]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Contact form submission blocked when session expires before submit (Rule: BR-SESSION-01, BR-FORM-06)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Description",
+          "fieldKey": "description",
+          "data": "<Valid description before session expiry>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Submit",
+          "fieldKey": "Submit"
+        }
+      ],
+      "examples": [
+        {
+          "Valid description before session expiry": ""
+        }
+      ],
+      "notes": [
+        "As a GUEST_USER I want to Fills the contact form but attempts submission after the session has expired so that Ensures that an expired session blocks inquiry submission and informs the user \u2026 having permissions Guest session initially active then expired; submission must be blocked when session is invalid",
+        "- Guest user initially has an active session and views the contact form on \"/\"\u2014 [HomePage | expect_visible | HomePage_txt_Name]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Unauthenticated user blocked from using contact form (Rule: BR-AUTH-01)",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a GUEST_USER I want to Accesses the homepage without authentication and attempts to use the contact form so that Verifies that unauthenticated users cannot submit inquiries and are guided to authenticate \u2026 having permissions Unauthenticated guest access to homepage; contact form usage restricted without authentication",
+        "- Guest user navigates to the homepage at \"/\" without an authenticated session\u2014 [HomePage | navigate | data: /]",
+        "[SKIP_PLACEHOLDER_CONTROL] - Unauthenticated user scrolls to the contact section and attempts to interact with the contact form\u2014 [HomePage | hover | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Unauthenticated user scrolls to the contact section and attempts to interact with the contact form\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Navigation to admin panel from homepage and access control (Rule: BR-NAV-01, BR-LOG-03)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_lnk_AdminPanel",
+          "fieldKey": "Admin panel"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminPage",
+          "action": "visible",
+          "control": "AdminPage_txt_Username",
+          "fieldKey": "Username",
+          "success_indicator": "- Admin login page at \"/admin\" is displayed instead of the rooms overview dashboard\u2014 [AdminPage | expect_visible | AdminPage_txt_Username]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a GUEST_USER I want to Uses the footer link to navigate to the admin panel from the homepage so that Ensures that the admin panel link navigates correctly and does not grant admin access without authentication \u2026 having permissions Guest access to homepage and admin login page; admin rooms overview restricted until authentication",
+        "- Guest user is on the homepage at \"/\" and can see the footer\u2014 [HomePage | expect_visible | HomePage_lnk_AdminPanel]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<passwrod>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "click",
+          "control": "AdminPage_btn_Login",
+          "fieldKey": "Login"
+        }
+      ],
+      "examples": [
+        {
+          "admin": ""
+        },
+        {
+          "passwrod": ""
+        }
+      ],
+      "notes": [
+        "As a ADMIN_USER I want to Attempts to log in to the admin portal with an incorrect password so that Verifies that invalid admin credentials do not grant access and produce an error \u2026 having permissions Admin login permission required; rooms overview access denied on failed authentication",
+        "- Admin user is on the admin login page at \"/admin\"\u2014 [AdminPage | navigate | data: /admin]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Username",
+          "fieldKey": "Username",
+          "data": "<admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "fill",
+          "control": "AdminPage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminPage",
+          "action": "click",
+          "control": "AdminPage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AdminRoomsPage",
+          "action": "visible",
+          "control": "AdminRoomsPage_ctrl_auto",
+          "fieldKey": "AdminRoomsPage_ctrl_auto",
+          "success_indicator": "- Admin rooms overview dashboard at \"/admin/rooms\" is displayed\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "admin": ""
+        },
+        {
+          "password": ""
+        }
+      ],
+      "notes": [
+        "As a ADMIN_USER I want to Logs in to the admin portal with valid credentials and accesses the rooms overview dashboard so that Ensures that correct admin credentials grant access to the rooms overview dashboard \u2026 having permissions Admin login permission required; rooms overview access granted on successful authentication",
+        "- Admin user is on the admin login page at \"/admin\" after a failed attempt\u2014 [AdminPage | expect_visible | AdminPage_txt_Username]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Admin rooms overview dashboard at \"/admin/rooms\" is displayed\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Rooms overview dashboard fields presence and loading state",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a ADMIN_USER I want to Views the rooms overview dashboard after login so that Verifies that the rooms overview dashboard fields and loading behavior are correct \u2026 having permissions Authenticated admin session required to view rooms overview dashboard",
+        "- Admin user is authenticated and on the rooms overview dashboard at \"/admin/rooms\"\u2014 [AdminRoomsPage | navigate | data: /admin/rooms]",
+        "- Admin user sees the fields roomname, type, accessible, roomprice, and featurecheck on the dashboard\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Admin user sees the fields roomname, type, accessible, roomprice, and featurecheck on the dashboard\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Admin logout terminates session and redirects to homepage (Rule: BR-ADMIN-02, BR-LOG-04)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AdminRoomsPage",
+          "action": "click",
+          "control": "AdminRoomsPage_btn_Logout",
+          "fieldKey": "Logout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "HomePage",
+          "action": "visible",
+          "control": "HomePage_ctrl_auto",
+          "fieldKey": "HomePage_ctrl_auto",
+          "success_indicator": "- System redirects the user to the homepage at \"/\" after logout\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a ADMIN_USER I want to Clicks Logout from the rooms overview dashboard so that Ensures that logout ends the admin session and returns the user to the public homepage \u2026 having permissions Authenticated admin session required to access logout; session must be terminated on logout",
+        "- Admin user is on the rooms overview dashboard at \"/admin/rooms\" with an active admin session\u2014 [AdminRoomsPage | expect_visible | AdminRoomsPage_btn_Logout]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System redirects the user to the homepage at \"/\" after logout\">>",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

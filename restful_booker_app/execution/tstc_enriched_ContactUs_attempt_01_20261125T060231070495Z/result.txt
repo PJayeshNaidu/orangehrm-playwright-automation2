@@ -1,0 +1,3 @@
+FAILED
+Fingerprint: 496b9bd943411d2479306bda8502ee1339753b9ecc50ed5e250653d98572a0a6
+Repair disabled; stopping after evidence capture.

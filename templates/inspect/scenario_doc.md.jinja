@@ -1,0 +1,19 @@
+# Scenario: {{ title }}
+
+## Intent
+{{ intent }}
+
+## High-level Steps
+{%- for s in steps -%}
+- {{ s }}
+{%- endfor %}
+
+## Extracted Keywords
+- {{ keywords|join(', ') }}
+
+## Relevant Excerpts
+{%- for snip in snippets -%}
+> {{ snip|replace('\n', '\n> ') }}
+
+{%- endfor %}
+

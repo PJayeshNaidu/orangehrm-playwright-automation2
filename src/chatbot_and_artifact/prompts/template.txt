@@ -1,0 +1,10 @@
+# Application Flow: {feature_name}
+
+## Simple Flow
+{simple_flow}
+
+## Navigation Elements
+{navigation_summary}
+
+## Functional Context
+{context_summary}

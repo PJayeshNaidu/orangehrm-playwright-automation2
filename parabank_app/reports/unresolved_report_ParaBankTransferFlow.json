@@ -1,0 +1,12 @@
+{
+  "summary": {
+    "total_steps": 14,
+    "unresolved_count": 0,
+    "unresolved_percentage": 0.0,
+    "scenarios_affected": 0,
+    "scenarios_affected_names": []
+  },
+  "unresolved_steps": [],
+  "by_pipeline_step": {},
+  "by_reason_type": {}
+}

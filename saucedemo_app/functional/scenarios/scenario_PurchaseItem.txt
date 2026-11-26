@@ -1,0 +1,1 @@
+User logs in with standard_user and secret_sauce, adds Sauce Labs Backpack to the shopping cart, navigates to the cart, clicks checkout, fills First Name John, Last Name Doe, Zip Code 12345, clicks continue, clicks finish, verifies confirmation message Thank you for your order!, and logs out.

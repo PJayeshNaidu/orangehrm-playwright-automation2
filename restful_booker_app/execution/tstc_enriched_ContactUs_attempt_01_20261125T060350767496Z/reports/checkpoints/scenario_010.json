@@ -1,0 +1,9 @@
+{
+  "scenario": "Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+  "url": "https://automationintesting.online/admin",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

@@ -1,0 +1,8 @@
+User logs into SauceDemo with username 'standard_user' and password 'secret_sauce'.
+On the products inventory page, user adds items to the shopping cart, views cart, continues shopping, and updates cart items.
+User clicks Checkout button on cart page.
+On the checkout information page, user enters First Name 'aron', Last Name 'micheal', and Postal Code '12345'.
+User clicks Continue.
+On the checkout overview page, user verifies order items and clicks Finish button.
+User verifies checkout completion and confirmation.
+User navigates menu and logs out of SauceDemo.

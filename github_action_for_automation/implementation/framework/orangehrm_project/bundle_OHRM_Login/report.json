@@ -1,0 +1,17 @@
+{
+  "raw_log": "app_json_OHRM_Login.json",
+  "recorded_actions": 6,
+  "steps": 6,
+  "checks": {
+    "url": 2
+  },
+  "not_turned_into_checks": {
+    "loading/unnamed/volatile popups": 1
+  },
+  "pages": {
+    "WebPhpLoginPage": 3,
+    "WebPhpDashboardPage": 3
+  },
+  "skipped": [],
+  "suspect_values": []
+}

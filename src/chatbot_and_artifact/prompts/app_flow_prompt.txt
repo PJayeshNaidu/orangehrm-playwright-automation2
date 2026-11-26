@@ -1,0 +1,16 @@
+Output:
+- Only a Mermaid flowchart (no additional text) using proper Mermaid flowchart syntax
+- Use flowchart TD (top-to-bottom) or graph TD- User actions in rounded boxes: (Action)
+- System processes in rectangular boxes: [Process]
+- Decision points in diamond shapes: {{Decision?}}
+- Label arrows when useful
+- Clear Start and End nodes
+- Do not include URLs; keep the diagram clean
+
+Scope constraints:
+- Strictly focus on this feature only: {feature_name}
+- Ignore any unrelated endpoints/pages in the Context- Do not introduce flows not explicitly tied to this feature (e.g., do not include Transfer Funds unless explicitly part of {feature_name})
+- Avoid curly braces in node labels. Use colon parameters instead (e.g., /loans/:loanId instead of /loans/{{loanId}}).
+
+Focus on creating an accurate, detailed diagram that captures the complete user journey and system interactions for this feature.
+

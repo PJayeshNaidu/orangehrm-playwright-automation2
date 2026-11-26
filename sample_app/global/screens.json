@@ -1,0 +1,353 @@
+{
+  "screens": [
+    {
+      "screen_name": "UnknownScreen",
+      "stable_id": "Unknownscreen_E7BB1D",
+      "fields": {},
+      "popups": [
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Loan Application Submitted Successfully!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Loan Application Submitted Successfully!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Loan Application Submitted Successfully!",
+          "source": "learn"
+        }
+      ],
+      "messages": [
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Loan Application Submitted Successfully!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Loan Application Submitted Successfully!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Loan Application Submitted Successfully!",
+          "source": "learn"
+        }
+      ],
+      "verification_candidates": [],
+      "screenshot_samples": [
+        "app_json_LoanReqApproval_screens/step_001_req.png",
+        "app_json_LoanReqApproval_screens/step_001_req.png",
+        "app_json_LoanReqApproval_screens/step_002_dom.png"
+      ]
+    },
+    {
+      "screen_name": "UnknownScreen",
+      "stable_id": "Unknownscreen_E7BB1D",
+      "fields": {},
+      "popups": [
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Insufficient balance!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Insufficient balance!",
+          "source": "learn"
+        }
+      ],
+      "messages": [
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-success:nth-of-type(1)",
+          "type": "banner",
+          "severity": "success",
+          "messageText": "Transaction Successful!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Transaction failed! Please try again.",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Insufficient balance!",
+          "source": "learn"
+        },
+        {
+          "selector": "div#root > div > div.d-flex > div.container.d-flex:nth-of-type(2) > div.card.p-4 > div.alert.alert-danger",
+          "type": "banner",
+          "severity": "error",
+          "messageText": "\u274c Insufficient balance!",
+          "source": "learn"
+        }
+      ],
+      "verification_candidates": [],
+      "screenshot_samples": [
+        "app_json_TranferFunds_screens/step_001_req.png",
+        "app_json_TranferFunds_screens/step_001_req.png",
+        "app_json_TranferFunds_screens/step_002_dom.png"
+      ]
+    }
+  ],
+  "metadata": {
+    "generated_at": "2025-11-25T06:04:15.457246+00:00",
+    "source_app_json": [
+      "sample_app\\raw_logs\\app_json_LoanReqApproval.json",
+      "sample_app\\raw_logs\\app_json_TransferFunds.json"
+    ],
+    "source_ocr_files": [
+      "sample_app\\raw_logs\\screens_ocr_LoanReqApproval.json",
+      "sample_app\\raw_logs\\screens_ocr_TransferFunds.json"
+    ]
+  }
+}

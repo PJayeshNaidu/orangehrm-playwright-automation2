@@ -1,0 +1,22 @@
+--- C:\temp\Packaged-mss-qe-scripts-generator-workflow\restful_booker_app\features\tstc_enriched_ContactFlow.feature
++++ C:\temp\Packaged-mss-qe-scripts-generator-workflow\restful_booker_app\features\tstc_enriched_ContactFlow.feature
+@@ -22,8 +22,7 @@
+ 
+     Examples:
+       | name     | email                | phone_2     | subject                            | description                                                                           | username | password |
+-      | John Doe | john.doe@example.com | 12345678901 | Booking Inquiry for booking  suite | Hello, I would like to inquire about suite availability and
+-      check-in policies.  | admin    | password |
++      | John Doe | john.doe@example.com | 12345678901 | Booking Inquiry for booking  suite | Hello, I would like to inquire about suite availability and check-in policies.  | admin    | password |
+ 
+   @ContactFlow_Scenario2
+   Scenario: Homepage contact section visibility via scrolling (Rule: CF-CONTACT-001)
+@@ -41,8 +40,7 @@
+ 
+     Examples:
+       | name     | email                | phone_2     | subject                            | description                                                                           |
+-      | John Doe | john.doe@example.com | 12345678901 | Booking Inquiry for booking  suite | Hello, I would like to inquire about suite availability and
+-      check-in policies.  |
++      | John Doe | john.doe@example.com | 12345678901 | Booking Inquiry for booking  suite | Hello, I would like to inquire about suite availability and check-in policies.  |
+ 
+   @ContactFlow_Scenario4
+   Scenario Outline: Contact form blocked when required Name field is blank (Rule: CF-CONTACT-NAME-001)

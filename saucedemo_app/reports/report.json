@@ -1,0 +1,249 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "hardcore_plan-(composite);end-to-end-purchase-and-logout-with-valid-standard_user-credentials",
+        "keyword": "Scenario Outline",
+        "line": 29,
+        "name": "End-to-end purchase and logout with valid standard_user credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 29341534700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1381999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I fill \"standard_user\" into \"Username\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:160"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 507628400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I fill \"secret_sauce\" into \"Password\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:160"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 52614300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I click \"Login\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 104667699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I click \"Add to cart\" on \"InventoryHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 139845500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "I click \"2\" on \"InventoryHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 120904699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I click \"Remove\" on \"CartHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24135486300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I click \"Checkout\" on \"CartHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 104656699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I fill \"Alex\" into \"First Name\" on \"CheckoutStepOneHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:160"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62576600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I fill \"Morgan\" into \"Last Name\" on \"CheckoutStepOneHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:160"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51542399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I fill \"94103\" into \"Zip/Postal Code\" on \"CheckoutStepOneHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:160"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 52788300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I click \"Continue\" on \"CheckoutStepOneHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 106333599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "I click \"Finish\" on \"CheckoutStepTwoHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 99166299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "I click \"Open Menu\" on \"CheckoutCompleteHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 82121899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "I click \"Logout\" on \"CheckoutCompleteHtmlPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 100668599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@CHAIN_hardcore_plan",
+            "line": 1
+          },
+          {
+            "name": "@DRIVER_HardcoreCheckoutFlow_Scenario1",
+            "line": 2
+          },
+          {
+            "name": "@HardcoreCheckoutFlow_Scenario1",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "hardcore_plan-(composite)",
+    "line": 3,
+    "keyword": "Feature",
+    "name": "hardcore_plan (Composite)",
+    "tags": [
+      {
+        "name": "@CHAIN_hardcore_plan",
+        "line": 1
+      },
+      {
+        "name": "@DRIVER_HardcoreCheckoutFlow_Scenario1",
+        "line": 2
+      }
+    ],
+    "uri": "src\\features\\hardcore_plan.feature"
+  }
+]

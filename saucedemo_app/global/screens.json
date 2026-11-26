@@ -1,0 +1,762 @@
+{
+  "screens": [
+    {
+      "screen_name": "UnknownScreen",
+      "stable_id": "Unknownscreen_E7BB1D",
+      "fields": {
+        "user_name": {
+          "selector": "input#user-name",
+          "label": "Username",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "password": {
+          "selector": "input#password",
+          "label": "Password",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "login_button": {
+          "selector": "input#login-button",
+          "label": "login_button",
+          "value": "Login",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "sort_products": {
+          "selector": "header#header_container > div.header_secondary_container:nth-of-type(2) > div.right_component > span.select_container > select.product_sort_container",
+          "label": "Sort products",
+          "value": "az",
+          "readonly": false,
+          "mandatory": false,
+          "type": "dropdown",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "firstname": {
+          "selector": "input#first-name",
+          "label": "First Name",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "currency",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "lastname": {
+          "selector": "input#last-name",
+          "label": "Last Name",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "postalcode": {
+          "selector": "input#postal-code",
+          "label": "Zip/Postal Code",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "continue": {
+          "selector": "input#continue",
+          "label": "continue",
+          "value": "Continue",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        }
+      },
+      "popups": [],
+      "messages": [],
+      "verification_candidates": [],
+      "screenshot_samples": [
+        "app_json_HardcoreCheckoutFlow_screens/step_001_dom.png",
+        "app_json_HardcoreCheckoutFlow_screens/step_001_load.png",
+        "app_json_HardcoreCheckoutFlow_screens/step_001_initial.png"
+      ]
+    },
+    {
+      "screen_name": "https://www.saucedemo.com/",
+      "stable_id": "HttpsWwwSaucedemoCom_F01A52",
+      "fields": {
+        "user_name": {
+          "selector": "input#user-name",
+          "label": "Username",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "password": {
+          "selector": "input#password",
+          "label": "Password",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "login_button": {
+          "selector": "input#login-button",
+          "label": "login_button",
+          "value": "Login",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "sort_products": {
+          "selector": "header#header_container > div.header_secondary_container:nth-of-type(2) > div.right_component > span.select_container > select.product_sort_container",
+          "label": "Sort products",
+          "value": "az",
+          "readonly": false,
+          "mandatory": false,
+          "type": "dropdown",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "firstname": {
+          "selector": "input#first-name",
+          "label": "First Name",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "currency",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "lastname": {
+          "selector": "input#last-name",
+          "label": "Last Name",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "postalcode": {
+          "selector": "input#postal-code",
+          "label": "Zip/Postal Code",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "continue": {
+          "selector": "input#continue",
+          "label": "continue",
+          "value": "Continue",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        }
+      },
+      "popups": [],
+      "messages": [],
+      "verification_candidates": [],
+      "screenshot_samples": [
+        "app_json_HardcoreCheckoutFlow_v2_screens/step_001_nav.png",
+        "app_json_HardcoreCheckoutFlow_v2_screens/step_001_nav.png",
+        "app_json_HardcoreCheckoutFlow_v2_screens/step_001_dom.png"
+      ]
+    },
+    {
+      "screen_name": "https://www.saucedemo.com/",
+      "stable_id": "HttpsWwwSaucedemoCom_F01A52",
+      "fields": {
+        "user_name": {
+          "selector": "input#user-name",
+          "label": "Username",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "password": {
+          "selector": "input#password",
+          "label": "Password",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "login_button": {
+          "selector": "input#login-button",
+          "label": "login_button",
+          "value": "Login",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "sort_products": {
+          "selector": "header#header_container > div.header_secondary_container:nth-of-type(2) > div.right_component > span.select_container > select.product_sort_container",
+          "label": "Sort products",
+          "value": "az",
+          "readonly": false,
+          "mandatory": false,
+          "type": "dropdown",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "firstname": {
+          "selector": "input#first-name",
+          "label": "First Name",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "currency",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "lastname": {
+          "selector": "input#last-name",
+          "label": "Last Name",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "postalcode": {
+          "selector": "input#postal-code",
+          "label": "Zip/Postal Code",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "continue": {
+          "selector": "input#continue",
+          "label": "continue",
+          "value": "Continue",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        }
+      },
+      "popups": [],
+      "messages": [],
+      "verification_candidates": [],
+      "screenshot_samples": [
+        "app_json_HardcoreCheckoutFlow_v3_screens/step_001_nav.png",
+        "app_json_HardcoreCheckoutFlow_v3_screens/step_001_nav.png",
+        "app_json_HardcoreCheckoutFlow_v3_screens/step_001_dom.png"
+      ]
+    },
+    {
+      "screen_name": "UnknownScreen",
+      "stable_id": "Unknownscreen_E7BB1D",
+      "fields": {
+        "user_name": {
+          "selector": "input#user-name",
+          "label": "Username",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "password": {
+          "selector": "input#password",
+          "label": "Password",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "login_button": {
+          "selector": "input#login-button",
+          "label": "login_button",
+          "value": "Login",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "sort_products": {
+          "selector": "header#header_container > div.header_secondary_container:nth-of-type(2) > div.right_component > span.select_container > select.product_sort_container",
+          "label": "Sort products",
+          "value": "az",
+          "readonly": false,
+          "mandatory": false,
+          "type": "dropdown",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "firstname": {
+          "selector": "input#first-name",
+          "label": "First Name",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "currency",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "lastname": {
+          "selector": "input#last-name",
+          "label": "Last Name",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "postalcode": {
+          "selector": "input#postal-code",
+          "label": "Zip/Postal Code",
+          "value": null,
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        },
+        "continue": {
+          "selector": "input#continue",
+          "label": "continue",
+          "value": "Continue",
+          "readonly": false,
+          "mandatory": false,
+          "type": "text",
+          "ocr_text": null,
+          "display": false,
+          "user_marked_verification": false
+        }
+      },
+      "popups": [
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        }
+      ],
+      "messages": [
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3) > h3",
+          "type": "toast",
+          "severity": "info",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        },
+        {
+          "selector": "div#login_button_container > div.login-box > form > div.error-message-container.error:nth-of-type(3)",
+          "type": "inline_error",
+          "severity": "validation",
+          "messageText": "Epic sadface: Username and password do not match any user in this service",
+          "source": "learn"
+        }
+      ],
+      "verification_candidates": [],
+      "screenshot_samples": [
+        "app_json_PurchaseItem_screens/step_001_dom.png",
+        "app_json_PurchaseItem_screens/step_001_load.png",
+        "app_json_PurchaseItem_screens/step_001_initial.png"
+      ]
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-11-17T03:36:10.821816+00:00",
+    "source_app_json": [
+      "saucedemo_app\\raw_logs\\app_json_HardcoreCheckoutFlow.json",
+      "saucedemo_app\\raw_logs\\app_json_HardcoreCheckoutFlow_v2.json",
+      "saucedemo_app\\raw_logs\\app_json_HardcoreCheckoutFlow_v3.json",
+      "saucedemo_app\\raw_logs\\app_json_PurchaseItem.json"
+    ],
+    "source_ocr_files": [
+      "saucedemo_app\\raw_logs\\screens_ocr_HardcoreCheckoutFlow.json"
+    ]
+  }
+}

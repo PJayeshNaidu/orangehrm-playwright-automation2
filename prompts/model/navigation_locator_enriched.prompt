@@ -1,0 +1,14 @@
+# navigation_locator_enriched.prompt
+# No changes required for link inference fix.
+# This prompt is used ONLY if --llm is passed to enrich_navigation_locator.py.
+#
+# Variables:
+#  - {scenario_suffix}
+#  - {navigation_model}
+#  - {screens_ocr}
+#
+You are given a navigation locator model and OCR summaries. 
+Refine the model conservatively:
+- Do not delete existing pages or controls.
+- If you see missing verification candidates or obvious labels for inferred links, you may add label fields.
+Return ONLY valid JSON with top-level key "pages".

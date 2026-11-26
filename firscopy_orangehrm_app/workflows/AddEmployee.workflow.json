@@ -1,0 +1,661 @@
+{
+  "feature": "AddEmployee",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Nom d'utilisateur",
+          "data": "<Admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Mot de passe",
+          "data": "<admin123>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Connexion"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpDashboardPage",
+          "action": "visible",
+          "control": "WebPhpDashboardPage_ctrl_auto",
+          "fieldKey": "WebPhpDashboardPage_ctrl_auto",
+          "success_indicator": "- User views the dashboard page\u2014 [WebPhpDashboardPage | expect_visible | WebPhpDashboardPage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpDashboardPage",
+          "action": "fill",
+          "control": "WebPhpDashboardPage_txt_Rechercher",
+          "fieldKey": "Rechercher",
+          "data": "<perfs>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpDashboardPage",
+          "action": "click",
+          "control": "WebPhpDashboardPage_lnk_MesInfos",
+          "fieldKey": "Mes Infos"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewPersonalDetailsEmpNumberPage",
+          "action": "click",
+          "control": "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_Dashboard",
+          "fieldKey": "Dashboard"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpDashboardPage",
+          "action": "click",
+          "control": "WebPhpDashboardPage_lnk_Pim",
+          "fieldKey": "PIM"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "visible",
+          "control": "WebPhpPimViewEmployeeListPage_ctrl_auto",
+          "fieldKey": "WebPhpPimViewEmployeeListPage_ctrl_auto",
+          "success_indicator": "- User views the Employee List page\u2014 [WebPhpPimViewEmployeeListPage | expect_visible | WebPhpPimViewEmployeeListPage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "click",
+          "control": "WebPhpPimViewEmployeeListPage_btn_Add",
+          "fieldKey": "Add"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "visible",
+          "control": "WebPhpPimAddEmployeePage_ctrl_auto",
+          "fieldKey": "WebPhpPimAddEmployeePage_ctrl_auto",
+          "success_indicator": "- User views the Add Employee page\u2014 [WebPhpPimAddEmployeePage | expect_visible | WebPhpPimAddEmployeePage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<Sarah>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Middlename",
+          "fieldKey": "Middle Name",
+          "data": "<Jane>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<Conor>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "click",
+          "control": "WebPhpPimAddEmployeePage_btn_Save",
+          "fieldKey": "Save"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpPimViewPersonalDetailsEmpNumberPage",
+          "action": "visible",
+          "control": "WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto",
+          "fieldKey": "WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto",
+          "success_indicator": "- User views the new employee Personal Details page\u2014 [WebPhpPimViewPersonalDetailsEmpNumberPage | expect_visible | WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewPersonalDetailsEmpNumberPage",
+          "action": "click",
+          "control": "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_EmployeeList",
+          "fieldKey": "Employee List"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "fill",
+          "control": "WebPhpPimViewEmployeeListPage_txt_TypeForHints",
+          "fieldKey": "Type for hints...",
+          "data": "<Sarah Conor>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "click",
+          "control": "WebPhpPimViewEmployeeListPage_btn_Rechercher",
+          "fieldKey": "Rechercher"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "visible",
+          "control": "WebPhpPimViewEmployeeListPage_ctrl_auto",
+          "fieldKey": "WebPhpPimViewEmployeeListPage_ctrl_auto",
+          "success_indicator": "- User verifies that the newly added employee appears in the search results\u2014 [WebPhpPimViewEmployeeListPage | expect_visible | WebPhpPimViewEmployeeListPage_ctrl_auto]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "selectMuiOption",
+          "control": "WebPhpPimViewEmployeeListPage_mnu_Dconnexion",
+          "fieldKey": "D\u00e9connexion",
+          "dropdownLabel": "Reason",
+          "optionKey": "d\u00e9connexion",
+          "defaultValue": "D\u00e9connexion"
+        }
+      ],
+      "examples": [
+        {
+          "Admin": ""
+        },
+        {
+          "admin123": ""
+        },
+        {
+          "perfs": ""
+        },
+        {
+          "Sarah": ""
+        },
+        {
+          "Jane": ""
+        },
+        {
+          "Conor": ""
+        },
+        {
+          "Sarah Conor": ""
+        },
+        {
+          "d\u00e9connexion": "D\u00e9connexion"
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Logs in, navigates through PIM, adds an employee, verifies via search, and logs out so that Validates complete provisioning and verification flow with consistent navigation and data \u2026 having permissions Requires authentication, PIM access, and add employee permission; PIM access blocked after logout",
+        "- User navigates to the login page\u2014 [WebPhpLoginPage | navigate | data: /web/index.php/auth/login]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User views the dashboard page\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User views the Employee List page\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User views the Add Employee page\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User views the new employee Personal Details page\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies date and gender fields formatting\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies that the newly added employee appears in the search results\">>",
+        "[MUI_SELECT] WebPhpPimViewEmployeeListPage_mnu_Dconnexion \u2192 dropdown: Reason, key: d\u00e9connexion, default: D\u00e9connexion",
+        "- User verifies that protected PIM pages are no longer accessible without re-authentication\u2014 [WebIndexPhpPimViewemployeelistPage | navigate | data: /web/index.php/pim/viewEmployeeList]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login input validation with empty username (Rule: BR-AUTH-002, BR-UX-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Mot de passe",
+          "data": "<admin123>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Connexion"
+        }
+      ],
+      "examples": [
+        {
+          "admin123": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Attempts login without entering a username so that Ensures username validation prevents authentication and shows actionable error \u2026 having permissions Requires access to login page; authentication should be blocked when username is empty",
+        "- User is on the login page\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the login page\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login input validation with empty password (Rule: BR-AUTH-003, BR-UX-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Nom d'utilisateur",
+          "data": "<Admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Connexion"
+        }
+      ],
+      "examples": [
+        {
+          "Admin": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Attempts login without entering a password so that Ensures password validation prevents authentication and shows actionable error \u2026 having permissions Requires access to login page; authentication should be blocked when password is empty",
+        "- User is on the login page\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the login page\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Authentication failure with invalid credentials (Rule: BR-AUTH-004)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Username",
+          "fieldKey": "Nom d'utilisateur",
+          "data": "<Admin>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "fill",
+          "control": "WebPhpLoginPage_txt_Password",
+          "fieldKey": "Mot de passe",
+          "data": "<wrong_password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpLoginPage",
+          "action": "click",
+          "control": "WebPhpLoginPage_btn_Login",
+          "fieldKey": "Connexion"
+        }
+      ],
+      "examples": [
+        {
+          "Admin": ""
+        },
+        {
+          "wrong_password": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Attempts login with incorrect username or password so that Verifies failed authentication keeps user on login page with error feedback \u2026 having permissions Requires access to login page; authentication must fail with invalid credentials",
+        "- User is on the login page\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the login page\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Unauthenticated access to PIM redirects to login (Rule: BR-AUTH-001, BR-PIM-001)",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a HUMAN RESOURCE EMPLOYEE I want to Attempts to access PIM Employee List without logging in so that Ensures protected PIM pages are not accessible without authentication \u2026 having permissions No authenticated session; PIM Employee List must be protected and require login",
+        "- User has no active authenticated session\u2014 [WebPhpLoginPage | expect_visible | WebPhpLoginPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User has no active authenticated session\">>",
+        "- User navigates directly to the Employee List page URL\u2014 [WebIndexPhpPimViewemployeelistPage | navigate | data: /web/index.php/pim/viewEmployeeList]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Add Employee mandatory first name validation (Rule: BR-EMP-001, BR-EMP-004)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Middlename",
+          "fieldKey": "Middle Name",
+          "data": "<Jane>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<Conor>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "click",
+          "control": "WebPhpPimAddEmployeePage_btn_Save",
+          "fieldKey": "Save"
+        }
+      ],
+      "examples": [
+        {
+          "Jane": ""
+        },
+        {
+          "Conor": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATOR I want to Attempts to save a new employee without a first name so that Ensures first name is required and prevents record creation when missing \u2026 having permissions Requires authenticated session with Add Employee access; save must be blocked when first name is empty",
+        "- User is authenticated and on the Add Employee page\u2014 [WebPhpPimAddEmployeePage | expect_visible | WebPhpPimAddEmployeePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is authenticated and on the Add Employee page\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Add Employee mandatory last name validation (Rule: BR-EMP-002, BR-EMP-004)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<Sarah>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Middlename",
+          "fieldKey": "Middle Name",
+          "data": "<Jane>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "click",
+          "control": "WebPhpPimAddEmployeePage_btn_Save",
+          "fieldKey": "Save"
+        }
+      ],
+      "examples": [
+        {
+          "Sarah": ""
+        },
+        {
+          "Jane": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATOR I want to Attempts to save a new employee without a last name so that Ensures last name is required and prevents record creation when missing \u2026 having permissions Requires authenticated session with Add Employee access; save must be blocked when last name is empty",
+        "- User is authenticated and on the Add Employee page\u2014 [WebPhpPimAddEmployeePage | expect_visible | WebPhpPimAddEmployeePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is authenticated and on the Add Employee page\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Add Employee middle name optional validation (Rule: BR-EMP-003)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<Sarah>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<Conor>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "click",
+          "control": "WebPhpPimAddEmployeePage_btn_Save",
+          "fieldKey": "Save"
+        }
+      ],
+      "examples": [
+        {
+          "Sarah": ""
+        },
+        {
+          "Conor": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATOR I want to Adds an employee without a middle name so that Confirms middle name can be omitted while still creating a valid employee record \u2026 having permissions Requires authenticated session with Add Employee access; save should succeed when middle name is empty",
+        "- User is authenticated and on the Add Employee page\u2014 [WebPhpPimAddEmployeePage | expect_visible | WebPhpPimAddEmployeePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is authenticated and on the Add Employee page\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Add Employee invalid characters in middle name (Rule: BR-EMP-003, BR-UX-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<Sarah>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Middlename",
+          "fieldKey": "Middle Name",
+          "data": "<invalid>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "fill",
+          "control": "WebPhpPimAddEmployeePage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<Conor>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimAddEmployeePage",
+          "action": "click",
+          "control": "WebPhpPimAddEmployeePage_btn_Save",
+          "fieldKey": "Save"
+        }
+      ],
+      "examples": [
+        {
+          "Sarah": ""
+        },
+        {
+          "invalid": ""
+        },
+        {
+          "Conor": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATOR I want to Attempts to save an employee with invalid characters in middle name so that Ensures invalid middle name input is rejected with clear error \u2026 having permissions Requires authenticated session with Add Employee access; save must be blocked when middle name contains invalid characters",
+        "- User is authenticated and on the Add Employee page\u2014 [WebPhpPimAddEmployeePage | expect_visible | WebPhpPimAddEmployeePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is authenticated and on the Add Employee page\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Employee List search with valid name and no results (Rule: BR-SEARCH-001, BR-SEARCH-002)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "fill",
+          "control": "WebPhpPimViewEmployeeListPage_txt_TypeForHints",
+          "fieldKey": "Type for hints...",
+          "data": "<Nonexistent Employee>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "click",
+          "control": "WebPhpPimViewEmployeeListPage_btn_Rechercher",
+          "fieldKey": "Rechercher"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "visible",
+          "control": "WebPhpPimViewEmployeeListPage_ctrl_auto",
+          "fieldKey": "WebPhpPimViewEmployeeListPage_ctrl_auto",
+          "success_indicator": "- User sees no employees in the search results and an informative message\u2014 [WebPhpPimViewEmployeeListPage | expect_visible | WebPhpPimViewEmployeeListPage_ctrl_auto]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [
+        {
+          "Nonexistent Employee": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Searches for an employee name that does not exist so that Verifies search executes and shows empty results with appropriate message \u2026 having permissions Requires authenticated session with access to Employee List; search must execute even when no results",
+        "- User is authenticated and on the Employee List page\u2014 [WebPhpPimViewEmployeeListPage | expect_visible | WebPhpPimViewEmployeeListPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is authenticated and on the Employee List page\">>",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User sees no employees in the search results and an informative message\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Employee List search input invalid characters (Rule: BR-SEARCH-001, BR-UX-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "fill",
+          "control": "WebPhpPimViewEmployeeListPage_txt_TypeForHints",
+          "fieldKey": "Type for hints...",
+          "data": "<script>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "click",
+          "control": "WebPhpPimViewEmployeeListPage_btn_Rechercher",
+          "fieldKey": "Rechercher"
+        }
+      ],
+      "examples": [
+        {
+          "script": ""
+        }
+      ],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Attempts search with prohibited characters in search input so that Ensures invalid search input is rejected and search not executed \u2026 having permissions Requires authenticated session with access to Employee List; search must be blocked when input contains prohibited characters",
+        "- User is authenticated and on the Employee List page\u2014 [WebPhpPimViewEmployeeListPage | expect_visible | WebPhpPimViewEmployeeListPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is authenticated and on the Employee List page\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Personal Details name consistency after Add Employee (Rule: BR-PERSONAL-001)",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a ADMINISTRATIVE USER I want to Compares name fields between Add Employee and Personal Details so that Ensures names displayed in Personal Details match those entered during creation \u2026 having permissions Requires prior successful Add Employee operation and access to Personal Details for the new employee",
+        "- User has just created an employee via Add Employee with \"Sarah\", \"Jane\", and \"Conor\"\u2014 [WebPhpPimAddEmployeePage | expect_visible | WebPhpPimAddEmployeePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User has just created an employee via Add Employee with \"Sarah\", \"Jane\", and \"Conor\"\">>",
+        "- User views the Personal Details page for the new employee\u2014 [WebPhpPimViewPersonalDetailsEmpNumberPage | expect_visible | WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User views the Personal Details page for the new employee\">>",
+        "- User verifies that firstname, middlename, and lastname fields show \"Sarah\", \"Jane\", and \"Conor\" respectively\u2014 [WebPhpPimViewPersonalDetailsEmpNumberPage | assert_text | WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto | data: Sarah Jane Conor]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies that firstname, middlename, and lastname fields show \"Sarah\", \"Jane\", and \"Conor\" respectively\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Logout terminates session and blocks further PIM access (Rule: BR-SESSION-002)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "WebPhpPimViewEmployeeListPage",
+          "action": "selectMuiOption",
+          "control": "WebPhpPimViewEmployeeListPage_mnu_Dconnexion",
+          "fieldKey": "D\u00e9connexion",
+          "dropdownLabel": "Reason",
+          "optionKey": "d\u00e9connexion",
+          "defaultValue": "D\u00e9connexion"
+        }
+      ],
+      "examples": [
+        {
+          "d\u00e9connexion": "D\u00e9connexion"
+        }
+      ],
+      "notes": [
+        "As a HUMAN RESOURCE EMPLOYEE I want to Logs out from Employee List and attempts to access PIM again so that Verifies logout invalidates session and enforces re-authentication for PIM \u2026 having permissions Requires authenticated session with access to Employee List; after logout, PIM access must be blocked until re-authentication",
+        "- User is authenticated and currently on the Employee List page\u2014 [WebPhpPimViewEmployeeListPage | expect_visible | WebPhpPimViewEmployeeListPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is authenticated and currently on the Employee List page\">>",
+        "[MUI_SELECT] WebPhpPimViewEmployeeListPage_mnu_Dconnexion \u2192 dropdown: Reason, key: d\u00e9connexion, default: D\u00e9connexion",
+        "- User attempts to navigate back to the Employee List page URL\u2014 [WebIndexPhpPimViewemployeelistPage | navigate | data: /web/index.php/pim/viewEmployeeList]",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "scenario": "End-to-end authenticated ContactFlow with admin login and logout (Rule: CF-AUTH-001, CF-SESSION-001)",
+  "url": "https://automationintesting.online/admin",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

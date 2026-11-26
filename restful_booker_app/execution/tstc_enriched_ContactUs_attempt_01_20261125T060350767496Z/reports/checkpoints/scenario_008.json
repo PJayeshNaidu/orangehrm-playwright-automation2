@@ -1,0 +1,9 @@
+{
+  "scenario": "Contact form submission blocked when session expires before submit (Rule: BR-SESSION-01, BR-FORM-06)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

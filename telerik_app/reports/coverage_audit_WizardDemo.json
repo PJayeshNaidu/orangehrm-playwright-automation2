@@ -1,0 +1,1076 @@
+{
+  "schema_version": "1.0",
+  "raw_log": "telerik_app\\raw_logs\\app_json_WizardDemo.json",
+  "workflow": "telerik_app\\workflows\\WizardDemo.workflow.json",
+  "summary": {
+    "raw_controls": 18,
+    "tested_controls": 18,
+    "untested_controls": 0,
+    "coverage_rate": 100.0
+  },
+  "tested_controls": [
+    {
+      "id": "aspnetcorewizardpage::gender",
+      "page": "AspnetCoreWizardPage",
+      "control": "Gender:",
+      "candidates": [
+        "Gender:",
+        "radio_Gender_",
+        "input#e9465aa6-3b6b-4f07-8321-4ea662c6b3fa",
+        "PersonalDetails.Gender",
+        "e9465aa6-3b6b-4f07-8321-4ea662c6b3fa",
+        "#e9465aa6-3b6b-4f07-8321-4ea662c6b3fa",
+        "radiobutton",
+        "true",
+        "The Gender field is required.",
+        "Female",
+        "//*[@id=\"PersonalDetails.Gender\"]/li[1]/span[1]/input[1]",
+        "//*[@id=\"wizard-1\"]/div[1]/div[1]/div[3]/div[1]/ul[1]/li[1]/span[1]/input[1]",
+        "input.k-radio",
+        "input[name=\"PersonalDetails.Gender\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/ul[1]/li[1]/span[1]/input[1]"
+      ],
+      "actions": [
+        "select_radio"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Female",
+      "metadata": {
+        "tag": "input",
+        "id": "e9465aa6-3b6b-4f07-8321-4ea662c6b3fa",
+        "name": "PersonalDetails.Gender",
+        "selector": "#e9465aa6-3b6b-4f07-8321-4ea662c6b3fa",
+        "value": "1"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 5,
+          "action": "select_radio"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 5,
+          "action": "select_radio"
+        },
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::paymentdetailscsvnumber",
+      "page": "AspnetCoreWizardPage",
+      "control": "PaymentDetails.CSVNumber",
+      "candidates": [
+        "PaymentDetails.CSVNumber",
+        "input_PaymentDetails_CSVNumber",
+        "input#PaymentDetails.CSVNumber",
+        "#PaymentDetails\\.CSVNumber",
+        "true",
+        "The CSVNumber field is required.",
+        "CSV code is incomplete",
+        "value:PaymentDetails.CSVNumber",
+        "maskedtextbox",
+        "CSV Number:",
+        "CSVNumber",
+        "000",
+        "//*[@id=\"wizard-2\"]/div[1]/div[1]/div[1]/div[3]/div[1]/span[1]/input[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[3]/div[1]/div[1]/div[1]/div[3]/div[1]/span[1]/input[1]",
+        "input.k-input-inner",
+        "input[name=\"PaymentDetails.CSVNumber\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[3]/div[1]/span[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "234",
+      "metadata": {
+        "tag": "input",
+        "id": "PaymentDetails.CSVNumber",
+        "name": "PaymentDetails.CSVNumber",
+        "selector": "#PaymentDetails\\.CSVNumber",
+        "value": "234"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 10,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 4,
+          "action": "fill"
+        },
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::paymentdetailscardholdername",
+      "page": "AspnetCoreWizardPage",
+      "control": "PaymentDetails.CardHolderName",
+      "candidates": [
+        "PaymentDetails.CardHolderName",
+        "input_PaymentDetails_CardHolderName",
+        "input#PaymentDetails.CardHolderName",
+        "#PaymentDetails\\.CardHolderName",
+        "true",
+        "The CardHolderName field is required.",
+        "value:PaymentDetails.CardHolderName",
+        "textbox",
+        "Card Holder Name:",
+        "CardHolderName",
+        "//*[@id=\"wizard-2\"]/div[1]/div[1]/div[1]/div[5]/div[1]/span[1]/input[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[3]/div[1]/div[1]/div[1]/div[5]/div[1]/span[1]/input[1]",
+        "input.k-input-inner",
+        "input[name=\"PaymentDetails.CardHolderName\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[5]/div[1]/span[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "aron micheal",
+      "metadata": {
+        "tag": "input",
+        "id": "PaymentDetails.CardHolderName",
+        "name": "PaymentDetails.CardHolderName",
+        "selector": "#PaymentDetails\\.CardHolderName",
+        "value": "aron micheal"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 12,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 6,
+          "action": "fill"
+        },
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::paymentdetailscardnumber",
+      "page": "AspnetCoreWizardPage",
+      "control": "PaymentDetails.CardNumber",
+      "candidates": [
+        "PaymentDetails.CardNumber",
+        "input_PaymentDetails_CardNumber",
+        "input#PaymentDetails.CardNumber",
+        "#PaymentDetails\\.CardNumber",
+        "true",
+        "The CardNumber field is required.",
+        "Card number is incomplete",
+        "value:PaymentDetails.CardNumber",
+        "maskedtextbox",
+        "Card Number:",
+        "CardNumber",
+        "0000-0000-0000-0000",
+        "//*[@id=\"wizard-2\"]/div[1]/div[1]/div[1]/div[2]/div[1]/span[1]/input[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/span[1]/input[1]",
+        "input.k-input-inner",
+        "input[name=\"PaymentDetails.CardNumber\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[2]/div[1]/span[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "1234-5678-9098-7654",
+      "metadata": {
+        "tag": "input",
+        "id": "PaymentDetails.CardNumber",
+        "name": "PaymentDetails.CardNumber",
+        "selector": "#PaymentDetails\\.CardNumber",
+        "value": "1234-5678-9098-7654"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 9,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::paymentdetailsexpirationdate",
+      "page": "AspnetCoreWizardPage",
+      "control": "PaymentDetails.ExpirationDate",
+      "candidates": [
+        "PaymentDetails.ExpirationDate",
+        "input_PaymentDetails_ExpirationDate",
+        "input#PaymentDetails.ExpirationDate",
+        "#PaymentDetails\\.ExpirationDate",
+        "true",
+        "The ExpirationDate field is required.",
+        "value:PaymentDetails.ExpirationDate",
+        "dateinput",
+        "Expiration Date:",
+        "ExpirationDate",
+        "//*[@id=\"wizard-2\"]/div[1]/div[1]/div[1]/div[4]/div[1]/span[1]/input[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[3]/div[1]/div[1]/div[1]/div[4]/div[1]/span[1]/input[1]",
+        "input.k-input-inner",
+        "input[name=\"PaymentDetails.ExpirationDate\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[4]/div[1]/span[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "01/2222",
+      "metadata": {
+        "tag": "input",
+        "id": "PaymentDetails.ExpirationDate",
+        "name": "PaymentDetails.ExpirationDate",
+        "selector": "#PaymentDetails\\.ExpirationDate",
+        "value": "01/2222"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 11,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 5,
+          "action": "fill"
+        },
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::paymentdetailspaymenttype",
+      "page": "AspnetCoreWizardPage",
+      "control": "PaymentDetails.PaymentType",
+      "candidates": [
+        "PaymentDetails.PaymentType",
+        "radio_PaymentDetails_PaymentType",
+        "input#visa",
+        "visa",
+        "#visa",
+        "//*[@id=\"wizard-2\"]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]",
+        "input.k-radio",
+        "input[name=\"PaymentDetails.PaymentType\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]/input[1]"
+      ],
+      "actions": [
+        "select_radio"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Visa",
+      "metadata": {
+        "tag": "input",
+        "id": "visa",
+        "name": "PaymentDetails.PaymentType",
+        "selector": "#visa",
+        "value": "Visa"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 8,
+          "action": "select_radio"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 2,
+          "action": "select_radio"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::personaldetailsabout",
+      "page": "AspnetCoreWizardPage",
+      "control": "PersonalDetails.About",
+      "candidates": [
+        "PersonalDetails.About",
+        "input_PersonalDetails_About",
+        "input#PersonalDetails.About",
+        "#PersonalDetails\\.About",
+        "value:PersonalDetails.About",
+        "textbox",
+        "About:(Optional)",
+        "About",
+        "//*[@id=\"wizard-1\"]/div[1]/div[1]/div[4]/div[1]/span[1]/input[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[2]/div[1]/div[1]/div[4]/div[1]/span[1]/input[1]",
+        "input.k-input-inner",
+        "input[name=\"PersonalDetails.About\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[2]/div[1]/div[1]/div[4]/div[1]/span[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "test",
+      "metadata": {
+        "tag": "input",
+        "id": "PersonalDetails.About",
+        "name": "PersonalDetails.About",
+        "selector": "#PersonalDetails\\.About",
+        "value": "test"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 6,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 6,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::personaldetailscountry",
+      "page": "AspnetCoreWizardPage",
+      "control": "PersonalDetails.Country",
+      "candidates": [
+        "PersonalDetails.Country",
+        "input_PersonalDetails_Country",
+        "input#PersonalDetails.Country",
+        "#PersonalDetails\\.Country",
+        "true",
+        "The Country field is required.",
+        "value:PersonalDetails.Country",
+        "autocomplete",
+        "Country:",
+        "Country",
+        "false",
+        "list",
+        "PersonalDetails.Country_listbox",
+        "//*[@id=\"wizard-1\"]/div[1]/div[1]/div[2]/div[1]/span[1]/input[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/input[1]",
+        "input.k-input-inner",
+        "input[name=\"PersonalDetails.Country\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "ger",
+      "metadata": {
+        "tag": "input",
+        "id": "PersonalDetails.Country",
+        "name": "PersonalDetails.Country",
+        "role": "combobox",
+        "selector": "#PersonalDetails\\.Country",
+        "value": "ger"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 4,
+          "action": "clickbytext"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 4,
+          "action": "clickbytext"
+        },
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::personaldetailsfullname",
+      "page": "AspnetCoreWizardPage",
+      "control": "PersonalDetails.FullName",
+      "candidates": [
+        "PersonalDetails.FullName",
+        "input_PersonalDetails_FullName",
+        "input#PersonalDetails.FullName",
+        "#PersonalDetails\\.FullName",
+        "true",
+        "The FullName field is required.",
+        "value:PersonalDetails.FullName",
+        "textbox",
+        "Full Name:",
+        "FullName",
+        "//*[@id=\"wizard-1\"]/div[1]/div[1]/div[1]/div[1]/span[1]/input[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/span[1]/input[1]",
+        "input.k-input-inner",
+        "input[name=\"PersonalDetails.FullName\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/span[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "aron",
+      "metadata": {
+        "tag": "input",
+        "id": "PersonalDetails.FullName",
+        "name": "PersonalDetails.FullName",
+        "selector": "#PersonalDetails\\.FullName",
+        "value": "aron"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Viewer role read-only access to wizard steps (Rule: WD-SCOPE-001, WD-UX-001)",
+          "step": 2,
+          "action": "visible"
+        },
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::clickdone",
+      "page": "AspnetCoreWizardPage",
+      "control": "click_Done",
+      "candidates": [
+        "click_Done",
+        "Done",
+        "div#wizard-2 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)",
+        "button",
+        "//*[@id=\"wizard-2\"]/div[2]/span[2]/button[2]",
+        "//*[@id=\"wizard\"]/div[2]/div[3]/div[2]/span[2]/button[2]",
+        "button.k-button-primary.k-focus",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[3]/div[2]/span[2]/button[2]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "label": "Done"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 13,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 1,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 7,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Submission error handling and retry on wizard form (Rule: WD-NAV-003, WD-VAL-001)",
+          "step": 1,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::clickgermany",
+      "page": "AspnetCoreWizardPage",
+      "control": "click_Germany",
+      "candidates": [
+        "click_Germany",
+        "Germany",
+        "ul#PersonalDetails.Country_listbox > li.k-list-item.k-hover > span.k-list-item-text",
+        "PersonalDetails.Country",
+        "#PersonalDetails\\.Country",
+        "//*[@id=\"PersonalDetails.Country_listbox\"]/li[1]/span[1]",
+        "//*[@id=\"PersonalDetails.Country-list\"]/div[3]/ul[1]/li[1]/span[1]",
+        "span.k-list-item-text",
+        "/html/body[1]/div[9]/div[1]/div[1]/div[1]/div[3]/ul[1]/li[1]/span[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "input",
+        "id": "PersonalDetails.Country",
+        "name": "PersonalDetails.Country",
+        "role": "combobox",
+        "selector": "#PersonalDetails\\.Country",
+        "value": "Germany"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 4,
+          "action": "clickbytext"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 4,
+          "action": "clickbytext"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::clicknext",
+      "page": "AspnetCoreWizardPage",
+      "control": "click_Next",
+      "candidates": [
+        "click_Next",
+        "Next",
+        "div#wizard-0 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary",
+        "button",
+        "//*[@id=\"wizard-0\"]/div[2]/span[2]/button[1]",
+        "//*[@id=\"wizard\"]/div[2]/div[1]/div[2]/span[2]/button[1]",
+        "button.k-button-primary.k-focus",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[1]/div[2]/span[2]/button[1]",
+        "div#wizard-1 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)",
+        "//*[@id=\"wizard-1\"]/div[2]/span[2]/button[2]",
+        "//*[@id=\"wizard\"]/div[2]/div[2]/div[2]/span[2]/button[2]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/form[1]/div[2]/div[2]/div[2]/span[2]/button[2]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "label": "Next"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 1,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 7,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Account details step blocks progression when invalid (Rule: WD-NAV-002, WD-VAL-004)",
+          "step": 1,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 1,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+          "step": 7,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Viewer role read-only access to wizard steps (Rule: WD-SCOPE-001, WD-UX-001)",
+          "step": 1,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::clickok",
+      "page": "AspnetCoreWizardPage",
+      "control": "click_OK",
+      "candidates": [
+        "click_OK",
+        "OK",
+        "html.k-meridian-main.kd-mode > body > div.k-dialog-wrapper:nth-of-type(15) > div.k-window.k-dialog:nth-of-type(2) > div.k-dialog-actions.k-actions:nth-of-type(3) > button.k-button",
+        "Done",
+        "/html/body[1]/div[15]/div[2]/div[3]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "label": "Done"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 13,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 14,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+          "step": 15,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 1,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+          "step": 7,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Submission error handling and retry on wizard form (Rule: WD-NAV-003, WD-VAL-001)",
+          "step": 1,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Post-submission confirmation acknowledgment requirement (Rule: WD-NAV-004, WD-CONF-002)",
+          "step": 1,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::democontent",
+      "page": "AspnetCoreWizardPage",
+      "control": "democontent",
+      "candidates": [
+        "democontent",
+        "input#DemoContent",
+        "DemoContent",
+        "//*[@id=\"repl-form\"]/input[2]",
+        "#DemoContent",
+        "input[name=\"DemoContent\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[3]/ul[1]/form[1]/input[2]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": null,
+      "metadata": {
+        "key": "democontent",
+        "selector": "input#DemoContent",
+        "tag": "input",
+        "input_type": "hidden",
+        "visible": false,
+        "hidden": true,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "strategies": [
+          {
+            "type": "id",
+            "value": "DemoContent"
+          },
+          {
+            "type": "name",
+            "value": "DemoContent"
+          },
+          {
+            "type": "xpath",
+            "value": "//*[@id=\"repl-form\"]/input[2]",
+            "anchor": "repl-form"
+          },
+          {
+            "type": "css",
+            "value": "#DemoContent"
+          },
+          {
+            "type": "css",
+            "value": "input[name=\"DemoContent\"]"
+          },
+          {
+            "type": "css",
+            "value": "input#DemoContent"
+          },
+          {
+            "type": "xpath-absolute",
+            "value": "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[3]/ul[1]/form[1]/input[2]"
+          }
+        ],
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::demourl",
+      "page": "AspnetCoreWizardPage",
+      "control": "demourl",
+      "candidates": [
+        "demourl",
+        "input#DemoUrl",
+        "DemoUrl",
+        "//*[@id=\"repl-form\"]/input[3]",
+        "#DemoUrl",
+        "input[name=\"DemoUrl\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[3]/ul[1]/form[1]/input[3]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": null,
+      "metadata": {
+        "key": "demourl",
+        "selector": "input#DemoUrl",
+        "tag": "input",
+        "input_type": "hidden",
+        "visible": false,
+        "hidden": true,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "strategies": [
+          {
+            "type": "id",
+            "value": "DemoUrl"
+          },
+          {
+            "type": "name",
+            "value": "DemoUrl"
+          },
+          {
+            "type": "xpath",
+            "value": "//*[@id=\"repl-form\"]/input[3]",
+            "anchor": "repl-form"
+          },
+          {
+            "type": "css",
+            "value": "#DemoUrl"
+          },
+          {
+            "type": "css",
+            "value": "input[name=\"DemoUrl\"]"
+          },
+          {
+            "type": "css",
+            "value": "input#DemoUrl"
+          },
+          {
+            "type": "xpath-absolute",
+            "value": "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[3]/ul[1]/form[1]/input[3]"
+          }
+        ],
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 2,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::field",
+      "page": "AspnetCoreWizardPage",
+      "control": "field",
+      "candidates": [
+        "field",
+        "div.body:nth-of-type(2) > div.section:nth-of-type(4) > div.sliderRow:nth-of-type(2) > div.sliderTrackWrap > div.sliderInputWrap:nth-of-type(1) > input.slider",
+        "//*[@id=\"demo-theme-customizer\"]/div[1]/div[2]/div[4]/div[2]/div[1]/div[1]/input[1]",
+        "//*[@id=\"demo-theme-customizer-panel\"]/div[1]/div[1]/div[2]/div[4]/div[2]/div[1]/div[1]/input[1]",
+        "input.slider",
+        "/html/body[1]/div[5]/div[1]/div[1]/div[2]/div[4]/div[2]/div[1]/div[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": "3",
+      "metadata": {
+        "key": "field",
+        "selector": "div.body:nth-of-type(2) > div.section:nth-of-type(4) > div.sliderRow:nth-of-type(2) > div.sliderTrackWrap > div.sliderInputWrap:nth-of-type(1) > input.slider",
+        "tag": "input",
+        "input_type": "range",
+        "visible": false,
+        "hidden": true,
+        "required": false,
+        "readonly": false,
+        "min": "0",
+        "max": "6",
+        "field_type": "text",
+        "value": "3",
+        "strategies": [
+          {
+            "type": "xpath",
+            "value": "//*[@id=\"demo-theme-customizer\"]/div[1]/div[2]/div[4]/div[2]/div[1]/div[1]/input[1]",
+            "anchor": "demo-theme-customizer"
+          },
+          {
+            "type": "xpath",
+            "value": "//*[@id=\"demo-theme-customizer-panel\"]/div[1]/div[1]/div[2]/div[4]/div[2]/div[1]/div[1]/input[1]",
+            "anchor": "demo-theme-customizer-panel"
+          },
+          {
+            "type": "css",
+            "value": "input.slider"
+          },
+          {
+            "type": "css",
+            "value": "div.body:nth-of-type(2) > div.section:nth-of-type(4) > div.sliderRow:nth-of-type(2) > div.sliderTrackWrap > div.sliderInputWrap:nth-of-type(1) > input.slider"
+          },
+          {
+            "type": "xpath-absolute",
+            "value": "/html/body[1]/div[5]/div[1]/div[1]/div[2]/div[4]/div[2]/div[1]/div[1]/input[1]"
+          }
+        ],
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::q",
+      "page": "AspnetCoreWizardPage",
+      "control": "q",
+      "candidates": [
+        "q",
+        "Search ...",
+        "div.kd-sub-nav:nth-of-type(2) > div.kd-search:nth-of-type(2) > div.kd-search-container > form > div.input-container > input.kd-input",
+        "input.kd-input",
+        "input[name=\"q\"]",
+        "/html/body[1]/div[2]/div[2]/div[1]/form[1]/div[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": null,
+      "metadata": {
+        "key": "q",
+        "selector": "div.kd-sub-nav:nth-of-type(2) > div.kd-search:nth-of-type(2) > div.kd-search-container > form > div.input-container > input.kd-input",
+        "tag": "input",
+        "role": "searchbox",
+        "label": "Search ...",
+        "normalized_label": "search ...",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "strategies": [
+          {
+            "type": "role",
+            "value": "Search ...",
+            "role": "searchbox"
+          },
+          {
+            "type": "label",
+            "value": "Search ..."
+          },
+          {
+            "type": "name",
+            "value": "q"
+          },
+          {
+            "type": "placeholder",
+            "value": "Search ..."
+          },
+          {
+            "type": "css",
+            "value": "input.kd-input"
+          },
+          {
+            "type": "css",
+            "value": "input[name=\"q\"]"
+          },
+          {
+            "type": "css",
+            "value": "div.kd-sub-nav:nth-of-type(2) > div.kd-search:nth-of-type(2) > div.kd-search-container > form > div.input-container > input.kd-input"
+          },
+          {
+            "type": "xpath-absolute",
+            "value": "/html/body[1]/div[2]/div[2]/div[1]/form[1]/div[1]/input[1]"
+          }
+        ],
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 4,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "aspnetcorewizardpage::themename",
+      "page": "AspnetCoreWizardPage",
+      "control": "themename",
+      "candidates": [
+        "themename",
+        "input#ThemeName",
+        "ThemeName",
+        "//*[@id=\"repl-form\"]/input[1]",
+        "#ThemeName",
+        "input[name=\"ThemeName\"]",
+        "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[3]/ul[1]/form[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": null,
+      "metadata": {
+        "key": "themename",
+        "selector": "input#ThemeName",
+        "tag": "input",
+        "input_type": "hidden",
+        "visible": false,
+        "hidden": true,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "strategies": [
+          {
+            "type": "id",
+            "value": "ThemeName"
+          },
+          {
+            "type": "name",
+            "value": "ThemeName"
+          },
+          {
+            "type": "xpath",
+            "value": "//*[@id=\"repl-form\"]/input[1]",
+            "anchor": "repl-form"
+          },
+          {
+            "type": "css",
+            "value": "#ThemeName"
+          },
+          {
+            "type": "css",
+            "value": "input[name=\"ThemeName\"]"
+          },
+          {
+            "type": "css",
+            "value": "input#ThemeName"
+          },
+          {
+            "type": "xpath-absolute",
+            "value": "/html/body[1]/main[1]/div[1]/div[1]/div[1]/div[2]/div[3]/ul[1]/form[1]/input[1]"
+          }
+        ],
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Raw log coverage: AspnetCoreWizardPage",
+          "step": 5,
+          "action": "fill"
+        }
+      ]
+    }
+  ],
+  "untested_controls": [],
+  "synthesized_steps": 0
+}

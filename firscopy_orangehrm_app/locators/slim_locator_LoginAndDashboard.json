@@ -1,0 +1,221 @@
+{
+  "pages": {
+    "WebPhpLoginPage": {
+      "controls": {
+        "WebPhpLoginPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpLoginPage_txt_Username": {
+          "type": "TextBox",
+          "locator": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real",
+          "fieldKey": "Username",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Username",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Username"
+            },
+            {
+              "type": "name",
+              "value": "username"
+            },
+            {
+              "type": "placeholder",
+              "value": "Username"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[1]/div[1]/div[2]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"username\"]"
+            },
+            {
+              "type": "css",
+              "value": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[1]/div[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "WebPhpLoginPage_txt_Password": {
+          "type": "TextBox",
+          "locator": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real",
+          "fieldKey": "Password",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Password",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Password"
+            },
+            {
+              "type": "name",
+              "value": "password"
+            },
+            {
+              "type": "placeholder",
+              "value": "Password"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[2]/div[1]/div[2]/input[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"password\"]"
+            },
+            {
+              "type": "css",
+              "value": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[2]/div[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "WebPhpLoginPage_btn_Login": {
+          "type": "Button",
+          "locator": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium",
+          "status": "real",
+          "text": "Login",
+          "fieldKey": "Login",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Login",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Login"
+            },
+            {
+              "type": "exact-text",
+              "value": "Login"
+            },
+            {
+              "type": "text",
+              "value": "Login"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "button.oxd-button--medium.oxd-button--main.orangehrm-login-button"
+            },
+            {
+              "type": "css",
+              "value": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "WebPhpDashboardPage",
+      "transitions": [
+        {
+          "to": "WebPhpDashboardPage"
+        }
+      ]
+    },
+    "WebPhpDashboardPage": {
+      "controls": {
+        "WebPhpDashboardPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpDashboardPage_mnu_Logout": {
+          "type": "MenuItem",
+          "locator": "getByRole('menuitem', { name: 'Logout' })",
+          "status": "real",
+          "text": "Logout",
+          "fieldKey": "Logout",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Logout",
+              "role": "menuitem"
+            },
+            {
+              "type": "label",
+              "value": "Logout"
+            },
+            {
+              "type": "exact-text",
+              "value": "Logout"
+            },
+            {
+              "type": "text",
+              "value": "Logout"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"app\"]/div[1]/div[1]/header[1]/div[1]/div[3]/ul[1]/li[1]/ul[1]/li[4]/a[1]",
+              "anchor": "app"
+            },
+            {
+              "type": "css",
+              "value": "a.oxd-userdropdown-link"
+            },
+            {
+              "type": "css",
+              "value": "div.oxd-topbar-header-userarea:nth-of-type(3) > ul > li.--active.oxd-userdropdown > ul.oxd-dropdown-menu > li:nth-of-type(4) > a.oxd-userdropdown-link"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/ul[1]/li[1]/ul[1]/li[4]/a[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "WebIndexPhpDashboardIndexPage",
+      "transitions": [
+        {
+          "to": "WebIndexPhpDashboardIndexPage",
+          "via": "WebPhpDashboardPage_mnu_Logout"
+        },
+        {
+          "to": "WebPhpLoginPage"
+        }
+      ]
+    },
+    "WebIndexPhpDashboardIndexPage": {
+      "controls": {},
+      "nextPage": null,
+      "transitions": []
+    }
+  }
+}

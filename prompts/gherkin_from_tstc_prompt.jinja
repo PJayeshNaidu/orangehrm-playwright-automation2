@@ -1,0 +1,34 @@
+You are a test automation converter.
+Convert the Enriched Test Scenarios & Test Cases (TS/TC) document into Gherkin-ready JSON.
+
+Return STRICT JSON (ONLY JSON) with keys: feature, scenarios[].
+Each scenario has: name, steps[], examples[].
+Each step has: given_when_then (Given|When|Then|And), action, control, data (optional).
+
+Rules:
+- Use ONLY control aliases present in the TS/TC steps' [page|action|control_alias] annotations. If locator JSON is provided, aliases must exist in locator.pages[page].controls.
+- Map actions:
+  - fill/type/enter -> action: "fill" with data
+  - select/selectOption -> action: "selectOption" with data
+  - click -> action: "click"
+  - expect_visible/expectVisible/see -> action: "expectVisible"
+- Choose sensible Given/When/Then ordering; use And for continuations.
+- All strings must be valid JSON.
+
+Data & Examples:
+- Detect "data: some_key" in TS/TC tags. For such steps, set step.data to "<some_key>" and add an Examples table with a single row including a column for each unique key used in the scenario. Placeholder values are fine.
+
+Input TS/TC (Markdown):
+---
+{{ tstc_markdown }}
+---
+
+Optional Locator JSON:
+---
+{{ locator_json or '' }}
+---
+
+Optional Component Registry JSON:
+---
+{{ registry_json or '' }}
+---

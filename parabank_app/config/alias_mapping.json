@@ -1,0 +1,12 @@
+{
+  "parabank/index.htm": "lnk_ParabankIndexHtm",
+  "username": "txt_Username",
+  "password": "txt_Password",
+  "log in": "ctrl_LogIn",
+  "parabank/overview.htm": "lnk_ParabankOverviewHtm",
+  "transfer funds": "ctrl_TransferFunds",
+  "parabank/transfer.htm": "lnk_ParabankTransferHtm",
+  "input": "txt_Input",
+  "transfer": "ctrl_Transfer",
+  "log out": "ctrl_LogOut"
+}

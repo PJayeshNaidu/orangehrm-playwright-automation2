@@ -1,0 +1,1176 @@
+{
+  "schema_version": "1.0",
+  "raw_log": "saucedemo_app\\raw_logs\\app_json_SauceDemoCheckout.json",
+  "workflow": "saucedemo_app\\workflows\\SauceDemoCheckout.workflow.json",
+  "summary": {
+    "raw_controls": 22,
+    "tested_controls": 22,
+    "untested_controls": 0,
+    "coverage_rate": 100.0
+  },
+  "tested_controls": [
+    {
+      "id": "carthtmlpage::click3",
+      "page": "CartHtmlPage",
+      "control": "click_3",
+      "candidates": [
+        "click_3",
+        "3",
+        "div#shopping_cart_container > a.shopping_cart_link",
+        "shopping-cart-link",
+        "Cart, 3 items",
+        "//*[@id=\"shopping_cart_container\"]/a[1]",
+        "//*[@id=\"header_container\"]/div[1]/div[3]/a[1]",
+        "a.shopping_cart_link",
+        "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/a[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 6,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Inventory page positive flow for adding items to cart",
+          "step": 3,
+          "action": "visible"
+        }
+      ]
+    },
+    {
+      "id": "carthtmlpage::click4",
+      "page": "CartHtmlPage",
+      "control": "click_4",
+      "candidates": [
+        "click_4",
+        "4",
+        "div#shopping_cart_container > a.shopping_cart_link",
+        "shopping-cart-link",
+        "Cart, 4 items",
+        "//*[@id=\"shopping_cart_container\"]/a[1]",
+        "//*[@id=\"header_container\"]/div[1]/div[3]/a[1]",
+        "a.shopping_cart_link",
+        "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/a[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 11,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 16,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "checkoutcompletehtmlpage::clickabout",
+      "page": "CheckoutCompleteHtmlPage",
+      "control": "click_About",
+      "candidates": [
+        "click_About",
+        "About",
+        "a#about_sidebar_link",
+        "about-sidebar-link",
+        "about_sidebar_link",
+        "//*[@id=\"menu_button_container\"]/div[1]/div[2]/div[1]/nav[1]/a[3]",
+        "//*[@id=\"header_container\"]/div[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/a[3]",
+        "#about_sidebar_link",
+        "a.bm-item.menu-item",
+        "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/a[3]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 27,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "checkoutcompletehtmlpage::clickfinish",
+      "page": "CheckoutCompleteHtmlPage",
+      "control": "click_Finish",
+      "candidates": [
+        "click_Finish",
+        "Finish",
+        "button#finish",
+        "finish",
+        "//*[@id=\"checkout_summary_container\"]/div[1]/div[2]/div[9]/button[2]",
+        "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/div[2]/div[9]/button[2]",
+        "#finish",
+        "button.btn.btn_action.btn_medium",
+        "button[name=\"finish\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[9]/button[2]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 17,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 24,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout overview page positive flow for verifying items and finishing order",
+          "step": 2,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "checkoutcompletehtmlpage::clickopenmenu",
+      "page": "CheckoutCompleteHtmlPage",
+      "control": "click_Open_Menu",
+      "candidates": [
+        "click_Open_Menu",
+        "Open Menu",
+        "button#react-burger-menu-btn",
+        "react-burger-menu-btn",
+        "//*[@id=\"menu_button_container\"]/div[1]/div[1]/div[1]/button[1]",
+        "//*[@id=\"header_container\"]/div[1]/div[1]/div[1]/div[1]/div[1]/button[1]",
+        "#react-burger-menu-btn",
+        "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 26,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 28,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Session navigation and logout via menu (Rule: Significant actions must be logged with actor and timestamp)",
+          "step": 2,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "checkoutsteponehtmlpage::clickcheckout",
+      "page": "CheckoutStepOneHtmlPage",
+      "control": "click_Checkout",
+      "candidates": [
+        "click_Checkout",
+        "Checkout",
+        "button#checkout",
+        "checkout",
+        "//*[@id=\"cart_contents_container\"]/div[1]/div[2]/button[2]",
+        "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/div[2]/button[2]",
+        "#checkout",
+        "button.btn.btn_action.btn_medium",
+        "button[name=\"checkout\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/button[2]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 17,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 19,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 20,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 21,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 22,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 24,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 26,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 27,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 28,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 29,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 5,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout overview page positive flow for verifying items and finishing order",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Session navigation and logout via menu (Rule: Significant actions must be logged with actor and timestamp)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Session navigation and logout via menu (Rule: Significant actions must be logged with actor and timestamp)",
+          "step": 3,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "checkoutsteponehtmlpage::continue",
+      "page": "CheckoutStepOneHtmlPage",
+      "control": "continue",
+      "candidates": [
+        "continue",
+        "input#continue"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": "Continue",
+      "metadata": {
+        "key": "continue",
+        "selector": "input#continue",
+        "tag": "input",
+        "input_type": "submit",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "value": "Continue",
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 8,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 13,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 22,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Cart page positive flow for viewing and continuing shopping",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 5,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "checkoutsteponehtmlpage::firstname",
+      "page": "CheckoutStepOneHtmlPage",
+      "control": "firstName",
+      "candidates": [
+        "firstName",
+        "input_firstName",
+        "input#first-name",
+        "first-name",
+        "First Name",
+        "//*[@id=\"checkout_info_container\"]/div[1]/form[1]/div[1]/div[1]/input[1]",
+        "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/form[1]/div[1]/div[1]/input[1]",
+        "#first-name",
+        "input.input_error.form_input",
+        "input[name=\"firstName\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[1]/input[1]",
+        "firstname"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event",
+        "catalog"
+      ],
+      "value": "aron ",
+      "metadata": {
+        "key": "firstname",
+        "selector": "input#first-name",
+        "tag": "input",
+        "input_type": "text",
+        "label": "First Name",
+        "normalized_label": "first name",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "currency",
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 17,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 19,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 2,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "checkoutsteponehtmlpage::lastname",
+      "page": "CheckoutStepOneHtmlPage",
+      "control": "lastName",
+      "candidates": [
+        "lastName",
+        "input_lastName",
+        "input#last-name",
+        "last-name",
+        "Last Name",
+        "//*[@id=\"checkout_info_container\"]/div[1]/form[1]/div[1]/div[2]/input[1]",
+        "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/form[1]/div[1]/div[2]/input[1]",
+        "#last-name",
+        "input.input_error.form_input",
+        "input[name=\"lastName\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[2]/input[1]",
+        "lastname"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event",
+        "catalog"
+      ],
+      "value": "micheal",
+      "metadata": {
+        "key": "lastname",
+        "selector": "input#last-name",
+        "tag": "input",
+        "input_type": "text",
+        "label": "Last Name",
+        "normalized_label": "last name",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 17,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 20,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+          "step": 2,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "checkoutsteponehtmlpage::postalcode",
+      "page": "CheckoutStepOneHtmlPage",
+      "control": "postalCode",
+      "candidates": [
+        "postalCode",
+        "input_postalCode",
+        "input#postal-code",
+        "postal-code",
+        "Zip/Postal Code",
+        "//*[@id=\"checkout_info_container\"]/div[1]/form[1]/div[1]/div[3]/input[1]",
+        "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/form[1]/div[1]/div[3]/input[1]",
+        "#postal-code",
+        "input.input_error.form_input",
+        "input[name=\"postalCode\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[3]/input[1]",
+        "postalcode"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event",
+        "catalog"
+      ],
+      "value": "12345",
+      "metadata": {
+        "key": "postalcode",
+        "selector": "input#postal-code",
+        "tag": "input",
+        "input_type": "text",
+        "label": "Zip/Postal Code",
+        "normalized_label": "zip/postal code",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 17,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 21,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "checkoutsteptwohtmlpage::clickcontinue",
+      "page": "CheckoutStepTwoHtmlPage",
+      "control": "click_Continue",
+      "candidates": [
+        "click_Continue",
+        "Continue",
+        "input#continue",
+        "continue",
+        "//*[@id=\"checkout_info_container\"]/div[1]/form[1]/div[2]/input[1]",
+        "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/form[1]/div[2]/input[1]",
+        "#continue",
+        "input.submit-button.btn.btn_primary",
+        "input[name=\"continue\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 8,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 13,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 17,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 22,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Cart page positive flow for viewing and continuing shopping",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 5,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "inventoryhtmlpage::clickaddtocart",
+      "page": "InventoryHtmlPage",
+      "control": "click_Add_to_cart",
+      "candidates": [
+        "click_Add_to_cart",
+        "Add to cart",
+        "button#add-to-cart-sauce-labs-backpack",
+        "add-to-cart-sauce-labs-backpack",
+        "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[2]/div[2]/button[1]",
+        "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[1]",
+        "#add-to-cart-sauce-labs-backpack",
+        "button.btn.btn_primary.btn_small",
+        "button[name=\"add-to-cart-sauce-labs-backpack\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[1]",
+        "button#add-to-cart-sauce-labs-bike-light",
+        "add-to-cart-sauce-labs-bike-light",
+        "//*[@id=\"inventory_container\"]/div[1]/div[2]/div[2]/div[2]/button[1]",
+        "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/button[1]",
+        "#add-to-cart-sauce-labs-bike-light",
+        "button[name=\"add-to-cart-sauce-labs-bike-light\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/button[1]",
+        "button#add-to-cart-sauce-labs-onesie",
+        "add-to-cart-sauce-labs-onesie",
+        "//*[@id=\"inventory_container\"]/div[1]/div[5]/div[2]/div[2]/button[1]",
+        "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[1]/div[5]/div[2]/div[2]/button[1]",
+        "#add-to-cart-sauce-labs-onesie",
+        "button[name=\"add-to-cart-sauce-labs-onesie\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[2]/button[1]",
+        "button#add-to-cart-sauce-labs-bolt-t-shirt",
+        "add-to-cart-sauce-labs-bolt-t-shirt",
+        "//*[@id=\"inventory_container\"]/div[1]/div[3]/div[2]/div[2]/button[1]",
+        "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[1]/div[3]/div[2]/div[2]/button[1]",
+        "#add-to-cart-sauce-labs-bolt-t-shirt",
+        "button[name=\"add-to-cart-sauce-labs-bolt-t-shirt\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[2]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 5,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 10,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 15,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Inventory page positive flow for adding items to cart",
+          "step": 2,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "inventoryhtmlpage::clickcontinueshopping",
+      "page": "InventoryHtmlPage",
+      "control": "click_Continue_Shopping",
+      "candidates": [
+        "click_Continue_Shopping",
+        "Continue Shopping",
+        "button#continue-shopping",
+        "continue-shopping",
+        "//*[@id=\"cart_contents_container\"]/div[1]/div[2]/button[1]",
+        "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/div[2]/button[1]",
+        "#continue-shopping",
+        "button.btn.btn_secondary.back",
+        "button[name=\"continue-shopping\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 8,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 13,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 22,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Cart page positive flow for viewing and continuing shopping",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page positive flow with required fields populated (Rule: Inputs must be validated)",
+          "step": 5,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Checkout information page negative flow with missing required fields (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "inventoryhtmlpage::clicklogin",
+      "page": "InventoryHtmlPage",
+      "control": "click_Login",
+      "candidates": [
+        "click_Login",
+        "Login",
+        "input#login-button",
+        "login-button",
+        "//*[@id=\"login_button_container\"]/div[1]/form[1]/input[1]",
+        "//*[@id=\"root\"]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/input[1]",
+        "#login-button",
+        "input.submit-button.btn_action",
+        "input[name=\"login-button\"]",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/input[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+          "step": 4,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "inventoryhtmlpage::clickremove",
+      "page": "InventoryHtmlPage",
+      "control": "click_Remove",
+      "candidates": [
+        "click_Remove",
+        "Remove",
+        "button#remove-sauce-labs-backpack",
+        "remove-sauce-labs-backpack",
+        "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[2]/div[2]/button[1]",
+        "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[1]",
+        "#remove-sauce-labs-backpack",
+        "button.btn.btn_secondary.btn_small",
+        "button[name=\"remove-sauce-labs-backpack\"]",
+        "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 14,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Inventory page negative flow for removing items from cart",
+          "step": 1,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Cart page negative flow for updating cart items",
+          "step": 2,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "inventoryhtmlpage::sortproducts",
+      "page": "InventoryHtmlPage",
+      "control": "sort_products",
+      "candidates": [
+        "sort_products",
+        "Sort products",
+        "header#header_container > div.header_secondary_container:nth-of-type(2) > div.right_component > span.select_container > select.product_sort_container"
+      ],
+      "actions": [
+        "select"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": "az",
+      "metadata": {
+        "key": "sort_products",
+        "selector": "header#header_container > div.header_secondary_container:nth-of-type(2) > div.right_component > span.select_container > select.product_sort_container",
+        "tag": "select",
+        "label": "Sort products",
+        "normalized_label": "sort products",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "dropdown",
+        "value": "az",
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Raw log coverage: InventoryHtmlPage",
+          "step": 1,
+          "action": "select"
+        }
+      ]
+    },
+    {
+      "id": "recordedpage::loginbutton",
+      "page": "RecordedPage",
+      "control": "login_button",
+      "candidates": [
+        "login_button",
+        "input#login-button"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": "Login",
+      "metadata": {
+        "key": "login_button",
+        "selector": "input#login-button",
+        "tag": "input",
+        "input_type": "submit",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "value": "Login",
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+          "step": 4,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "recordedpage::password",
+      "page": "RecordedPage",
+      "control": "password",
+      "candidates": [
+        "password",
+        "Password",
+        "input#password"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": null,
+      "metadata": {
+        "key": "password",
+        "selector": "input#password",
+        "tag": "input",
+        "input_type": "password",
+        "label": "Password",
+        "normalized_label": "password",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+          "step": 3,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "recordedpage::username",
+      "page": "RecordedPage",
+      "control": "user_name",
+      "candidates": [
+        "user_name",
+        "Username",
+        "input#user-name"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "catalog"
+      ],
+      "value": null,
+      "metadata": {
+        "key": "user_name",
+        "selector": "input#user-name",
+        "tag": "input",
+        "input_type": "text",
+        "label": "Username",
+        "normalized_label": "username",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+          "step": 2,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "saucedemopage::clicklogout",
+      "page": "SaucedemoPage",
+      "control": "click_Logout",
+      "candidates": [
+        "click_Logout",
+        "Logout",
+        "a#logout_sidebar_link",
+        "logout-sidebar-link",
+        "logout_sidebar_link",
+        "//*[@id=\"menu_button_container\"]/div[1]/div[2]/div[1]/nav[1]/a[4]",
+        "//*[@id=\"header_container\"]/div[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/a[4]",
+        "#logout_sidebar_link",
+        "a.bm-item.menu-item",
+        "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/a[4]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 29,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Session navigation and logout via menu (Rule: Significant actions must be logged with actor and timestamp)",
+          "step": 3,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "saucedemopage::password",
+      "page": "SaucedemoPage",
+      "control": "password",
+      "candidates": [
+        "password",
+        "input_password",
+        "input#password",
+        "Password",
+        "//*[@id=\"login_button_container\"]/div[1]/form[1]/div[2]/input[1]",
+        "//*[@id=\"root\"]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]",
+        "#password",
+        "input.input_error.form_input",
+        "input[name=\"password\"]",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "secret_sauce",
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+          "step": 4,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "saucedemopage::username",
+      "page": "SaucedemoPage",
+      "control": "user-name",
+      "candidates": [
+        "user-name",
+        "input_user_name",
+        "input#user-name",
+        "username",
+        "Username",
+        "//*[@id=\"login_button_container\"]/div[1]/form[1]/div[1]/input[1]",
+        "//*[@id=\"root\"]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+        "#user-name",
+        "input.input_error.form_input",
+        "input[name=\"user-name\"]",
+        "/html/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "standard_user",
+      "metadata": {},
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end checkout flow with valid login and logout (Rule: Inputs must be validated)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login page positive flow with valid credentials (Rule: Inputs must be validated)",
+          "step": 4,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Login page negative flow with invalid credentials (Rule: Invalid inputs must show actionable error messages)",
+          "step": 4,
+          "action": "click"
+        }
+      ]
+    }
+  ],
+  "untested_controls": [],
+  "synthesized_steps": 0
+}

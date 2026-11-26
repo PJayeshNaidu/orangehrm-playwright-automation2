@@ -1,0 +1,110 @@
+{
+  "steps": [],
+  "poms": [],
+  "ui_components": [],
+  "utils": [],
+  "locators": {
+    "InventoryHtmlPage_btn_AddToCart": "button#add-to-cart-sauce-labs-backpack",
+    "InventoryHtmlPage_lnk_Cart3Items": "button#Cart, 3 items",
+    "InventoryHtmlPage_lnk_Cart4Items": "button#Cart, 4 items",
+    "InventoryHtmlPage_btn_Remove": "button#remove-sauce-labs-backpack",
+    "CheckoutCompleteHtmlPage_btn_OpenMenu": "button#react-burger-menu-btn",
+    "CheckoutCompleteHtmlPage_lnk_Logout": "button#logout_sidebar_link",
+    "CheckoutCompleteHtmlPage_lnk_About": "a[href='https://saucelabs.com/']",
+    "CheckoutStepOneHtmlPage_txt_Firstname": "input#first-name",
+    "CheckoutStepOneHtmlPage_txt_Lastname": "input#last-name",
+    "CheckoutStepOneHtmlPage_txt_Postalcode": "input#postal-code",
+    "CheckoutStepOneHtmlPage_btn_Continue": "button#continue",
+    "CheckoutStepOneHtmlPage_btn_Submit": "input#continue",
+    "HomePage_ctrl_auto": "",
+    "HomePage_txt_UserName": "input#user-name",
+    "HomePage_txt_Password": "input#password",
+    "HomePage_btn_Login": "button#login-button",
+    "HomePage_btn_Submit": "input#login-button",
+    "HomePage_lnk_SignUp": "a[href='/sign-up']",
+    "HomePage_lnk_CheckoutCompleteHtml": "a[href='/checkout-complete.html']",
+    "CartHtmlPage_btn_Checkout": "button#checkout",
+    "CartHtmlPage_btn_Remove": "button#remove-sauce-labs-bike-light",
+    "CartHtmlPage_btn_ContinueShopping": "button#continue-shopping",
+    "SignUpPage_ctrl_auto": "",
+    "SignUpPage_lnk_": "a[href='/']",
+    "CheckoutStepTwoHtmlPage_btn_Finish": "button#finish"
+  },
+  "reverse": {
+    "inventoryhtmlpagebtnaddtocart": [
+      "alias:InventoryHtmlPage_btn_AddToCart"
+    ],
+    "inventoryhtmlpagelnkcart3items": [
+      "alias:InventoryHtmlPage_lnk_Cart3Items"
+    ],
+    "inventoryhtmlpagelnkcart4items": [
+      "alias:InventoryHtmlPage_lnk_Cart4Items"
+    ],
+    "inventoryhtmlpagebtnremove": [
+      "alias:InventoryHtmlPage_btn_Remove"
+    ],
+    "checkoutcompletehtmlpagebtnopenmenu": [
+      "alias:CheckoutCompleteHtmlPage_btn_OpenMenu"
+    ],
+    "checkoutcompletehtmlpagelnklogout": [
+      "alias:CheckoutCompleteHtmlPage_lnk_Logout"
+    ],
+    "checkoutcompletehtmlpagelnkabout": [
+      "alias:CheckoutCompleteHtmlPage_lnk_About"
+    ],
+    "checkoutsteponehtmlpagetxtfirstname": [
+      "alias:CheckoutStepOneHtmlPage_txt_Firstname"
+    ],
+    "checkoutsteponehtmlpagetxtlastname": [
+      "alias:CheckoutStepOneHtmlPage_txt_Lastname"
+    ],
+    "checkoutsteponehtmlpagetxtpostalcode": [
+      "alias:CheckoutStepOneHtmlPage_txt_Postalcode"
+    ],
+    "checkoutsteponehtmlpagebtncontinue": [
+      "alias:CheckoutStepOneHtmlPage_btn_Continue"
+    ],
+    "checkoutsteponehtmlpagebtnsubmit": [
+      "alias:CheckoutStepOneHtmlPage_btn_Submit"
+    ],
+    "homepagectrlauto": [
+      "alias:HomePage_ctrl_auto"
+    ],
+    "homepagetxtusername": [
+      "alias:HomePage_txt_UserName"
+    ],
+    "homepagetxtpassword": [
+      "alias:HomePage_txt_Password"
+    ],
+    "homepagebtnlogin": [
+      "alias:HomePage_btn_Login"
+    ],
+    "homepagebtnsubmit": [
+      "alias:HomePage_btn_Submit"
+    ],
+    "homepagelnksignup": [
+      "alias:HomePage_lnk_SignUp"
+    ],
+    "homepagelnkcheckoutcompletehtml": [
+      "alias:HomePage_lnk_CheckoutCompleteHtml"
+    ],
+    "carthtmlpagebtncheckout": [
+      "alias:CartHtmlPage_btn_Checkout"
+    ],
+    "carthtmlpagebtnremove": [
+      "alias:CartHtmlPage_btn_Remove"
+    ],
+    "carthtmlpagebtncontinueshopping": [
+      "alias:CartHtmlPage_btn_ContinueShopping"
+    ],
+    "signuppagectrlauto": [
+      "alias:SignUpPage_ctrl_auto"
+    ],
+    "signuppagelnk": [
+      "alias:SignUpPage_lnk_"
+    ],
+    "checkoutsteptwohtmlpagebtnfinish": [
+      "alias:CheckoutStepTwoHtmlPage_btn_Finish"
+    ]
+  }
+}

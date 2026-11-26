@@ -1,0 +1,29 @@
+{#
+  Strict Gherkin template for TSTC-derived features.
+  Expects payload from adapt_for_template() in gherkin_from_tstc.py, including:
+    feature_name, feature_tag (optional), scenarios[*].{name,is_outline,tag,steps,examples}
+#}
+
+{% if feature_tag %}
+{{ feature_tag }}
+{% endif %}
+Feature: {{ feature_name }}
+
+{% for scenario in scenarios %}
+{% if scenario.tag %}
+{{ scenario.tag }}
+{% endif %}
+{% if scenario.is_outline %}Scenario Outline: {{ scenario.name }}{% else %}Scenario: {{ scenario.name }}{% endif %}
+{% for step in scenario.steps %}
+{% if step.is_comment %}  {{ step.text }}{% elif step.keyword %}  {{ step.keyword }} {{ step.text }}{% else %}  {{ step.text }}{% endif %}
+{% endfor %}
+
+{% if scenario.is_outline and scenario.examples.headers %}
+Examples:
+  | {{ scenario.examples.headers | join(' | ') }} |
+{% for row in scenario.examples.rows %}
+  | {{ row | join(' | ') }} |
+{% endfor %}
+{% endif %}
+
+{% endfor %}

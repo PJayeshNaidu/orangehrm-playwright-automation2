@@ -1,0 +1,329 @@
+Online Provider Enrollment application creation and submission
+
+@scenario_end_to_end_enrollment_creation_to_agreement_submit_with_verification_code_failure_rule_br_sub_010
+Test Scenario: End-to-end enrollment creation to Agreement/Submit with verification-code failure (Rule: BR-SUB-010)
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Creates a new online provider enrollment and progresses through all workflow pages to Agreement/Submit so that Validates full workflow behavior including ATN issuance, page transitions, business rule enforcement, and submission blocking when verification-code generation fails (Rule: BR-SUB-010)
+   - Given the user navigates to the Welcome Enrollment page at "/ProviderEnrollment/EnrollmentCreate"
+      - On "/ProviderEnrollment/EnrollmentCreate" the Welcome Enrollment Page layout is rendered (Rule: BR-ENR-001)
+      - The instructional/pre-checklist HTML block is visible on the Welcome Enrollment Page (Rule: BR-ENR-001)
+   - Then the user verifies the "Start" action is present on the Welcome Enrollment Page
+      - A clickable control labeled "Start" or "Start Enrollment" is present on "/ProviderEnrollment/EnrollmentCreate" (Rule: BR-ENR-002)
+      - The page also shows a Generate Pre-Checklist action together with the Start action (Rule: BR-ENR-001)
+   - When the user clicks the "Start" action to begin enrollment
+      - Clicking "Start" transitions the user to the Enrollment Registration Form on "/ProviderEnrollment/EnrollmentCreate" (Rule: BR-ENR-002)
+      - The instructional HTML content remains available on the Welcome section (Rule: BR-ENR-003)
+   - Then the Enrollment Registration Form is displayed for entering registration credentials
+      - The Enrollment Registration Form is visible with Email, Email Confirmation, Password, Password Confirmation, and Provider Reference fields (Rules: BR-ENR-010, BR-ENR-011, BR-ENR-012)
+      - No ATN is shown before registration is submitted (Rule: BR-ENR-020)
+   - When the user enters "<registration_email>" in the Email Address field
+      - The Email Address field on the Enrollment Registration Form contains "<registration_email>" (Rule: BR-ENR-010)
+      - No email validation error is displayed for the entered value if it is in valid format (Rule: BR-GLOB-001)
+   - And the user enters "<registration_email_confirm>" in the Email Address Confirmation field
+      - The Email Address Confirmation field contains "<registration_email_confirm>" (Rule: BR-ENR-010)
+      - If "<registration_email>" and "<registration_email_confirm>" match, no mismatch error is shown (Rule: BR-GLOB-002)
+   - And the user enters "<registration_password>" in the Password field
+      - The Password field contains "<registration_password>" (Rule: BR-ENR-011)
+      - No password complexity error is displayed when "<registration_password>" meets configured requirements (Rule: BR-GLOB-001)
+   - And the user enters "<registration_password_confirm>" in the Password Confirmation field
+      - The Password Confirmation field contains "<registration_password_confirm>" (Rule: BR-ENR-011)
+      - If "<registration_password>" and "<registration_password_confirm>" match, no mismatch error is shown (Rule: BR-GLOB-002)
+   - And the user enters "<provider_reference>" in the Provider Reference field
+      - The Provider Reference field contains "<provider_reference>" (Rule: BR-ENR-012)
+      - If "<provider_reference>" is valid, no provider reference error is displayed (Rule: BR-GLOB-001)
+   - When the user clicks the Register button to submit the registration
+      - Clicking Register with valid email, password, and provider reference triggers ATN generation (Rule: BR-ENR-020)
+      - No duplicate ATN is created if Register is clicked multiple times with the same data (Rule: BR-ENR-013)
+   - Then the system issues an Application Tracking Number and displays it in a completion modal
+      - A completion modal appears showing a non-empty ATN value (Rule: BR-ENR-021)
+      - Evidence on "/ProviderEnrollment/EnrollmentCreate" confirms ATN issuance for the enrollment (Rule: BR-ENR-020)
+   - And the user verifies that the General Information page opens after acknowledging the ATN modal
+      - After clicking OK on the ATN completion modal, the user is navigated to "/ProviderEnrollment/General" (Rule: BR-ENR-022)
+      - Registration confirmation notification failure, if present, does not block access to the General page (Rule: BR-ENR-023)
+   - When the user selects the "Individual" provider type on the General Information page
+      - The Provider Type control reflects the selection "Individual" on "/ProviderEnrollment/General" (Rule: BR-GEN-001)
+      - No validation error is shown for selecting provider type "Individual" (Rule: BR-GLOB-001)
+   - And the user selects the "Physician" specialty role on the General Information page
+      - The Specialty Role control reflects the selection "Physician" (Rule: BR-GEN-001)
+      - Provider type and specialty role selections are stored for use on the Specialties page (Rule: BR-GEN-001)
+   - When the user selects the Address MCE section to enter provider and contact details
+      - The AddressMCE section expands or becomes active for data entry on "/ProviderEnrollment/General" (Rule: BR-GEN-002)
+      - Provider and applicant contact fields are available within the AddressMCE section (Rules: BR-GEN-002, BR-GEN-003)
+   - And the user enters "<provider_last_name>" in the provider last name field
+      - The Provider Last Name field contains "<provider_last_name>" (Rule: BR-GEN-002)
+      - No required-field error is displayed for Provider Last Name after entry (Rule: BR-GLOB-001)
+   - And the user enters "<provider_first_name>" in the provider first name field
+      - The Provider First Name field contains "<provider_first_name>" (Rule: BR-GEN-002)
+      - No required-field error is displayed for Provider First Name after entry (Rule: BR-GLOB-001)
+   - And the user enters "<provider_birth_date>" in the provider birth date field
+      - The Provider Birth Date field contains "<provider_birth_date>" (Rule: BR-GEN-002)
+      - If "<provider_birth_date>" is a valid date and plausible age, no date validation error is shown (Rule: BR-GLOB-001)
+   - And the user enters "<provider_npi>" in the provider NPI field
+      - The Provider NPI field contains "<provider_npi>" (Rule: BR-GEN-002)
+      - If "<provider_npi>" conforms to required numeric format and length, no NPI validation error is shown (Rule: BR-GLOB-001)
+   - And the user enters "<provider_ssn>" in the provider SSN field
+      - The Provider SSN field contains "<provider_ssn>" (Rule: BR-GEN-002)
+      - If "<provider_ssn>" conforms to required numeric format and length, no SSN validation error is shown (Rule: BR-GLOB-001)
+   - And the user enters "<contact_last_name>" in the applicant contact last name field
+      - The Contact Last Name field contains "<contact_last_name>" (Rule: BR-GEN-003)
+      - No required-field error is displayed for Contact Last Name after entry (Rule: BR-GLOB-001)
+   - And the user enters "<contact_first_name>" in the applicant contact first name field
+      - The Contact First Name field contains "<contact_first_name>" (Rule: BR-GEN-003)
+      - No required-field error is displayed for Contact First Name after entry (Rule: BR-GLOB-001)
+   - And the user enters "<contact_address_line1>" in the contact address line 1 field
+      - The Contact Address Line1 field contains "<contact_address_line1>" (Rule: BR-GEN-003)
+      - No required-field error is displayed for Contact Address Line1 after entry (Rule: BR-GLOB-001)
+   - And the user enters "<contact_city>" in the contact city field
+      - The Contact City field contains "<contact_city>" (Rule: BR-GEN-003)
+      - No required-field error is displayed for Contact City after entry (Rule: BR-GLOB-001)
+   - And the user selects "District of Columbia" as the contact state
+      - The Contact State field shows "District of Columbia" as the selected value (Rule: BR-GEN-003)
+      - No state validation error is displayed for the selected state (Rule: BR-GLOB-001)
+   - And the user enters "<contact_postal_code>" in the contact postal code field
+      - The Contact Postal Code field contains "<contact_postal_code>" (Rule: BR-GEN-003)
+      - If "<contact_postal_code>" is valid for the selected state, no postal code validation error is shown (Rule: BR-GLOB-001)
+   - And the user selects "Work" as the phone type
+      - The Phone Type field shows "Work" as the selected value (Rule: BR-GEN-003)
+      - No validation error is displayed for the selected phone type (Rule: BR-GLOB-001)
+   - And the user enters "<contact_phone_number>" in the contact phone number field
+      - The Contact Phone Number field contains "<contact_phone_number>" (Rule: BR-GEN-003)
+      - If "<contact_phone_number>" is non-blank and in valid format, no phone validation error is shown (Rule: BR-GLOB-001)
+   - And the user enters "<contact_email>" in the contact email address field
+      - The Contact Email Address field contains "<contact_email>" (Rule: BR-GEN-003)
+      - If "<contact_email>" is in valid email format, no email validation error is shown (Rule: BR-GLOB-001)
+   - And the user enters "<contact_email_confirm>" in the contact email confirmation field
+      - The Contact Email Address Confirmation field contains "<contact_email_confirm>" (Rule: BR-GEN-003)
+      - If "<contact_email>" and "<contact_email_confirm>" match, no mismatch error is shown (Rule: BR-GLOB-002)
+   - And the user selects "Email" as the preferred communication method
+      - The Preferred Contact Method field shows "Email" as the selected value (Rule: BR-GEN-003)
+      - No validation error is displayed for the selected preferred contact method (Rule: BR-GLOB-001)
+   - When the user clicks Save and Continue on the General Information page
+      - Clicking Save and Continue with valid General data navigates to "/ProviderEnrollment/Specialities/" (Rule: BR-GEN-005)
+      - Repeated clicks on Save and Continue do not create duplicate General records or inconsistent state (Rule: BR-GEN-004)
+   - Then the Specialties page is displayed with General Information and Specialties labels in the navigation
+      - The Specialties page at "/ProviderEnrollment/Specialities/" is rendered after General (Rule: BR-SPC-001)
+      - Left navigation shows Page 1 "General Information" and Page 2 "Specialties" (Rule: BR-GEN-005)
+   - And the user verifies that the provider type is locked and cannot be changed on the Specialties page
+      - The Provider Type control is disabled or read-only on "/ProviderEnrollment/Specialities/" (Rule: BR-GEN-001)
+      - The locked Provider Type reflects the "Individual" selection made on the General page (Rule: BR-GEN-001)
+   - And the user selects a primary specialty and associated taxonomy with an effective date on or before the requested effective date
+      - At least one specialty is marked as Primary on the Specialties page (Rule: BR-SPC-010)
+      - The primary specialty effective date is on or before the requested effective date and saved correctly (Rules: BR-SPC-011, BR-SPC-012)
+   - And the user adds an additional specialty record with a unique taxonomy row
+      - An additional specialty record is present with its associated taxonomy (Rule: BR-SPC-022)
+      - Only one valid additional taxonomy row remains after duplicate cleanup (Rule: BR-SPC-021)
+   - And the user verifies that duplicate specialty cards and duplicate additional taxonomy rows are rejected before continuing
+      - If duplicate specialty cards exist, an error is shown and duplicates cannot be saved (Rule: BR-SPC-020)
+      - If duplicate additional taxonomy rows exist, an error is shown and Save and Continue is blocked until duplicates are removed (Rule: BR-SPC-021)
+   - When the user completes specialty entries and proceeds to the Service Location page
+      - Navigation from Specialties proceeds to "/ProviderEnrollment/EnrollmentServiceLocation/" after specialty rules are satisfied (Rule: BR-SVC-001)
+      - No blocking validation errors remain on the Specialties page when moving forward (Rule: BR-GLOB-001)
+   - And the user creates a primary Service Location using a validated or suggested address
+      - A Service Location record is created and marked as Primary on "/ProviderEnrollment/EnrollmentServiceLocation/" (Rule: BR-SVC-001)
+      - The Service Location address uses a validated or suggested address selection (Rule: BR-SVC-001)
+   - When the user navigates to the Addresses page to copy addresses from the primary Service Location
+      - The Addresses page at "/ProviderEnrollment/Addresses/" is displayed after Service Location creation (Rule: BR-ADDR-010)
+      - The primary Service Location is available as the source for address copy options (Rule: BR-ADDR-010)
+   - And the user selects "Same as Service Location" for the Pay To address
+      - The Pay To address fields are populated with the primary Service Location address (Rule: BR-ADDR-010)
+      - Pay To address fields become read-only or disabled after copy (Rule: BR-ADDR-010)
+   - And the user selects "Same as Service Location" for the Mail To address
+      - The Mail To address fields are populated with the primary Service Location address (Rule: BR-ADDR-011)
+      - Mail To address fields become read-only or disabled after copy (Rule: BR-ADDR-011)
+   - And the user selects "Same as Service Location" for the Remit To address
+      - The Remit To address fields are populated with the primary Service Location address (Rule: BR-ADDR-012)
+      - Remit To address fields become read-only or disabled after copy (Rule: BR-ADDR-012)
+   - And the user selects "Same as Service Location" for the Doing Business As address
+      - The DBA address fields are populated with the primary Service Location address (Rule: BR-ADDR-013)
+      - DBA address fields follow the configured copy behavior (read-only if applicable) (Rule: BR-ADDR-013)
+   - And the user selects "Same as Service Location" for the Medical Records Request address
+      - The Medical Records Request address fields are populated with the primary Service Location address (Rule: BR-ADDR-014)
+      - Medical Records Request address fields follow the configured copy behavior (read-only if applicable) (Rule: BR-ADDR-014)
+   - When the user navigates to the Credential Information page
+      - The Credential Information page at "/ProviderEnrollment/CredentialInformation/" is displayed after Addresses (Rule: BR-CRED-001)
+      - The current step indicator shows the credential information workflow context (Rule: BR-CRED-003)
+   - Then the user verifies that Capacity, Organization, and Associations pages appear in the navigation
+      - Capacity, Organization, and Associations are visible as conditional pages in the credential navigation (Rule: BR-CRED-001)
+      - The navigation highlights the current credential-related page appropriately (Rule: BR-CRED-003)
+   - And after completing the conditional credential pages, the user verifies that the flow advances to the Credentials page and shows the ATN
+      - The workflow advances from Capacity, Organization, and Associations to the Credentials page (Rule: BR-CRED-002)
+      - The ATN/tracking number is visible on the credential information interface (Rule: BR-CRED-003)
+   - When the user navigates to the Provider Type Information page
+      - The Provider Type Information page at "/ProviderEnrollment/ProviderTypeInformation/" is displayed after credential information (Rule: BR-PTI-001)
+      - Provider type-related fields and CLIA section are visible as configured (Rule: BR-PTI-001)
+   - Then the user verifies that at least one CLIA certification record is present before continuing
+      - A CLIA certification record is present on the Provider Type Information page when required (Rule: BR-PTI-001)
+      - If no CLIA record exists, Save and Continue is blocked with an actionable error (Rule: BR-PTI-001)
+   - When the user navigates to the EFT page
+      - The EFT page at "/ProviderEnrollment/EFT/" is displayed after Provider Type Information (Rule: BR-EFT-001)
+      - The current step indicator shows the EFT step in the workflow (Rule: BR-EFT-001)
+   - Then the user verifies that the EFT panel is present with the current selection set to "No"
+      - An EFT panel is visible on the EFT page with the selection "No" (Rule: BR-EFT-001)
+      - The EFT step is clearly indicated as the current page in the workflow navigation (Rule: BR-EFT-001)
+   - And the user verifies that Print Preview shows Credentials, Provider Type, and Other steps as available
+      - Print Preview includes Credentials, Provider Type, and Other steps after prior work is completed (Rule: BR-EFT-002)
+      - Each listed step in Print Preview is selectable or viewable as configured (Rule: BR-EFT-002)
+   - When the user navigates to the Disclosures page
+      - The Disclosures page at "/ProviderEnrollment/Disclosures/" is displayed after EFT (Rule: BR-DISC-001)
+      - The disclosure form set for the enrollment type is visible with names and statuses (Rule: BR-DISC-002)
+   - Then the user verifies that Save and Continue is blocked while any required disclosure form is incomplete
+      - If any required disclosure form is not completed, clicking Save and Continue is blocked with an error (Rule: BR-DISC-001)
+      - The error message instructs the user to complete all required disclosure forms before continuing (Rule: BR-GLOB-002)
+   - And the user completes the Provider Self Disclosure, Sub-Contractor Disclosure, Ownership and Control Interest, Managing Employees, and Business Transaction forms
+      - Provider Self Disclosure, Sub-Contractor Disclosure, Ownership and Control Interest, Managing Employees, and Business Transaction forms all show status Completed (Rules: BR-DISC-010, BR-DISC-011, BR-DISC-012, BR-DISC-013, BR-DISC-014)
+      - After all required disclosures are completed, Save and Continue is no longer blocked (Rule: BR-DISC-001)
+   - When the user navigates to the Attachments page
+      - The Attachments page at "/ProviderEnrollment/EnrollmentAttachment/" is displayed after Disclosures (Rule: BR-ATT-001)
+      - Required attachment types for the enrollment are listed on the page (Rule: BR-ATT-001)
+   - And the user uploads all required attachments for the enrollment
+      - Each required attachment shows as uploaded and meets file criteria on "/ProviderEnrollment/EnrollmentAttachment/" (Rule: BR-ATT-001)
+      - Save and Continue from Attachments is not blocked once all required attachments are present (Rule: BR-ATT-001)
+   - When the user navigates to the Agreement Submit page
+      - The Agreement/Submit page at "/ProviderEnrollment/Submit/" is displayed after Attachments (Rule: BR-SUB-003)
+      - The TOC indicates the user is at the final Agreement/Submit step with no Fees/Additional Information step present (Rule: BR-SUB-002)
+   - Then the user verifies that MCO Consent is presented in the enrollment terms and conditions
+      - MCO Consent text or section is visible within the Agreement/Submit terms on "/ProviderEnrollment/Submit/" (Rule: BR-SUB-001)
+      - The TOC or content clearly associates MCO Consent with this application (Rule: BR-SUB-001)
+   - And the user verifies that the identity block and service location block are populated on the Agreement Submit page
+      - The identity block displays provider identity information consistent with data entered on General (Rule: BR-SUB-020)
+      - The service location block displays the primary Service Location details consistent with the validated address (Rule: BR-SUB-021)
+   - When the user clicks the Generate verification code action on the Agreement Submit page
+      - Clicking Generate verification code initiates verification-code generation for the submission (Rule: BR-SUB-010)
+      - The system attempts to produce a verification code before allowing submission (Rule: BR-SUB-010)
+   - Then the user verifies that verification-code generation fails and blocks final submission of the application
+      - A verification-code generation failure is indicated with an error message on "/ProviderEnrollment/Submit/" (Rule: BR-SUB-010)
+      - The Submit application action remains disabled or results in a block while the verification code is not successfully generated (Rule: BR-SUB-010)
+
+@scenario_welcome_page_rendering_and_start_enrollment_action_rule_br_enr_001_br_enr_002_br_enr_003
+Test Scenario: Welcome page rendering and Start Enrollment action (Rule: BR-ENR-001, BR-ENR-002, BR-ENR-003)
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Accesses the Welcome Enrollment page to verify rendering and available actions so that Ensures the Welcome page renders correctly with instructional content and Start/Pre-Checklist actions before enrollment begins (Rules: BR-ENR-001, BR-ENR-002, BR-ENR-003)
+   - Given the user navigates to "/ProviderEnrollment/EnrollmentCreate"
+      - The Welcome Enrollment Page layout is displayed on "/ProviderEnrollment/EnrollmentCreate" (Rule: BR-ENR-001)
+      - No critical rendering errors are present on the Welcome Enrollment Page (Rule: BR-GLOB-001)
+   - Then the user verifies that the instructional/pre-checklist HTML block is visible
+      - The instructional HTML content is present and not empty on the Welcome page (Rule: BR-ENR-003)
+      - The instructional block is visible without additional user interaction (Rule: BR-ENR-003)
+   - And the user verifies that both Start Enrollment and Generate Pre-Checklist actions are available
+      - A Start Enrollment button labeled "Start" or equivalent is visible and clickable (Rule: BR-ENR-002)
+      - A Generate Pre-Checklist action is visible alongside the Start Enrollment action (Rule: BR-ENR-001)
+   - When the user clicks the Start Enrollment button
+      - Clicking Start Enrollment transitions to the Enrollment Registration Form on the same route (Rule: BR-ENR-002)
+      - The instructional HTML block remains accessible after the Start action (Rule: BR-ENR-003)
+
+@scenario_registration_validation_for_email_password_and_provider_reference_rule_br_enr_010_br_enr_011_br_enr_012
+Test Scenario: Registration validation for email, password, and provider reference (Rule: BR-ENR-010, BR-ENR-011, BR-ENR-012)
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Attempts to register with invalid and then valid email, password, and provider reference so that Verifies registration is blocked on invalid inputs and succeeds when email, password, and provider reference meet requirements (Rules: BR-ENR-010, BR-ENR-011, BR-ENR-012)
+   - Given the Enrollment Registration Form is displayed on "/ProviderEnrollment/EnrollmentCreate"
+      - Email, Email Confirmation, Password, Password Confirmation, and Provider Reference fields are visible (Rules: BR-ENR-010, BR-ENR-011, BR-ENR-012)
+      - The Register button is available for submission (Rule: BR-ENR-010)
+   - When the user enters "<invalid_email>" in the Email Address field and "<invalid_email_confirm>" in the Email Address Confirmation field
+      - If "<invalid_email>" is not in valid email format or does not match "<invalid_email_confirm>", an email validation error is displayed (Rule: BR-ENR-010)
+      - The Register action is blocked while email validation errors exist (Rule: BR-GLOB-001)
+   - And the user enters "<weak_password>" in the Password field and "<weak_password_confirm>" in the Password Confirmation field
+      - If "<weak_password>" does not meet complexity or does not match "<weak_password_confirm>", a password validation error is displayed (Rule: BR-ENR-011)
+      - The Register action is blocked while password validation errors exist (Rule: BR-GLOB-001)
+   - And the user enters "<invalid_provider_reference>" in the Provider Reference field
+      - If "<invalid_provider_reference>" is not recognized, a provider reference error message is displayed (Rule: BR-ENR-012)
+      - The Register action is blocked while provider reference is invalid (Rule: BR-GLOB-001)
+   - When the user corrects the inputs by entering "<registration_email>" and "<registration_email_confirm>" that match and are valid
+      - Email and confirmation fields contain matching valid values "<registration_email>" and "<registration_email_confirm>" (Rule: BR-ENR-010)
+      - Previous email validation errors are cleared after correction (Rule: BR-GLOB-002)
+   - And the user enters "<registration_password>" and "<registration_password_confirm>" that match and meet complexity requirements
+      - Password and confirmation fields contain matching values "<registration_password>" and "<registration_password_confirm>" (Rule: BR-ENR-011)
+      - No password complexity or mismatch errors remain after correction (Rule: BR-GLOB-002)
+   - And the user enters "<provider_reference>" that corresponds to a valid provider record
+      - The Provider Reference field contains "<provider_reference>" and no reference error is displayed (Rule: BR-ENR-012)
+      - The system accepts "<provider_reference>" as a valid reference for registration (Rule: BR-GLOB-001)
+   - When the user clicks Register after correcting all registration inputs
+      - Registration succeeds and an ATN is generated when all inputs meet validation rules (Rule: BR-ENR-020)
+      - No duplicate ATN is created if the user retries Register with the same valid data (Rule: BR-ENR-013)
+
+@scenario_general_information_required_fields_and_save_and_continue_idempotency_rule_br_gen_002_br_gen_003_br_gen_004
+Test Scenario: General Information required fields and Save and Continue idempotency (Rule: BR-GEN-002, BR-GEN-003, BR-GEN-004)
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Completes General Information with missing and then valid required fields and retries Save and Continue so that Ensures General Information enforces required provider and contact fields and that Save and Continue is safe to retry (Rules: BR-GEN-002, BR-GEN-003, BR-GEN-004)
+   - Given the user is on the General Information page at "/ProviderEnrollment/General"
+      - Provider identity and applicant contact sections are visible on "/ProviderEnrollment/General" (Rules: BR-GEN-002, BR-GEN-003)
+      - The Save and Continue button is available (Rule: BR-GEN-004)
+   - When the user leaves required provider identity fields blank and clicks Save and Continue
+      - Validation errors are displayed for missing Last Name, First Name, Birth Date, NPI, or SSN as applicable (Rule: BR-GEN-002)
+      - Navigation to "/ProviderEnrollment/Specialities/" is blocked while required provider fields are invalid (Rule: BR-GLOB-001)
+   - And the user leaves required applicant contact fields blank and clicks Save and Continue again
+      - Validation errors are displayed for missing contact name, address, phone, or email fields (Rule: BR-GEN-003)
+      - Save and Continue remains blocked until all required contact fields are completed (Rule: BR-GLOB-001)
+   - When the user fills all required provider identity and applicant contact fields with valid values
+      - All required provider and contact fields contain non-blank valid values (Rules: BR-GEN-002, BR-GEN-003)
+      - Previously displayed validation errors are cleared after correction (Rule: BR-GLOB-002)
+   - And the user clicks Save and Continue multiple times in quick succession
+      - The first successful Save and Continue navigates to "/ProviderEnrollment/Specialities/" (Rule: BR-GEN-005)
+      - Subsequent clicks do not create duplicate General records or cause inconsistent state (Rule: BR-GEN-004)
+
+@scenario_specialties_primary_specialty_requirement_and_duplicate_rejection_rule_br_spc_010_br_spc_020_br_spc_021
+Test Scenario: Specialties primary specialty requirement and duplicate rejection (Rule: BR-SPC-010, BR-SPC-020, BR-SPC-021)
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Attempts to continue from Specialties without a primary specialty and with duplicate entries, then corrects them so that Validates that a primary specialty is mandatory and duplicate specialty and taxonomy entries are rejected before progression (Rules: BR-SPC-010, BR-SPC-020, BR-SPC-021)
+   - Given the user is on the Specialties page at "/ProviderEnrollment/Specialities/"
+      - The Specialties page shows General Information and Specialties in the navigation (Rule: BR-SPC-001)
+      - The Provider Type control is locked and reflects the previously selected type (Rule: BR-GEN-001)
+   - When the user attempts to click Save and Continue without selecting any primary specialty
+      - An error message indicates that a primary specialty must be selected before continuing (Rule: BR-SPC-010)
+      - Navigation to the next page is blocked while no primary specialty is designated (Rule: BR-GLOB-001)
+   - And the user creates two specialty cards with identical specialty information
+      - The system detects duplicate specialty cards and flags them as invalid (Rule: BR-SPC-020)
+      - Save and Continue is blocked until duplicate specialty cards are removed or corrected (Rule: BR-GLOB-001)
+   - And the user adds duplicate additional taxonomy rows for a specialty
+      - Duplicate additional taxonomy rows are identified and an error is displayed (Rule: BR-SPC-021)
+      - Save and Continue is blocked until duplicate taxonomy rows are cleaned up (Rule: BR-GLOB-001)
+   - When the user designates one specialty as primary and removes duplicate specialty and taxonomy entries
+      - Exactly one specialty is marked as Primary and no duplicate specialty cards remain (Rule: BR-SPC-010)
+      - Only one valid additional taxonomy row remains per specialty after cleanup (Rule: BR-SPC-021)
+   - Then the user can click Save and Continue and proceed to the Service Location page
+      - Save and Continue from Specialties succeeds once primary specialty and taxonomy uniqueness rules are satisfied (Rules: BR-SPC-010, BR-SPC-021)
+      - The Service Location page at "/ProviderEnrollment/EnrollmentServiceLocation/" is displayed after successful save (Rule: BR-SVC-001)
+
+@scenario_disclosures_required_forms_blocking_save_and_continue_rule_br_disc_001_br_disc_010_014
+Test Scenario: Disclosures required forms blocking Save and Continue (Rule: BR-DISC-001, BR-DISC-010-014)
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Attempts to proceed from Disclosures with incomplete forms and then completes all required disclosures so that Confirms that Save and Continue is blocked until all required disclosure forms are completed and then allows progression (Rules: BR-DISC-001, BR-DISC-010, BR-DISC-011, BR-DISC-012, BR-DISC-013, BR-DISC-014)
+   - Given the user is on the Disclosures page at "/ProviderEnrollment/Disclosures/"
+      - The disclosure form set lists Provider Self Disclosure, Sub-Contractor Disclosure, Ownership and Control Interest, Managing Employees, and Business Transaction with statuses (Rule: BR-DISC-002)
+      - The Save and Continue button is available on the Disclosures page (Rule: BR-DISC-001)
+   - When the user clicks Save and Continue while one or more required disclosure forms are not completed
+      - Save and Continue is blocked and an error indicates that all required disclosure forms must be completed (Rule: BR-DISC-001)
+      - The page remains on "/ProviderEnrollment/Disclosures/" and does not advance (Rule: BR-GLOB-001)
+   - When the user completes the Provider Self Disclosure form to status Completed
+      - The Provider Self Disclosure form shows status Completed in the disclosure list (Rule: BR-DISC-010)
+      - No specific error remains for Provider Self Disclosure after completion (Rule: BR-GLOB-002)
+   - And the user completes the Sub-Contractor Disclosure form to status Completed
+      - The Sub-Contractor Disclosure form shows status Completed (Rule: BR-DISC-011)
+      - No specific error remains for Sub-Contractor Disclosure after completion (Rule: BR-GLOB-002)
+   - And the user completes the Ownership and Control Interest form to status Completed
+      - The Ownership and Control Interest form shows status Completed (Rule: BR-DISC-012)
+      - No specific error remains for Ownership and Control Interest after completion (Rule: BR-GLOB-002)
+   - And the user completes the Managing Employees form to status Completed
+      - The Managing Employees form shows status Completed (Rule: BR-DISC-013)
+      - No specific error remains for Managing Employees after completion (Rule: BR-GLOB-002)
+   - And the user completes the Business Transaction form to status Completed
+      - The Business Transaction form shows status Completed (Rule: BR-DISC-014)
+      - No specific error remains for Business Transaction after completion (Rule: BR-GLOB-002)
+   - Then when the user clicks Save and Continue after all required disclosures are completed, the page advances to the Attachments step
+      - Save and Continue from "/ProviderEnrollment/Disclosures/" succeeds once all required forms are Completed (Rule: BR-DISC-001)
+      - The Attachments page at "/ProviderEnrollment/EnrollmentAttachment/" is displayed after successful disclosure completion (Rule: BR-ATT-001)
+
+@scenario_agreement_submit_page_identity_and_service_location_summary_with_verification_code_success_path_rule_br_sub_001_br_sub_002_br_sub_003_br_sub_020_br_sub_021
+Test Scenario: Agreement/Submit page identity and service location summary with verification-code success path (Rule: BR-SUB-001, BR-SUB-002, BR-SUB-003, BR-SUB-020, BR-SUB-021)
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION SUBMITTER I want to Reviews Agreement/Submit page, generates a verification code successfully, and submits the application so that Validates Agreement/Submit page content, TOC behavior, and successful submission when verification-code generation succeeds (Rules: BR-SUB-001, BR-SUB-002, BR-SUB-003, BR-SUB-020, BR-SUB-021)
+   - Given the application is complete and the user opens the Agreement Submit page at "/ProviderEnrollment/Submit/" in read-only mode
+      - The Agreement/Submit page is displayed with all prior sections marked complete in the TOC (Rule: BR-SUB-003)
+      - No Fees/Additional Information step appears in the TOC for this enrollment type (Rule: BR-SUB-002)
+   - Then the user verifies that MCO Consent is presented in the terms and conditions
+      - MCO Consent content is visible on the Agreement/Submit page (Rule: BR-SUB-001)
+      - The user can review MCO Consent before signing and submitting (Rule: BR-SUB-001)
+   - And the user verifies that the identity block and service location block show the correct provider and primary Service Location details
+      - The identity block displays provider identity information consistent with the General page (Rule: BR-SUB-020)
+      - The service location block displays the primary Service Location address consistent with the Service Location page (Rule: BR-SUB-021)
+   - When the user clicks Generate verification code and the system successfully generates a verification code
+      - A verification code is generated and displayed or otherwise confirmed for the user (Rule: BR-SUB-010)
+      - No verification-code failure error is shown when generation succeeds (Rule: BR-GLOB-001)
+   - And the user clicks Submit application to finalize the enrollment
+      - The application is submitted successfully and a submission confirmation is presented (Rule: BR-SUB-003)
+      - Post-submission, the application content becomes read-only and status reflects submitted in the application-status view (Rule: BR-GLOB-003)
+Roles (reused across scenarios):
+- ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR: Can create and edit online provider enrollment applications through all workflow pages up to Agreement/Submit but cannot perform the final submission.
+- ONLINE PROVIDER ENROLLMENT APPLICATION SUBMITTER: Can review completed enrollment applications in read-only mode, generate verification codes, and submit applications from the Agreement/Submit page.

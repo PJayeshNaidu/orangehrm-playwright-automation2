@@ -1,0 +1,37 @@
+{
+  "fixture_kind": "public_saucedemo",
+  "synthetic": false,
+  "target_url": "https://www.saucedemo.com/",
+  "environment": "dev",
+  "scenario": "SD_01",
+  "origin": "Hand-authored public-demo smoke tests; not a captured browser recording",
+  "selected_inputs": {
+    "test_case": {
+      "path": "inputs/test_case.json",
+      "sha256": "ed7e82851a6f5d21f2da9ee97976b054d22df0467c802b792a6ad8b42923e566"
+    }
+  },
+  "generated_feature": "generated/features/recorded_journey.feature",
+  "refined_feature": "refined/features/recorded_journey.feature",
+  "stage_status": {
+    "inputs": "hand_authored",
+    "generated": "authored_baseline",
+    "refined": "public_demo_fixture",
+    "execution": "public_demo_executed"
+  },
+  "latest_demo_run": {
+    "id": "saucedemo-failure-probe",
+    "scope": "public_saucedemo_fixture",
+    "production_review_approved": false,
+    "jobs": [
+      {
+        "id": "dev-SD_01-firefox-headless",
+        "browser": "firefox",
+        "mode": "headless",
+        "status": "failed",
+        "exit_code": 1,
+        "attempt_path": "execution/saucedemo-failure-probe-firefox-headless"
+      }
+    ]
+  }
+}

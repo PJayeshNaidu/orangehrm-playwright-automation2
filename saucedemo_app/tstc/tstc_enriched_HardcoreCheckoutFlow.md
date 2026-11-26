@@ -1,0 +1,120 @@
+Standard User HardcoreCheckoutFlow End-to-End Purchase and Logout
+@scenario_end_to_end_purchase_and_logout_with_valid_standard_user_credentials
+Test Scenario: End-to-end purchase and logout with valid standard_user credentials
+   As a STANDARD_USER_AUTHENTICATED I want to Logs in, purchases a product, verifies confirmation, and logs out so that Completes a full purchase flow and terminates the session successfully … having permissions Access to login, inventory, cart, checkout, order confirmation, and logout functionality
+   - User navigates to the login page and verifies login form visibility and title— [HomePage | expect_visible | HomePage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User navigates to the login page and verifies login form visibility and title">>
+      - HomePage_txt_UserName and HomePage_txt_Password are visible and enabled on HomePage
+      - Browser title contains 'Swag Labs' and current URL is '/'
+   - User enters standard_user in the username field— [HomePage | fill | HomePage_txt_UserName | data: user_name]
+      - HomePage_txt_UserName is visible and accepts text input
+      - Entered value in HomePage_txt_UserName equals test data key 'user_name' (standard_user)
+   - User enters secret_sauce in the password field— [HomePage | fill | HomePage_txt_Password | data: password]
+      - HomePage_txt_Password is visible and accepts text input
+      - Entered value in HomePage_txt_Password equals test data key 'password' (secret_sauce)
+   - User clicks the Login button to submit credentials— [HomePage | click | HomePage_btn_Login]
+      - HomePage_btn_Login is visible and enabled before click
+      - Clicking HomePage_btn_Login triggers authentication request and begins navigation away from '/'
+   - User is navigated to the inventory page and verifies Products label— [InventoryHtmlPage | expect_visible]
+      - Current URL becomes '/inventory.html' after successful login
+      - Inventory page header label 'Products' is visible on InventoryHtmlPage
+   - User clicks Add to cart for Sauce Labs Backpack— [InventoryHtmlPage | click | InventoryHtmlPage_btn_AddToCart]
+      - InventoryHtmlPage_btn_AddToCart for Sauce Labs Backpack is visible and enabled
+      - After click, shopping cart icon item count increases from 0 to 1
+   - User clicks Add to cart for Sauce Labs Bike Light— [InventoryHtmlPage | click]
+      - An Add to cart control for Sauce Labs Bike Light is visible and enabled on InventoryHtmlPage
+      - After click, shopping cart icon item count updates to 2
+   - User clicks the shopping cart icon showing quantity 2— [InventoryHtmlPage | click | InventoryHtmlPage_lnk_Cart2Items]
+      - InventoryHtmlPage_lnk_Cart2Items is visible with text '2' indicating two items in cart
+      - Clicking InventoryHtmlPage_lnk_Cart2Items navigates from '/inventory.html' to '/cart.html'
+   - Cart page displays both Sauce Labs Backpack and Sauce Labs Bike Light— [CartHtmlPage | expect_visible]
+      - Current URL is '/cart.html' after navigation from inventory
+      - Cart items list on CartHtmlPage includes entries for 'Sauce Labs Backpack' and 'Sauce Labs Bike Light'
+   - User clicks Remove for Sauce Labs Bike Light— [CartHtmlPage | click | CartHtmlPage_btn_Remove]
+      - CartHtmlPage_btn_Remove for Sauce Labs Bike Light is visible and enabled
+      - After click, 'Sauce Labs Bike Light' item is no longer present in the cart items list on CartHtmlPage
+   - Cart page shows only Sauce Labs Backpack remaining— [CartHtmlPage | expect_visible]
+      - Cart items list on CartHtmlPage contains 'Sauce Labs Backpack'
+      - No other product items, including 'Sauce Labs Bike Light', are displayed in the cart
+   - User clicks the Checkout button— [CartHtmlPage | click | CartHtmlPage_btn_Checkout]
+      - CartHtmlPage_btn_Checkout is visible and enabled on CartHtmlPage
+      - Clicking CartHtmlPage_btn_Checkout navigates from '/cart.html' to '/checkout-step-one.html'
+   - Checkout information page is displayed— [CheckoutStepOneHtmlPage | expect_visible]
+      - Current URL is '/checkout-step-one.html' after clicking Checkout
+      - Page label 'Checkout: Your Information' is visible on CheckoutStepOneHtmlPage
+   - User enters Alex in the First Name field— [CheckoutStepOneHtmlPage | fill | CheckoutStepOneHtmlPage_txt_Firstname | data: firstname]
+      - CheckoutStepOneHtmlPage_txt_Firstname is visible and accepts text input
+      - Entered value in CheckoutStepOneHtmlPage_txt_Firstname equals test data key 'firstname' (Alex)
+   - User enters Morgan in the Last Name field— [CheckoutStepOneHtmlPage | fill | CheckoutStepOneHtmlPage_txt_Lastname | data: lastname]
+      - CheckoutStepOneHtmlPage_txt_Lastname is visible and accepts text input
+      - Entered value in CheckoutStepOneHtmlPage_txt_Lastname equals test data key 'lastname' (Morgan)
+   - User enters 94103 in the Postal Code field— [CheckoutStepOneHtmlPage | fill | CheckoutStepOneHtmlPage_txt_Postalcode | data: postalcode]
+      - CheckoutStepOneHtmlPage_txt_Postalcode is visible and accepts text input
+      - Entered value in CheckoutStepOneHtmlPage_txt_Postalcode equals test data key 'postalcode' (94103)
+   - User clicks the Continue button to submit checkout information— [CheckoutStepOneHtmlPage | click | CheckoutStepOneHtmlPage_btn_Continue]
+      - CheckoutStepOneHtmlPage_btn_Continue is visible and enabled
+      - Clicking CheckoutStepOneHtmlPage_btn_Continue with valid data navigates to '/checkout-step-two.html'
+   - Checkout overview page is displayed— [CheckoutStepTwoHtmlPage | expect_visible]
+      - Current URL is '/checkout-step-two.html' after continuing from checkout info
+      - Page label 'Checkout: Overview' is visible on CheckoutStepTwoHtmlPage
+   - Order items list shows Sauce Labs Backpack and does not show Sauce Labs Bike Light— [CheckoutStepTwoHtmlPage | expect_visible]
+      - Order items list on CheckoutStepTwoHtmlPage includes 'Sauce Labs Backpack'
+      - Order items list on CheckoutStepTwoHtmlPage does not include 'Sauce Labs Bike Light'
+   - User clicks the Finish button to complete the order— [CheckoutStepTwoHtmlPage | click | CheckoutStepTwoHtmlPage_btn_Finish]
+      - CheckoutStepTwoHtmlPage_btn_Finish is visible and enabled
+      - Clicking CheckoutStepTwoHtmlPage_btn_Finish navigates to '/checkout-complete.html'
+   - Order confirmation page is displayed— [CheckoutCompleteHtmlPage | expect_visible]
+      - Current URL is '/checkout-complete.html' after clicking Finish
+      - Page label 'Checkout: Complete!' is visible on CheckoutCompleteHtmlPage
+   - Confirmation message Thank you for your order! is visible— [CheckoutCompleteHtmlPage | expect_visible]
+      - Order confirmation message element is visible on CheckoutCompleteHtmlPage
+      - Message text matches the expected confirmation content for successful orders
+   - User clicks the Open Menu hamburger button— [CheckoutCompleteHtmlPage | click | CheckoutCompleteHtmlPage_btn_OpenMenu]
+      - CheckoutCompleteHtmlPage_btn_OpenMenu is visible and enabled on CheckoutCompleteHtmlPage
+      - Clicking CheckoutCompleteHtmlPage_btn_OpenMenu opens the hamburger menu panel
+   - User clicks Logout in the hamburger menu— [CheckoutCompleteHtmlPage | click | CheckoutCompleteHtmlPage_lnk_Logout]
+      - CheckoutCompleteHtmlPage_lnk_Logout is visible within the opened hamburger menu
+      - Clicking CheckoutCompleteHtmlPage_lnk_Logout redirects the user to HomePage '/'
+   - User session is terminated and the login page is shown again— [HomePage | expect_visible | HomePage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User session is terminated and the login page is shown again">>
+      - Current URL is '/' after logout and HomePage_txt_UserName and HomePage_txt_Password are visible
+      - Authenticated-only elements from inventory/checkout are not visible, indicating session termination
+@scenario_login_attempt_with_invalid_credentials_shows_error_and_allows_retry
+Test Scenario: Login attempt with invalid credentials shows error and allows retry
+   As a STANDARD_USER_AUTHENTICATED I want to Attempts login with invalid credentials and retries with valid ones so that Verifies error handling and retry path for authentication … having permissions Access to login functionality and error messaging on HomePage
+   - User is on the login page with username and password fields visible— [HomePage | expect_visible | HomePage_ctrl_auto]
+      <<UNRESOLVED: missing control for "User is on the login page with username and password fields visible">>
+      - HomePage_txt_UserName and HomePage_txt_Password are visible and enabled on HomePage
+      - Current URL is '/' indicating the login page is loaded
+   - User enters standard_user in the username field— [HomePage | fill | HomePage_txt_UserName | data: user_name]
+      - HomePage_txt_UserName is visible and accepts text input
+      - Entered value in HomePage_txt_UserName equals test data key 'user_name' (standard_user)
+   - User enters an invalid password secret_sauce_invalid in the password field— [HomePage | fill | HomePage_txt_Password]
+      - HomePage_txt_Password is visible and accepts text input
+      - Entered value in HomePage_txt_Password equals 'secret_sauce_invalid' and differs from valid test data 'password'
+   - User clicks the Login button with invalid credentials— [HomePage | click | HomePage_btn_Login]
+      - HomePage_btn_Login is visible and enabled before click
+      - Submitting invalid credentials via HomePage_btn_Login does not navigate away from '/'
+   - Login error message is displayed and user remains on the login page— [HomePage | expect_visible]
+      - An error message element for invalid login is visible on HomePage
+      - Current URL remains '/' and HomePage_txt_UserName and HomePage_txt_Password stay visible
+   - User re-enters standard_user in the username field for retry— [HomePage | fill | HomePage_txt_UserName | data: user_name]
+      - HomePage_txt_UserName remains visible and editable after error
+      - Field value in HomePage_txt_UserName is updated to test data key 'user_name' (standard_user) for retry
+   - User enters secret_sauce in the password field for retry— [HomePage | fill | HomePage_txt_Password | data: password]
+      - HomePage_txt_Password remains visible and editable after error
+      - Field value in HomePage_txt_Password is updated to test data key 'password' (secret_sauce) for retry
+   - User clicks the Login button again with valid credentials— [HomePage | click | HomePage_btn_Login]
+      - HomePage_btn_Login is visible and enabled for the retry attempt
+      - Submitting valid credentials via HomePage_btn_Login triggers navigation away from '/'
+   - User is navigated to the inventory page after successful retry— [InventoryHtmlPage | expect_visible]
+      - Current URL becomes '/inventory.html' following successful retry login
+      - Inventory page header label 'Products' is visible on InventoryHtmlPage
+Roles (reused across scenarios):
+- STANDARD_USER_AUTHENTICATED: Standard user who can authenticate with valid credentials and access authenticated content after login.
+- STANDARD_USER_CART: Standard user managing items in the shopping cart and initiating checkout.
+- STANDARD_USER_CHECKOUT_INFO: Standard user entering and submitting checkout information to proceed with the order.
+- STANDARD_USER_CHECKOUT_OVERVIEW: Standard user reviewing order details on the checkout overview page and finishing the order.
+- STANDARD_USER_INVENTORY: Standard user viewing the inventory page and managing product additions to the cart.
+- STANDARD_USER_ORDER_CONFIRMATION: Standard user viewing and verifying the order confirmation page after successful checkout.
+- STANDARD_USER_SESSION_CONTROL: Standard user controlling session lifecycle via the hamburger menu, including logout.

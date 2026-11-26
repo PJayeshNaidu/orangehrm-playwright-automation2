@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local recorded journey example</title>
+</head>
+<body>
+  <h1>Local recorded journey example</h1>
+  <p>This page uses synthetic data and makes no external requests.</p>
+  <form id="name-form">
+    <label for="name">Name</label>
+    <input id="name" name="name" autocomplete="off" required>
+    <button id="submit" type="submit">Show name</button>
+  </form>
+  <p>Displayed name: <output id="result" for="name"></output></p>
+  <script>
+    document.getElementById('name-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      document.getElementById('result').textContent = document.getElementById('name').value;
+    });
+  </script>
+</body>
+</html>
+

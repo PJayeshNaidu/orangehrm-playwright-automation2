@@ -1,0 +1,154 @@
+import { test, expect } from '@playwright/test';
+// NOTE: This template assumes tsconfig has "resolveJsonModule": true
+import locators from '{{ locator_import_path }}';
+{% if test_data_import_path %}import testData from '{{ test_data_import_path }}';
+{% endif %}
+import * as Utils from '../utils';
+{% if use_pom %}
+import * as POM from '{{ pom_import_path }}';
+const aliasToPage: Record<string, string> = {{ aliasToPage | tojson }};
+const aliasToMethods: Record<string, string> = {{ aliasToMethods | tojson }};
+{% endif %}
+
+test('{{ scenario_name }}', async ({ page }) => {
+{% if use_pom %}
+  // Instantiate all POM classes
+  const pages: Record<string, any> = {};
+  for (const [name, Cls] of Object.entries(POM)) {
+    if (typeof Cls === 'function' && name !== 'getControlSelector') {
+      pages[name] = new (Cls as any)(page);
+    }
+  }
+
+  const pageFor = (alias: string) => {
+    const pName = aliasToPage[alias];
+    return pName ? pages[pName] : undefined;
+  };
+
+  const methodFor = (alias: string, action: string, fallback: string) => {
+    const key = alias + '::' + action;
+    return aliasToMethods[key] ?? fallback;
+  };
+{% endif %}
+
+  // Navigate to application
+  await page.goto('/');
+  await page.waitForLoadState('networkidle');
+
+{% for st in steps %}
+{% if st.unresolved %}
+  // TODO: UNRESOLVED STEP - {{ st.raw|default(st.action) }}
+  // Reason: {{ st.unresolved_reason|default('Step could not be mapped to a UI control') }}
+  // Implement manually once the locator is available
+  test.skip('UNRESOLVED step requires manual implementation');
+{% elif st.fallback_to_page_visible %}
+  // Fallback: page-level visibility check
+  await expect(pages['{{ st.pageClass }}'].root()).toBeVisible();
+  continue;
+{% endif %}
+
+{% if st.action == "fill" %}
+{% if use_pom %}
+  {
+    const p = pageFor('{{ st.alias }}');
+    const method = methodFor('{{ st.alias }}','fill','fill_{{ st.alias }}');
+    const val: any = {{ st.dataExpr if st.dataExpr is defined else ('testData[%r]' % st.data_key if (st.data_key and test_data_import_path) else ("'%s'" % (st.value|default('')))) }};
+
+    if (p && typeof p[method] === 'function') {
+      await p[method](val);
+    } else {
+      await page.fill(locators['{{ st.alias }}'], String(val));
+    }
+  }
+{% else %}
+  {
+    const v: any = {{ st.dataExpr if st.dataExpr is defined else ('testData[%r]' % st.data_key if (st.data_key and test_data_import_path) else ("'%s'" % (st.value|default('')))) }};
+    await page.fill(locators['{{ st.alias }}'], String(v));
+  }
+{% endif %}
+{% endif %}
+
+{% if st.action == "click" %}
+{% if use_pom %}
+  {
+    const p = pageFor('{{ st.alias }}');
+    const method = methodFor('{{ st.alias }}','click','click_{{ st.alias }}');
+    if (p && typeof p[method] === 'function') {
+      await p[method]();
+    } else {
+      await page.click(locators['{{ st.alias }}']);
+    }
+  }
+{% else %}
+  await page.click(locators['{{ st.alias }}']);
+{% endif %}
+{% endif %}
+
+{% if st.action == "hover" %}
+{% if use_pom %}
+  {
+    const p = pageFor('{{ st.alias }}');
+    const method = methodFor('{{ st.alias }}','hover','hover_{{ st.alias }}');
+    if (p && typeof p[method] === 'function') {
+      await p[method]();
+    } else {
+      await page.hover(locators['{{ st.alias }}']);
+    }
+  }
+{% else %}
+  await page.hover(locators['{{ st.alias }}']);
+{% endif %}
+{% endif %}
+
+{% if st.action in ["select", "selectOption"] %}
+{% if use_pom %}
+  {
+    const p = pageFor('{{ st.alias }}');
+    const method = methodFor('{{ st.alias }}','select','select_{{ st.alias }}');
+    const v: any = {% if st.data_key and test_data_import_path %}testData['{{ st.data_key }}']{% else %}'{{ st.value }}'{% endif %};
+    if (p && typeof p[method] === 'function') {
+      await p[method](v);
+    } else {
+      await page.selectOption(locators['{{ st.alias }}'], String(v));
+    }
+  }
+{% else %}
+  {
+    const v: any = {% if st.data_key and test_data_import_path %}testData['{{ st.data_key }}']{% else %}'{{ st.value }}'{% endif %};
+    await page.selectOption(locators['{{ st.alias }}'], String(v));
+  }
+{% endif %}
+{% endif %}
+
+{% if st.action == "expectVisible" %}
+{% if use_pom %}
+  {
+    const p = pageFor('{{ st.alias }}');
+    if (p && p['{{ st.alias }}']) {
+      await expect(p['{{ st.alias }}']).toBeVisible();
+    } else {
+      await expect(page.locator(locators['{{ st.alias }}'])).toBeVisible();
+    }
+  }
+{% else %}
+  await expect(page.locator(locators['{{ st.alias }}'])).toBeVisible();
+{% endif %}
+{% endif %}
+
+{% if st.action == "select_radio" %}
+{% if use_pom %}
+  {
+    const p = pageFor('{{ st.alias }}');
+    const method = methodFor('{{ st.alias }}','select_radio','select_radio_{{ st.alias }}');
+    if (p && typeof p[method] === 'function') {
+      await p[method]();
+    } else {
+      await page.locator(locators['{{ st.alias }}']).check();
+    }
+  }
+{% else %}
+  await page.locator(locators['{{ st.alias }}']).check();
+{% endif %}
+{% endif %}
+{% endfor %}
+});

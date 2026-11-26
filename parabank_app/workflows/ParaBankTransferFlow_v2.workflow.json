@@ -1,0 +1,188 @@
+{
+  "feature": "ParaBankTransferFlow_v2",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end successful login, transfer, and logout",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "fill",
+          "control": "ParabankPage_txt_Username",
+          "fieldKey": "username",
+          "data": "<username>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "fill",
+          "control": "ParabankPage_txt_Password",
+          "fieldKey": "password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "click",
+          "control": "ParabankPage_btn_LogIn",
+          "fieldKey": "Log In"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "click",
+          "control": "ParabankPage_lnk_TransferFunds",
+          "fieldKey": "Transfer Funds"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "fill",
+          "control": "ParabankPage_txt_Input",
+          "fieldKey": "input",
+          "data": "<input>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "click",
+          "control": "ParabankPage_btn_Transfer",
+          "fieldKey": "ParabankPage_btn_Transfer"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "click",
+          "control": "ParabankPage_lnk_LogOut",
+          "fieldKey": "Log Out"
+        }
+      ],
+      "examples": [
+        {
+          "username": ""
+        },
+        {
+          "password": ""
+        },
+        {
+          "input": ""
+        }
+      ],
+      "notes": [
+        "As a PARABANK_AUTHENTICATED_CUSTOMER I want to logs in, performs a funds transfer, verifies completion, and logs out so that ensures the core transfer flow and session termination work correctly \u2026 having permissions Customer authentication, account overview access, transfer funds, logout",
+        "- Navigate to the ParaBank home page.\u2014 [ParabankPage | navigate | data: https://parabank.parasoft.com/parabank/index.htm]",
+        "- Verify the user is redirected to the Accounts Overview page after successful login.\u2014 [ParabankOverviewHtmPage | expect_visible | data: /parabank/overview.htm]",
+        "- Verify the Transfer Funds page is displayed.\u2014 [ParabankTransferHtmPage | expect_visible | data: /parabank/transfer.htm]",
+        "- Verify a transfer completion confirmation message is displayed indicating a successful transfer.\u2014 [ParabankTransferHtmPage | expect_visible | data: msg_transfer_complete]",
+        "- Verify the user is redirected back to the ParaBank home page after logout.\u2014 [ParabankPage | expect_visible | data: /parabank/index.htm]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Failed login with invalid credentials shows error and stays on login page",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "fill",
+          "control": "ParabankPage_txt_Username",
+          "fieldKey": "username",
+          "data": "<username>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "fill",
+          "control": "ParabankPage_txt_Password",
+          "fieldKey": "password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "click",
+          "control": "ParabankPage_btn_LogIn",
+          "fieldKey": "Log In"
+        }
+      ],
+      "examples": [
+        {
+          "username": ""
+        },
+        {
+          "password": ""
+        }
+      ],
+      "notes": [
+        "As a PARABANK_UNAUTHENTICATED_VISITOR I want to attempts to log in with invalid credentials so that ensures invalid authentication attempts do not grant access to account pages \u2026 having permissions Public access to login form only; no account access",
+        "- Navigate to the ParaBank home page as an unauthenticated visitor.\u2014 [ParabankPage | navigate | data: https://parabank.parasoft.com/parabank/index.htm]",
+        "- Verify a login error message is displayed and the visitor remains on the login page.\u2014 [ParabankPage | expect_visible | data: msg_login_error]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Unauthenticated visitor cannot access Accounts Overview or Transfer Funds pages directly",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a PARABANK_UNAUTHENTICATED_VISITOR I want to tries to open protected pages without logging in so that verifies that protected resources require authentication \u2026 having permissions No authenticated permissions; access limited to public pages",
+        "- Directly navigate to the Accounts Overview URL without logging in.\u2014 [ParabankOverviewHtmPage | navigate | data: https://parabank.parasoft.com/parabank/overview.htm]",
+        "- Directly navigate to the Transfer Funds URL without logging in.\u2014 [ParabankTransferHtmPage | navigate | data: https://parabank.parasoft.com/parabank/transfer.htm]",
+        "- Verify the visitor is required to authenticate before accessing transfer functionality.\u2014 [ParabankPage | expect_visible | data: /parabank/index.htm]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Transfer failure keeps user on Transfer Funds page with error",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "fill",
+          "control": "ParabankPage_txt_Input",
+          "fieldKey": "input",
+          "data": "<invalid_amount>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ParabankPage",
+          "action": "click",
+          "control": "ParabankPage_btn_Transfer",
+          "fieldKey": "ParabankPage_btn_Transfer"
+        }
+      ],
+      "examples": [
+        {
+          "invalid_amount": ""
+        }
+      ],
+      "notes": [
+        "As a PARABANK_AUTHENTICATED_CUSTOMER I want to attempts a transfer that fails validation or processing so that ensures failed transfers do not show success and remain on the transfer page \u2026 having permissions Authenticated access to Transfer Funds page",
+        "- Ensure the authenticated user is on the Transfer Funds page.\u2014 [ParabankTransferHtmPage | expect_visible | data: /parabank/transfer.htm]",
+        "- Verify a transfer error message is displayed and the user remains on the Transfer Funds page.\u2014 [ParabankTransferHtmPage | expect_visible | data: msg_transfer_error]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Post-logout access to protected pages requires re-authentication",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a PARABANK_AUTHENTICATED_CUSTOMER I want to logs out and then attempts to access protected pages so that ensures session termination prevents further access without login \u2026 having permissions Session termination and subsequent unauthenticated access only",
+        "- Verify the user is on the ParaBank home page immediately after logout.\u2014 [ParabankPage | expect_visible | data: /parabank/index.htm]",
+        "- Directly navigate to the Accounts Overview URL after logout.\u2014 [ParabankOverviewHtmPage | navigate | data: https://parabank.parasoft.com/parabank/overview.htm]",
+        "- Directly navigate to the Transfer Funds URL after logout.\u2014 [ParabankTransferHtmPage | navigate | data: https://parabank.parasoft.com/parabank/transfer.htm]",
+        "- Verify the user is prompted to log in again before accessing any protected content.\u2014 [ParabankPage | expect_visible | data: /parabank/index.htm]",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

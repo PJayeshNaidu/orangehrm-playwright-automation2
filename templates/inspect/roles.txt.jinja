@@ -1,0 +1,8 @@
+# Roles and Permissions
+
+{%- for role in roles %}
+{{ role }}:
+{%- for perm in role_hints.get(role, []) %}
+- {{ perm }}
+{%- endfor %}
+{%- endfor %}

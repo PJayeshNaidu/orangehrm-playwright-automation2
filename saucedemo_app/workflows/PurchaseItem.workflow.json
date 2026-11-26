@@ -1,0 +1,431 @@
+{
+  "feature": "PurchaseItem",
+  "scenarios": [
+    {
+      "name": "Test Scenario: Standard checkout user completes backpack purchase end-to-end",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_lnk_Cart1Items",
+          "fieldKey": "1"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_Checkout",
+          "fieldKey": "Checkout"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<firstname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<lastname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code",
+          "data": "<postalcode>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepTwoHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepTwoHtmlPage_btn_Finish",
+          "fieldKey": "Finish"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_btn_OpenMenu",
+          "fieldKey": "Open Menu"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_lnk_Logout",
+          "fieldKey": "Logout"
+        }
+      ],
+      "examples": [
+        {
+          "user_name": ""
+        },
+        {
+          "password": ""
+        },
+        {
+          "firstname": ""
+        },
+        {
+          "lastname": ""
+        },
+        {
+          "postalcode": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_CHECKOUT_USER I want to Logs in, purchases Sauce Labs Backpack, verifies confirmation, and logs out so that Ensures the full purchase flow for Sauce Labs Backpack works from login to logout \u2026 having permissions Standard checkout permissions with full purchase and logout capabilities",
+        "- User navigates to the login page and sees the login form with username and password fields\u2014 [HomePage | navigate]",
+        "- User sees the inventory page listing Sauce Labs Backpack\u2014 [InventoryHtmlPage | expect_visible | InventoryHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User sees the inventory page listing Sauce Labs Backpack\">>",
+        "- User sees Sauce Labs Backpack listed in the cart with price 29.99 and item count 1\u2014 [CartHtmlPage | expect_visible | CartHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User sees Sauce Labs Backpack listed in the cart with price 29.99 and item count 1\">>",
+        "- User sees the checkout information page titled Checkout: Your Information\u2014 [CheckoutStepOneHtmlPage | expect_visible | CheckoutStepOneHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User sees the checkout information page titled Checkout: Your Information\">>",
+        "- User sees the checkout overview page titled Checkout: Overview\u2014 [CheckoutStepTwoHtmlPage | expect_visible | CheckoutStepTwoHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User sees the checkout overview page titled Checkout: Overview\">>",
+        "- User verifies Sauce Labs Backpack with price 29.99 is listed in the overview\u2014 [CheckoutStepTwoHtmlPage | expect_visible | CheckoutStepTwoHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies Sauce Labs Backpack with price 29.99 is listed in the overview\">>",
+        "- User sees the order completion page titled Checkout: Complete!\u2014 [CheckoutCompleteHtmlPage | expect_visible | CheckoutCompleteHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User sees the order completion page titled Checkout: Complete!\">>",
+        "- User verifies the confirmation message Thank you for your order! is displayed\u2014 [CheckoutCompleteHtmlPage | assert_text | CheckoutCompleteHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the confirmation message Thank you for your order! is displayed\">>",
+        "- User is in the logged out state with login option available\u2014 [HomePage | expect_visible | HomePage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is in the logged out state with login option available\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Login fails with invalid credentials and user retries successfully",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<invalid_username>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        }
+      ],
+      "examples": [
+        {
+          "invalid_username": ""
+        },
+        {
+          "password": ""
+        },
+        {
+          "user_name": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_CHECKOUT_USER I want to Attempts login with invalid credentials, sees error, corrects them, and logs in so that Ensures invalid login shows an error and allows retry with valid credentials \u2026 having permissions Standard checkout permissions with ability to authenticate and access inventory",
+        "- User is on the login page\u2014 [HomePage | navigate]",
+        "- A login error message is displayed on the login page\u2014 [HomePage | expect_visible]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Checkout info validation error when required fields are missing",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Firstname",
+          "fieldKey": "First Name"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Firstname",
+          "fieldKey": "First Name",
+          "data": "<firstname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Lastname",
+          "fieldKey": "Last Name",
+          "data": "<lastname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "fill",
+          "control": "CheckoutStepOneHtmlPage_txt_Postalcode",
+          "fieldKey": "Zip/Postal Code",
+          "data": "<postalcode>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        }
+      ],
+      "examples": [
+        {
+          "firstname": ""
+        },
+        {
+          "lastname": ""
+        },
+        {
+          "postalcode": ""
+        }
+      ],
+      "notes": [
+        "As a STANDARD_CHECKOUT_USER I want to Attempts to continue checkout without required information and corrects it so that Ensures checkout info page enforces required First Name, Last Name, and Zip Code \u2026 having permissions Standard checkout permissions with ability to access checkout information page",
+        "- User is on the checkout information page with an item in the cart\u2014 [CheckoutStepOneHtmlPage | navigate | CheckoutStepOneHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User is on the checkout information page with an item in the cart\">>",
+        "- A validation error message is displayed on the checkout information page\u2014 [CheckoutStepOneHtmlPage | expect_visible]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Missing confirmation message is reported after finishing checkout",
+      "steps": [],
+      "examples": [],
+      "notes": [
+        "As a STANDARD_CHECKOUT_USER I want to Finishes checkout and verifies behavior when confirmation message is not visible so that Ensures the system detects and reports a missing confirmation message after order completion \u2026 having permissions Standard checkout permissions with ability to reach order completion page",
+        "- User has finished checkout and is on the order completion page\u2014 [CheckoutCompleteHtmlPage | navigate | CheckoutCompleteHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User has finished checkout and is on the order completion page\">>",
+        "- System checks for the confirmation message Thank you for your order!\u2014 [CheckoutCompleteHtmlPage | assert_text | CheckoutCompleteHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"System checks for the confirmation message Thank you for your order!\">>",
+        "- If the confirmation message is not visible, a missing confirmation is reported\u2014 [CheckoutCompleteHtmlPage | expect_visible]"
+      ]
+    },
+    {
+      "name": "Test Scenario: View-only user cannot add items or proceed through checkout",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_UserName",
+          "fieldKey": "Username",
+          "data": "<user_name>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "fill",
+          "control": "HomePage_txt_Password",
+          "fieldKey": "Password",
+          "data": "<password>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_btn_Login",
+          "fieldKey": "Login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_btn_AddToCart",
+          "fieldKey": "Add to cart"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "InventoryHtmlPage",
+          "action": "click",
+          "control": "InventoryHtmlPage_lnk_Cart1Items",
+          "fieldKey": "1"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CartHtmlPage",
+          "action": "click",
+          "control": "CartHtmlPage_btn_Checkout",
+          "fieldKey": "Checkout"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepOneHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepOneHtmlPage_btn_Continue",
+          "fieldKey": "Continue"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutStepTwoHtmlPage",
+          "action": "click",
+          "control": "CheckoutStepTwoHtmlPage_btn_Finish",
+          "fieldKey": "Finish"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "CheckoutCompleteHtmlPage",
+          "action": "click",
+          "control": "CheckoutCompleteHtmlPage_lnk_Logout",
+          "fieldKey": "Logout"
+        }
+      ],
+      "examples": [
+        {
+          "user_name": ""
+        },
+        {
+          "password": ""
+        }
+      ],
+      "notes": [
+        "As a CHECKOUT_VIEW_ONLY_USER I want to Logs in and attempts to modify checkout flow but is restricted to view-only behavior so that Ensures view-only users cannot add items, edit checkout info, or finish checkout \u2026 having permissions View-only checkout permissions with read-only access to product, cart, and checkout pages",
+        "- View-only user navigates to the login page\u2014 [HomePage | navigate]",
+        "- View-only user sees the inventory page listing Sauce Labs Backpack\u2014 [InventoryHtmlPage | expect_visible | InventoryHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"View-only user sees the inventory page listing Sauce Labs Backpack\">>",
+        "- View-only user sees the cart contents without the ability to modify items\u2014 [CartHtmlPage | expect_visible | CartHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"View-only user sees the cart contents without the ability to modify items\">>",
+        "- View-only user sees checkout information fields as read-only\u2014 [CheckoutStepOneHtmlPage | expect_visible | CheckoutStepOneHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"View-only user sees checkout information fields as read-only\">>",
+        "- View-only user navigates to the checkout overview page in a view-only manner\u2014 [CheckoutStepTwoHtmlPage | navigate | CheckoutStepTwoHtmlPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"View-only user navigates to the checkout overview page in a view-only manner\">>",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

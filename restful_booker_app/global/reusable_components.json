@@ -1,0 +1,227 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "app": "UNKNOWN_APP",
+    "updatedAt": "2026-11-25T09:56:56.147085Z",
+    "updatedBy": "system",
+    "lastScan": {
+      "inputDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\restful_booker_app\\locators",
+      "stepdefsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\steps",
+      "pomDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\pom",
+      "utilsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\utils",
+      "featuresDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\features",
+      "fixtures": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\testdata",
+      "componentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\components",
+      "uiComponentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\ui_components"
+    }
+  },
+  "components": {
+    "ui": {
+      "AdminPage_ctrl_auto": {
+        "type": "input",
+        "screen": "AdminPage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page AdminPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'AdminPage_ctrl_auto' with '<value>'",
+          "Then 'AdminPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AdminPage_txt_Username": {
+        "type": "input",
+        "screen": "AdminPage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page AdminPage)",
+        "locators": {
+          "css": "input#username"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AdminPage_txt_Username' with '<value>'",
+          "Then 'AdminPage_txt_Username' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "AdminPage_txt_Password": {
+        "type": "input",
+        "screen": "AdminPage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page AdminPage)",
+        "locators": {
+          "css": "input#password"
+        },
+        "gherkinTemplate": [
+          "When I fill 'AdminPage_txt_Password' with '<value>'",
+          "Then 'AdminPage_txt_Password' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AdminPage_btn_Login": {
+        "type": "button",
+        "screen": "AdminPage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page AdminPage)",
+        "locators": {
+          "css": "button#doLogin"
+        },
+        "gherkinTemplate": [
+          "When I click 'AdminPage_btn_Login'"
+        ],
+        "testData": {}
+      },
+      "AdminRoomsPage_ctrl_auto": {
+        "type": "input",
+        "screen": "AdminRoomsPage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page AdminRoomsPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'AdminRoomsPage_ctrl_auto' with '<value>'",
+          "Then 'AdminRoomsPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "AdminRoomsPage_btn_Logout": {
+        "type": "button",
+        "screen": "AdminRoomsPage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page AdminRoomsPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Logout' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'AdminRoomsPage_btn_Logout'"
+        ],
+        "testData": {}
+      },
+      "HomePage_ctrl_auto": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page HomePage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'HomePage_ctrl_auto' with '<value>'",
+          "Then 'HomePage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_txt_Name": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page HomePage)",
+        "locators": {
+          "css": "input#name"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_txt_Name' with '<value>'",
+          "Then 'HomePage_txt_Name' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "HomePage_txt_Email": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page HomePage)",
+        "locators": {
+          "css": "input#email"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_txt_Email' with '<value>'",
+          "Then 'HomePage_txt_Email' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_txt_Phone": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page HomePage)",
+        "locators": {
+          "css": "input#phone"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_txt_Phone' with '<value>'",
+          "Then 'HomePage_txt_Phone' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_txt_Subject": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page HomePage)",
+        "locators": {
+          "css": "input#subject"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_txt_Subject' with '<value>'",
+          "Then 'HomePage_txt_Subject' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_txt_Description": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page HomePage)",
+        "locators": {
+          "css": "textarea#description"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_txt_Description' with '<value>'",
+          "Then 'HomePage_txt_Description' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_btn_Submit": {
+        "type": "button",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page HomePage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Submit' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'HomePage_btn_Submit'"
+        ],
+        "testData": {}
+      },
+      "HomePage_lnk_AdminPanel": {
+        "type": "link",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_ContactUs.json (page HomePage)",
+        "locators": {
+          "css": "a[href='/admin']"
+        },
+        "gherkinTemplate": [
+          "When I click 'HomePage_lnk_AdminPanel'"
+        ],
+        "testData": {}
+      }
+    }
+  },
+  "conventions": {
+    "naming": {
+      "ui": "camelCase",
+      "workflow": "PascalCase",
+      "stepDef": "snake_case",
+      "pom": "PascalCase"
+    },
+    "folderStructure": {
+      "pages": "pages/",
+      "workflows": "workflows/",
+      "components": "components/",
+      "fixtures": "fixtures/"
+    },
+    "stepDefinitions": {
+      "patterns": []
+    },
+    "utils": {
+      "functions": []
+    }
+  },
+  "libraries": {
+    "steps": [],
+    "poms": [],
+    "components": [],
+    "ui_components": [],
+    "fixtures": [],
+    "utils": [],
+    "helpers": []
+  }
+}

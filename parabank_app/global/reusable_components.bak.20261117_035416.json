@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "app": "UNKNOWN_APP",
+    "updatedAt": "2026-11-16T09:14:35.072886Z",
+    "updatedBy": "system",
+    "lastScan": {
+      "inputDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\parabank_app\\locators",
+      "stepdefsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\steps",
+      "pomDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\pom",
+      "utilsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\utils",
+      "featuresDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\features",
+      "fixtures": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\testdata",
+      "componentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\components",
+      "uiComponentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\ui_components"
+    }
+  },
+  "components": {
+    "ui": {}
+  },
+  "conventions": {
+    "naming": {
+      "ui": "camelCase",
+      "workflow": "PascalCase",
+      "stepDef": "snake_case",
+      "pom": "PascalCase"
+    },
+    "folderStructure": {
+      "pages": "pages/",
+      "workflows": "workflows/",
+      "components": "components/",
+      "fixtures": "fixtures/"
+    },
+    "stepDefinitions": {
+      "patterns": []
+    },
+    "utils": {
+      "functions": []
+    }
+  },
+  "libraries": {
+    "steps": [],
+    "poms": [],
+    "components": [],
+    "ui_components": [],
+    "fixtures": [],
+    "utils": [],
+    "helpers": []
+  }
+}

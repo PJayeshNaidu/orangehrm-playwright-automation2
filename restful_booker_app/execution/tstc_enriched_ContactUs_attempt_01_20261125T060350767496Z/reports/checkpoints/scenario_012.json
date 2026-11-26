@@ -1,0 +1,9 @@
+{
+  "scenario": "Admin logout terminates session and redirects to homepage (Rule: BR-ADMIN-02, BR-LOG-04)",
+  "url": "https://automationintesting.online/admin",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

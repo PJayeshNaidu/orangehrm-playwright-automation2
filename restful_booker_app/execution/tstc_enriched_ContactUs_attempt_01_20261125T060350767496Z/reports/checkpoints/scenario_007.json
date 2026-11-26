@@ -1,0 +1,9 @@
+{
+  "scenario": "Contact form blocked when Description field is invalid (Rule: BR-FORM-05, BR-FORM-06)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

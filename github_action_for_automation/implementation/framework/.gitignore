@@ -1,0 +1,22 @@
+node_modules/
+ms-playwright/
+.npm-cache/
+artifacts/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+validation/*.sqlite
+validation/*.sqlite-*
+# Scenario assets stay local by default, including these synthetic examples.
+dev_scn_logs/*/inputs/
+dev_scn_logs/*/generated/
+dev_scn_logs/*/refined/
+dev_scn_logs/*/execution/
+par_scn_logs/*/inputs/
+par_scn_logs/*/generated/
+par_scn_logs/*/refined/
+par_scn_logs/*/execution/
+

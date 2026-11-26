@@ -1,0 +1,21 @@
+Create an SME-ready scenario document for stakeholder review. Follow these rules:
+
+- Audience: Business SMEs and technical stakeholders
+- Tone: Clear, neutral, precise; no speculation
+- Output: Markdown only (no JSON or code blocks except normal Markdown formatting)
+
+Structure and content:
+1) Title: "Scenario: {title}"
+2) Overview: 1–2 short paragraphs summarizing the functionality, purpose, and scope
+3) High-level Steps: concise, numbered or bulleted list capturing the user journey
+4) Key Details/Notes: bullets to capture important constraints or nuances
+5) Relevant Excerpts: quote-style (> ) short snippets that support the scenario
+6) See Also: provide links to the other Inspect artifacts so SMEs can review all content in one place
+   - App Flow: {app_flow_link}
+   - Business Rules: {business_rules_link}
+   - Roles: {roles_link}
+
+Constraints:
+- Do not invent facts beyond the supplied scenario and context
+- Prefer short, scannable bullets and headings
+- Keep it professional and easy to read

@@ -1,0 +1,10 @@
+Scenario: User logs in with valid credentials, accesses the dashboard, and logs out.
+
+Overview:
+This scenario describes an administrative user logging into the OrangeHRM portal using standard demo credentials (Admin / admin123). After authentication, the user verifies the dashboard page renders, accesses the user profile menu in the top navigation header, initiates logout, and verifies redirection back to the login page.
+
+Scope:
+- Authentication page: /web/index.php/auth/login
+- Dashboard: /web/index.php/dashboard/index
+- Form controls: Username (input), Password (password input), Login (button)
+- Dashboard controls: User profile dropdown, Logout link

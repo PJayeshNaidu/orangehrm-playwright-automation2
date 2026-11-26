@@ -1,0 +1,43 @@
+{
+  "schema": "synthetic_starter_manifest_v1",
+  "synthetic": true,
+  "created_at": "2026-11-26T09:06:05.677055+00:00",
+  "environment": "par",
+  "scenario": "PS_05",
+  "source_identifier": "PS-05",
+  "selected_inputs": {
+    "raw": {
+      "path": "inputs/app_json_PS-05.json",
+      "sha256": "ca90bb3e1af673c5479de1b5ab92f081fe566b9576f4e48ba4b1c06009db93a2"
+    },
+    "report_json": {
+      "path": "inputs/report.json",
+      "sha256": "cd274032e1e191296505a6c3b9da98705989b8d9cb4ac620950208eda1288c42"
+    },
+    "report_html": {
+      "path": "inputs/report.html",
+      "sha256": "7bcdb09ed7b7d936743d6c0e59adcf48a4dfbd5d613fb3deb1fbb3d5534ff62a"
+    }
+  },
+  "generation_command": [
+    "python",
+    "recorded_journey_pipeline.py",
+    "generate",
+    "--raw-log",
+    "par_scn_logs/PS_05/inputs/app_json_PS-05.json",
+    "--scenario",
+    "PS_05",
+    "--out",
+    "par_scn_logs/PS_05/generated"
+  ],
+  "generated_feature": "generated/features/recorded_journey.feature",
+  "refined_feature": "refined/features/recorded_journey.feature",
+  "review_path": "refined/validation/review.json",
+  "execution_path": "execution/",
+  "stage_status": {
+    "inputs": "synthetic_examples",
+    "generated": "generated_from_synthetic_input",
+    "refined": "copied_pending_review",
+    "execution": "not_run"
+  }
+}

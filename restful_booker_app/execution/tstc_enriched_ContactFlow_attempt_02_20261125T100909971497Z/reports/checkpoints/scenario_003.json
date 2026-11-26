@@ -1,0 +1,9 @@
+{
+  "scenario": "Contact form blocked when required Name field is blank (Rule: CF-CONTACT-NAME-001)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

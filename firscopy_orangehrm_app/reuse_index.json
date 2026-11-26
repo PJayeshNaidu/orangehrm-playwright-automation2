@@ -1,0 +1,106 @@
+{
+  "steps": [],
+  "poms": [],
+  "ui_components": [],
+  "utils": [],
+  "locators": {
+    "WebPhpPimAddEmployeePage_ctrl_auto": "",
+    "WebPhpPimAddEmployeePage_txt_Firstname": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(1) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+    "WebPhpPimAddEmployeePage_txt_Middlename": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(2) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+    "WebPhpPimAddEmployeePage_txt_Lastname": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(3) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+    "WebPhpPimAddEmployeePage_btn_Save": "div.oxd-layout-context:nth-of-type(2) > div.orangehrm-background-container > div.orangehrm-card-container > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)",
+    "WebPhpPimViewEmployeeListPage_ctrl_auto": "",
+    "WebPhpPimViewEmployeeListPage_btn_Add": "getByRole('button', { name: 'Add' })",
+    "WebPhpPimViewEmployeeListPage_txt_TypeForHints": "div.oxd-grid-item.oxd-grid-item--gutters:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > div.oxd-autocomplete-wrapper > div.oxd-autocomplete-text-input.oxd-autocomplete-text-input--focus:nth-of-type(1) > input",
+    "WebPhpPimViewEmployeeListPage_btn_Rechercher": "div.orangehrm-background-container > div.oxd-table-filter:nth-of-type(1) > div.oxd-table-filter-area:nth-of-type(2) > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)",
+    "WebPhpPimViewEmployeeListPage_mnu_Dconnexion": "getByRole('menuitem', { name: 'D\u00e9connexion' })",
+    "WebPhpDashboardPage_ctrl_auto": "",
+    "WebPhpDashboardPage_mnu_Logout": "getByRole('menuitem', { name: 'Logout' })",
+    "WebPhpDashboardPage_txt_Rechercher": "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > div.oxd-main-menu.--fixed > div.oxd-main-menu-search > input.oxd-input.oxd-input--focus",
+    "WebPhpDashboardPage_lnk_MesInfos": "a[href='/web/index.php/pim/viewMyDetails']",
+    "WebPhpDashboardPage_lnk_Pim": "a[href='/web/index.php/pim/viewPimModule']",
+    "WebPhpLoginPage_ctrl_auto": "",
+    "WebPhpLoginPage_txt_Username": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+    "WebPhpLoginPage_txt_Password": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+    "WebPhpLoginPage_btn_Login": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium",
+    "WebPhpLoginPage_btn_Connexion": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium",
+    "WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto": "",
+    "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_Dashboard": "a[href='/web/index.php/dashboard/index']",
+    "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_EmployeeList": "a[href='#']",
+    "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_WebIndexPhpPimViewemployeelist": "a[href='/web/index.php/pim/viewEmployeeList']"
+  },
+  "reverse": {
+    "webphppimaddemployeepagectrlauto": [
+      "alias:WebPhpPimAddEmployeePage_ctrl_auto"
+    ],
+    "webphppimaddemployeepagetxtfirstname": [
+      "alias:WebPhpPimAddEmployeePage_txt_Firstname"
+    ],
+    "webphppimaddemployeepagetxtmiddlename": [
+      "alias:WebPhpPimAddEmployeePage_txt_Middlename"
+    ],
+    "webphppimaddemployeepagetxtlastname": [
+      "alias:WebPhpPimAddEmployeePage_txt_Lastname"
+    ],
+    "webphppimaddemployeepagebtnsave": [
+      "alias:WebPhpPimAddEmployeePage_btn_Save"
+    ],
+    "webphppimviewemployeelistpagectrlauto": [
+      "alias:WebPhpPimViewEmployeeListPage_ctrl_auto"
+    ],
+    "webphppimviewemployeelistpagebtnadd": [
+      "alias:WebPhpPimViewEmployeeListPage_btn_Add"
+    ],
+    "webphppimviewemployeelistpagetxttypeforhints": [
+      "alias:WebPhpPimViewEmployeeListPage_txt_TypeForHints"
+    ],
+    "webphppimviewemployeelistpagebtnrechercher": [
+      "alias:WebPhpPimViewEmployeeListPage_btn_Rechercher"
+    ],
+    "webphppimviewemployeelistpagemnudconnexion": [
+      "alias:WebPhpPimViewEmployeeListPage_mnu_Dconnexion"
+    ],
+    "webphpdashboardpagectrlauto": [
+      "alias:WebPhpDashboardPage_ctrl_auto"
+    ],
+    "webphpdashboardpagemnulogout": [
+      "alias:WebPhpDashboardPage_mnu_Logout"
+    ],
+    "webphpdashboardpagetxtrechercher": [
+      "alias:WebPhpDashboardPage_txt_Rechercher"
+    ],
+    "webphpdashboardpagelnkmesinfos": [
+      "alias:WebPhpDashboardPage_lnk_MesInfos"
+    ],
+    "webphpdashboardpagelnkpim": [
+      "alias:WebPhpDashboardPage_lnk_Pim"
+    ],
+    "webphploginpagectrlauto": [
+      "alias:WebPhpLoginPage_ctrl_auto"
+    ],
+    "webphploginpagetxtusername": [
+      "alias:WebPhpLoginPage_txt_Username"
+    ],
+    "webphploginpagetxtpassword": [
+      "alias:WebPhpLoginPage_txt_Password"
+    ],
+    "webphploginpagebtnlogin": [
+      "alias:WebPhpLoginPage_btn_Login"
+    ],
+    "webphploginpagebtnconnexion": [
+      "alias:WebPhpLoginPage_btn_Connexion"
+    ],
+    "webphppimviewpersonaldetailsempnumberpagectrlauto": [
+      "alias:WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto"
+    ],
+    "webphppimviewpersonaldetailsempnumberpagelnkdashboard": [
+      "alias:WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_Dashboard"
+    ],
+    "webphppimviewpersonaldetailsempnumberpagelnkemployeelist": [
+      "alias:WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_EmployeeList"
+    ],
+    "webphppimviewpersonaldetailsempnumberpagelnkwebindexphppimviewemployeelist": [
+      "alias:WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_WebIndexPhpPimViewemployeelist"
+    ]
+  }
+}

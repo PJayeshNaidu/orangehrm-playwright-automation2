@@ -1,0 +1,17 @@
+Feature: {{ feature_name }}
+
+{% for scenario in scenarios %}
+Scenario Outline: {{ scenario.name }}
+{% for step in scenario.steps %}
+  {{ step.keyword }} {{ step.text }}
+{% endfor %}
+
+{% if scenario.examples.headers %}
+Examples:
+  | {{ scenario.examples.headers | join(' | ') }} |
+{% for row in scenario.examples.rows %}
+  | {{ row | join(' | ') }} |
+{% endfor %}
+{% endif %}
+
+{% endfor %}

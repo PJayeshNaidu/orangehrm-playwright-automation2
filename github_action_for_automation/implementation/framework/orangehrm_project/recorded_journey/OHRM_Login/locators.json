@@ -1,0 +1,128 @@
+{
+  "start_url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+  "controls": {
+    "WebPhpLoginPage_txt_Username": {
+      "page": "WebPhpLoginPage",
+      "type": "input",
+      "strategies": [
+        {
+          "type": "name",
+          "value": "username"
+        },
+        {
+          "type": "xpath",
+          "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[1]/div[1]/div[2]/input[1]"
+        },
+        {
+          "type": "role",
+          "value": "Username",
+          "role": "textbox"
+        },
+        {
+          "type": "label",
+          "value": "Username"
+        },
+        {
+          "type": "xpath-absolute",
+          "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[1]/div[1]/div[2]/input[1]"
+        },
+        {
+          "type": "placeholder",
+          "value": "Username"
+        },
+        {
+          "type": "css",
+          "value": "input[name=\"username\"]"
+        }
+      ]
+    },
+    "WebPhpLoginPage_txt_Password": {
+      "page": "WebPhpLoginPage",
+      "type": "input",
+      "strategies": [
+        {
+          "type": "name",
+          "value": "password"
+        },
+        {
+          "type": "xpath",
+          "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[2]/div[1]/div[2]/input[1]"
+        },
+        {
+          "type": "role",
+          "value": "Password",
+          "role": "textbox"
+        },
+        {
+          "type": "label",
+          "value": "Password"
+        },
+        {
+          "type": "xpath-absolute",
+          "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[2]/div[1]/div[2]/input[1]"
+        },
+        {
+          "type": "placeholder",
+          "value": "Password"
+        },
+        {
+          "type": "css",
+          "value": "input[name=\"password\"]"
+        }
+      ]
+    },
+    "WebPhpLoginPage_btn_ClickLogin": {
+      "page": "WebPhpLoginPage",
+      "type": "click",
+      "strategies": [
+        {
+          "type": "xpath",
+          "value": "//*[@id=\"app\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]"
+        },
+        {
+          "type": "role",
+          "value": "Login",
+          "role": "button"
+        },
+        {
+          "type": "xpath-absolute",
+          "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/form[1]/div[3]/button[1]"
+        }
+      ]
+    },
+    "WebPhpDashboardPage_btn_BiChevronLeft": {
+      "page": "WebPhpDashboardPage",
+      "type": "click",
+      "strategies": [
+        {
+          "type": "xpath",
+          "value": "//*[@id=\"app\"]/div[1]/div[1]/aside[1]/nav[1]/div[2]/div[1]/div[1]/button[1]"
+        },
+        {
+          "type": "xpath-absolute",
+          "value": "/html/body[1]/div[1]/div[1]/div[1]/aside[1]/nav[1]/div[2]/div[1]/div[1]/button[1]"
+        }
+      ]
+    },
+    "WebPhpDashboardPage_btn_ClickLogout": {
+      "page": "WebPhpDashboardPage",
+      "type": "click",
+      "strategies": [
+        {
+          "type": "xpath",
+          "value": "//*[@id=\"app\"]/div[1]/div[1]/header[1]/div[1]/div[3]/ul[1]/li[1]/ul[1]/li[4]/a[1]"
+        },
+        {
+          "type": "role",
+          "value": "Logout",
+          "role": "menuitem"
+        },
+        {
+          "type": "xpath-absolute",
+          "value": "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/ul[1]/li[1]/ul[1]/li[4]/a[1]"
+        }
+      ]
+    }
+  },
+  "expected_errors": []
+}

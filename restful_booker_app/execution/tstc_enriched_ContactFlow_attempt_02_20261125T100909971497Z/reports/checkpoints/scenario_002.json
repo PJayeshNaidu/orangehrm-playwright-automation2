@@ -1,0 +1,9 @@
+{
+  "scenario": "Contact form valid submission with all required fields (Rule: CF-CONTACT-SUBMIT-001)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

@@ -1,0 +1,37 @@
+Generate a comprehensive business rules document for: {feature_name}
+
+Business Rules Data:
+{rules_data}
+
+Pages/Files Associated:
+{pages_data}
+
+Create a well-structured business rules document that includes:
+
+1. Clear enumeration of all business rules (numbered list)
+2. For each rule, provide:
+   - Rule ID (if available)
+   - Clear description of the rule
+   - Validation logic or conditions
+   - Impact on user experience
+
+3. Organization:
+   - Group related rules together if applicable
+   - Use clear headings and sections
+   - Keep descriptions concise but complete
+
+4. Format:
+   - Output in Markdown
+   - Start each rule with a number
+   - Use consistent formatting throughout
+   - Include validation logic when available
+   - Be specific about conditions and constraints
+
+Constraints:
+- Do NOT reference code files, modules, component filenames, or implementation details (e.g., *.js, *.py)
+- Avoid mentioning internal system names unless explicitly provided
+- Base the rules only on the supplied scenario and context
+- Strictly focus on this feature only: {feature_name}; exclude unrelated features (e.g., do not include Transfer Funds unless explicitly part of {feature_name})
+- When the context includes a steps-flow from a browser recording, derive rules from observed form validations (required fields, field types), error dialogs, API endpoints, and user verification points rather than using generic placeholder rules
+
+The document should be professional, easy to read, and suitable for both technical and business stakeholders.

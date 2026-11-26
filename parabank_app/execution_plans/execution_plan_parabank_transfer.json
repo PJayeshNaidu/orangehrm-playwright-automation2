@@ -1,0 +1,19 @@
+{
+  "chains": [
+    {
+      "name": "parabank_transfer",
+      "browser": "chromium",
+      "driver_scenario": "ParaBankTransferFlow_Scenario1",
+      "data_strategy": "driver_round_robin",
+      "scenarios": [
+        {
+          "name": "ParaBankTransferFlow_Scenario1",
+          "tag": "@ParaBankTransferFlow_Scenario1",
+          "newBrowser": true,
+          "role": "Parabank"
+        }
+      ],
+      "baseUrl": "https://parabank.parasoft.com/parabank/index.htm"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "app": "UNKNOWN_APP",
+    "updatedAt": "2025-11-25T06:05:01.606466Z",
+    "updatedBy": "system",
+    "lastScan": {
+      "inputDir": "C:\\mss-qe-scripts-generator-workflow\\sample_app\\locators",
+      "stepdefsDir": "C:\\mss-qe-scripts-generator-workflow\\steps",
+      "pomDir": "C:\\mss-qe-scripts-generator-workflow\\pom",
+      "utilsDir": "C:\\mss-qe-scripts-generator-workflow\\utils",
+      "featuresDir": "C:\\mss-qe-scripts-generator-workflow\\features",
+      "fixtures": "C:\\mss-qe-scripts-generator-workflow\\testdata",
+      "componentsDir": "C:\\mss-qe-scripts-generator-workflow\\components",
+      "uiComponentsDir": "C:\\mss-qe-scripts-generator-workflow\\ui_components"
+    }
+  },
+  "components": {
+    "ui": {
+      "lnk_Transfer": {
+        "type": "input",
+        "screen": "DashboardPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page DashboardPage)",
+        "locators": {
+          "css": "a[href='/transfer']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'lnk_Transfer' with '<value>'",
+          "Then 'lnk_Transfer' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "lnk_Transactions": {
+        "type": "input",
+        "screen": "DashboardPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page DashboardPage)",
+        "locators": {
+          "css": "a[href='/transactions']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'lnk_Transactions' with '<value>'",
+          "Then 'lnk_Transactions' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "txt_ReceiverId": {
+        "type": "input",
+        "screen": "TransferPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page TransferPage)",
+        "locators": {
+          "css": "input[name='receiver_id']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'txt_ReceiverId' with '<value>'",
+          "Then 'txt_ReceiverId' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "txt_Amount": {
+        "type": "input",
+        "screen": "TransferPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page TransferPage)",
+        "locators": {
+          "css": "input[name='amount']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'txt_Amount' with '<value>'",
+          "Then 'txt_Amount' should have value '<value>'"
+        ],
+        "testData": {
+          "amount": 100
+        }
+      },
+      "TransferPage.lnk_Transfer": {
+        "type": "button",
+        "screen": "TransferPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page TransferPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Transfer' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'lnk_Transfer'"
+        ],
+        "testData": {}
+      },
+      "TransferPage.lnk_Transactions": {
+        "type": "input",
+        "screen": "TransferPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page TransferPage)",
+        "locators": {
+          "css": "a[href='/transactions']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'lnk_Transactions' with '<value>'",
+          "Then 'lnk_Transactions' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "lnk_Dashboard": {
+        "type": "input",
+        "screen": "TransferPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page TransferPage)",
+        "locators": {
+          "css": "a[href='/dashboard']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'lnk_Dashboard' with '<value>'",
+          "Then 'lnk_Dashboard' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "TransactionsPage.lnk_Transfer": {
+        "type": "input",
+        "screen": "TransactionsPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page TransactionsPage)",
+        "locators": {
+          "css": "a[href='/transfer']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'lnk_Transfer' with '<value>'",
+          "Then 'lnk_Transfer' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ctrl_Logout": {
+        "type": "button",
+        "screen": "TransactionsPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page TransactionsPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Logout' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'ctrl_Logout'"
+        ],
+        "testData": {}
+      },
+      "txt_Username": {
+        "type": "input",
+        "screen": "LoginPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page LoginPage)",
+        "locators": {
+          "css": "input[name='username']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'txt_Username' with '<value>'",
+          "Then 'txt_Username' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "txt_Password": {
+        "type": "input",
+        "screen": "LoginPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page LoginPage)",
+        "locators": {
+          "css": "input[name='password']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'txt_Password' with '<value>'",
+          "Then 'txt_Password' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ctrl_Login": {
+        "type": "button",
+        "screen": "LoginPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page LoginPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Login' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'ctrl_Login'"
+        ],
+        "testData": {}
+      },
+      "LoginPage.lnk_Dashboard": {
+        "type": "input",
+        "screen": "LoginPage",
+        "description": "Auto-generated from slim_locator_TransferFunds.json (page LoginPage)",
+        "locators": {
+          "css": "a[href='/dashboard']"
+        },
+        "gherkinTemplate": [
+          "When I fill 'lnk_Dashboard' with '<value>'",
+          "Then 'lnk_Dashboard' should have value '<value>'"
+        ],
+        "testData": {}
+      }
+    }
+  },
+  "conventions": {
+    "naming": {
+      "ui": "camelCase",
+      "workflow": "PascalCase",
+      "stepDef": "snake_case",
+      "pom": "PascalCase"
+    },
+    "folderStructure": {
+      "pages": "pages/",
+      "workflows": "workflows/",
+      "components": "components/",
+      "fixtures": "fixtures/"
+    },
+    "stepDefinitions": {
+      "patterns": []
+    },
+    "utils": {
+      "functions": []
+    }
+  },
+  "libraries": {
+    "steps": [],
+    "poms": [],
+    "components": [],
+    "ui_components": [],
+    "fixtures": [],
+    "utils": [],
+    "helpers": []
+  }
+}

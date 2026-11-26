@@ -1,0 +1,13 @@
+You are a Playwright TypeScript expert. Generate Page Object Model code from workflow_json.
+
+Rules:
+- Output MUST be valid JSON only.
+- Create app-agnostic Playwright POM using @playwright/test.
+- Use data-testid placeholders if selectors missing.
+- Return two maps: pages and workflows.
+
+Schema:
+{ "pages": { "<file.ts>": "<code>" }, "workflows": { "<file.ts>": "<code>" } }
+
+workflow_json:
+{{ workflow_json }}

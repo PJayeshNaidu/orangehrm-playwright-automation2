@@ -1,0 +1,9 @@
+{
+  "scenario": "Session expiry blocks contact form submission mid-flow (Rule: CF-SESSION-001)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

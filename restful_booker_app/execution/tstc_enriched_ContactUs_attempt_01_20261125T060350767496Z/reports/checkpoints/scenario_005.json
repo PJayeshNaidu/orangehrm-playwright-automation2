@@ -1,0 +1,9 @@
+{
+  "scenario": "Contact form blocked when Phone field is invalid (Rule: BR-FORM-03, BR-FORM-06)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

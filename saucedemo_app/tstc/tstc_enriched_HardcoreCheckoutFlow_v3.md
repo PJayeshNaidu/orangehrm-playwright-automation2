@@ -1,0 +1,142 @@
+Standard User Hardcore Checkout Flow on SauceDemo
+@scenario_end_to_end_standard_user_checkout_with_cart_update_and_logout
+Test Scenario: End-to-end standard user checkout with cart update and logout
+   As a STANDARD_USER_CHECKOUT_ACTOR I want to Logs in, performs full checkout with cart modification, verifies confirmation, and logs out so that Validate complete HardcoreCheckoutFlow v3 including authentication, cart state, checkout data, order completion, and session termination … having permissions Standard user with full checkout and logout capabilities
+   - Navigate to the login page— [HomePage | navigate | data: /]
+      - Login form is displayed on HomePage with username and password fields visible
+      - Browser URL path is '/'
+   - Enter standard_user in the Username field— [HomePage | fill | HomePage_txt_UserName | data: user_name]
+      - HomePage_txt_UserName is visible and enabled for input
+      - HomePage_txt_UserName value equals test data 'user_name' (standard_user)
+   - Enter secret_sauce in the Password field— [HomePage | fill | HomePage_txt_Password | data: password]
+      - HomePage_txt_Password is visible and enabled for input
+      - HomePage_txt_Password value equals test data 'password' (secret_sauce)
+   - Click the Login button to submit credentials— [HomePage | click | HomePage_btn_Login]
+      - HomePage_btn_Login is visible and enabled when clicked
+      - After click, browser navigates from HomePage to InventoryHtmlPage and URL path becomes '/inventory.html'
+   - Verify the products inventory page is displayed— [InventoryHtmlPage | expect_visible]
+      - Browser URL path is '/inventory.html'
+      - Product listing container is visible on InventoryHtmlPage
+   - Click Add to cart for Sauce Labs Backpack— [InventoryHtmlPage | click | InventoryHtmlPage_btn_AddToCart | data: Sauce Labs Backpack]
+      - InventoryHtmlPage_btn_AddToCart for Sauce Labs Backpack is visible and enabled when clicked
+      - Shopping cart icon badge on InventoryHtmlPage shows item count of at least 1 after click
+   - Click Add to cart for Sauce Labs Bike Light— [InventoryHtmlPage | click | InventoryHtmlPage_btn_AddToCart | data: Sauce Labs Bike Light]
+      - InventoryHtmlPage_btn_AddToCart for Sauce Labs Bike Light is visible and enabled when clicked
+      - Shopping cart icon badge on InventoryHtmlPage shows item count of 2 after adding the second item
+   - Click the shopping cart icon showing count 2— [InventoryHtmlPage | click | InventoryHtmlPage_lnk_Cart2Items]
+      - InventoryHtmlPage_lnk_Cart2Items is visible and clickable when cart count is 2
+      - After click, browser navigates from InventoryHtmlPage to CartHtmlPage and URL path becomes '/cart.html'
+   - Verify both Sauce Labs Backpack and Sauce Labs Bike Light are listed in the cart— [CartHtmlPage | assert_text | data: Sauce Labs Backpack, Sauce Labs Bike Light]
+      - CartHtmlPage displays a line item for Sauce Labs Backpack
+      - CartHtmlPage displays a line item for Sauce Labs Bike Light
+   - Click Remove for Sauce Labs Bike Light— [CartHtmlPage | click | CartHtmlPage_btn_Remove | data: Sauce Labs Bike Light]
+      - CartHtmlPage_btn_Remove for Sauce Labs Bike Light is visible and enabled when clicked
+      - After click, Sauce Labs Bike Light line item is no longer present in the cart on CartHtmlPage
+   - Verify the cart shows only Sauce Labs Backpack remaining— [CartHtmlPage | assert_text | data: Sauce Labs Backpack]
+      - CartHtmlPage still displays a line item for Sauce Labs Backpack
+      - No other product line items are present in the cart after removal of Sauce Labs Bike Light
+   - Click the Checkout button— [CartHtmlPage | click | CartHtmlPage_btn_Checkout]
+      - CartHtmlPage_btn_Checkout is visible and enabled when clicked
+      - After click, browser navigates from CartHtmlPage to CheckoutStepOneHtmlPage and URL path becomes '/checkout-step-one.html'
+   - Verify the checkout information page is displayed— [CheckoutStepOneHtmlPage | expect_visible]
+      - Browser URL path is '/checkout-step-one.html'
+      - Checkout information form fields (first name, last name, postal code) are visible on CheckoutStepOneHtmlPage
+   - Enter Alex in the First Name field— [CheckoutStepOneHtmlPage | fill | CheckoutStepOneHtmlPage_txt_Firstname | data: firstname]
+      - CheckoutStepOneHtmlPage_txt_Firstname is visible and enabled for input
+      - CheckoutStepOneHtmlPage_txt_Firstname value equals test data 'firstname' (Aron) or the specified value
+   - Enter Morgan in the Last Name field— [CheckoutStepOneHtmlPage | fill | CheckoutStepOneHtmlPage_txt_Lastname | data: lastname]
+      - CheckoutStepOneHtmlPage_txt_Lastname is visible and enabled for input
+      - CheckoutStepOneHtmlPage_txt_Lastname value equals test data 'lastname' (Mike) or the specified value
+   - Enter 94103 in the Postal Code field— [CheckoutStepOneHtmlPage | fill | CheckoutStepOneHtmlPage_txt_Postalcode | data: postalcode]
+      - CheckoutStepOneHtmlPage_txt_Postalcode is visible and enabled for input
+      - CheckoutStepOneHtmlPage_txt_Postalcode value equals test data 'postalcode' (94103)
+   - Click the Continue button to submit checkout information— [CheckoutStepOneHtmlPage | click | CheckoutStepOneHtmlPage_btn_Continue]
+      - CheckoutStepOneHtmlPage_btn_Continue is visible and enabled when clicked
+      - After click with all required fields filled, browser navigates from CheckoutStepOneHtmlPage to CheckoutStepTwoHtmlPage and URL path becomes '/checkout-step-two.html'
+   - Verify the checkout overview page with order items is displayed— [CheckoutStepTwoHtmlPage | expect_visible]
+      - Browser URL path is '/checkout-step-two.html'
+      - Order summary section is visible on CheckoutStepTwoHtmlPage and includes Sauce Labs Backpack
+   - Click the Finish button to complete the order— [CheckoutStepTwoHtmlPage | click | CheckoutStepTwoHtmlPage_btn_Finish]
+      - CheckoutStepTwoHtmlPage_btn_Finish is visible and enabled when clicked
+      - After click, browser navigates from CheckoutStepTwoHtmlPage to CheckoutCompleteHtmlPage and URL path becomes '/checkout-complete.html'
+   - Verify the order confirmation page is displayed— [CheckoutCompleteHtmlPage | expect_visible]
+      - Browser URL path is '/checkout-complete.html'
+      - Order confirmation container is visible on CheckoutCompleteHtmlPage
+   - Verify the confirmation message Thank you for your order! is displayed— [CheckoutCompleteHtmlPage | assert_text | data: Thank you for your order!]
+      - Order confirmation message element is visible on CheckoutCompleteHtmlPage
+      - Order confirmation message text equals 'Thank you for your order!'
+   - Click the Open Menu (hamburger) button— [CheckoutCompleteHtmlPage | click | CheckoutCompleteHtmlPage_btn_OpenMenu]
+      - CheckoutCompleteHtmlPage_btn_OpenMenu is visible and enabled when clicked
+      - After click, side menu panel becomes visible on CheckoutCompleteHtmlPage
+   - Click the Logout option in the menu— [CheckoutCompleteHtmlPage | click | CheckoutCompleteHtmlPage_lnk_Logout]
+      - CheckoutCompleteHtmlPage_lnk_Logout is visible within the open side menu when clicked
+      - After click, user session is terminated and browser navigates to HomePage with URL path '/'
+   - Verify the user is returned to the login page and cannot access /inventory.html without logging in again— [HomePage | expect_visible]
+      - Login form is visible on HomePage after logout and URL path is '/'
+      - Attempting direct navigation to '/inventory.html' while unauthenticated redirects back to HomePage with URL path '/'
+@scenario_invalid_login_attempt_with_incorrect_credentials
+Test Scenario: Invalid login attempt with incorrect credentials
+   As a STANDARD_USER_CHECKOUT_ACTOR I want to Attempts to log in with invalid credentials and retries so that Ensure invalid credentials do not grant access and error message is shown with ability to retry … having permissions Standard user with login access but currently unauthenticated
+   - Navigate to the login page— [HomePage | navigate | data: /]
+      - Login form is displayed on HomePage with username and password fields visible
+      - Browser URL path is '/'
+   - Enter invalid_username in the Username field— [HomePage | fill | HomePage_txt_UserName | data: invalid_username]
+      - HomePage_txt_UserName is visible and enabled for input
+      - HomePage_txt_UserName value equals 'invalid_username'
+   - Enter invalid_password in the Password field— [HomePage | fill | HomePage_txt_Password | data: password]
+      - HomePage_txt_Password is visible and enabled for input
+      - HomePage_txt_Password value equals 'invalid_password'
+   - Click the Login button with invalid credentials— [HomePage | click | HomePage_btn_Login]
+      - HomePage_btn_Login is visible and enabled when clicked
+      - After click with invalid credentials, browser URL path remains '/' and no navigation to InventoryHtmlPage occurs
+   - Verify error message is displayed and user remains on login page— [HomePage | expect_visible]
+      - An error message element indicating invalid username or password is visible on HomePage
+      - Username and password fields remain editable after the invalid login attempt
+   - Retry login by entering standard_user and secret_sauce again— [HomePage | fill | HomePage_txt_UserName | data: user_name]
+      - HomePage_txt_UserName can be cleared and updated after an invalid attempt
+      - HomePage_txt_UserName value equals test data 'user_name' (standard_user) for the retry
+   - Enter secret_sauce in the Password field for retry— [HomePage | fill | HomePage_txt_Password | data: password]
+      - HomePage_txt_Password can be cleared and updated after an invalid attempt
+      - HomePage_txt_Password value equals test data 'password' (secret_sauce) for the retry
+@scenario_prevent_checkout_continuation_when_required_information_is_missing
+Test Scenario: Prevent checkout continuation when required information is missing
+   As a STANDARD_USER_CHECKOUT_ACTOR I want to Attempts to continue checkout without providing all required fields so that Ensure checkout-step-one enforces required fields and blocks navigation to checkout-step-two … having permissions Authenticated standard user on checkout information page
+   - Assume user is authenticated and on the checkout information page— [CheckoutStepOneHtmlPage | expect_visible]
+      - Browser URL path is '/checkout-step-one.html'
+      - Checkout information form is visible on CheckoutStepOneHtmlPage
+   - Leave First Name field empty and enter Morgan in Last Name and 94103 in Postal Code— [CheckoutStepOneHtmlPage | fill | CheckoutStepOneHtmlPage_txt_Lastname | data: lastname]
+      - CheckoutStepOneHtmlPage_txt_Firstname remains empty (no value entered)
+      - CheckoutStepOneHtmlPage_txt_Lastname and CheckoutStepOneHtmlPage_txt_Postalcode contain non-empty values as provided
+   - Enter 94103 in the Postal Code field while First Name is still empty— [CheckoutStepOneHtmlPage | fill | CheckoutStepOneHtmlPage_txt_Postalcode | data: postalcode]
+      - CheckoutStepOneHtmlPage_txt_Postalcode is visible and enabled for input
+      - CheckoutStepOneHtmlPage_txt_Postalcode value equals test data 'postalcode' (94103) while CheckoutStepOneHtmlPage_txt_Firstname remains empty
+   - Click the Continue button with missing required information— [CheckoutStepOneHtmlPage | click | CheckoutStepOneHtmlPage_btn_Continue]
+      - CheckoutStepOneHtmlPage_btn_Continue is visible and enabled when clicked
+      - After click with empty First Name, browser URL path remains '/checkout-step-one.html' and no navigation to CheckoutStepTwoHtmlPage occurs
+   - Verify error message indicates required checkout information and user stays on checkout-step-one— [CheckoutStepOneHtmlPage | expect_visible]
+      - An error message element indicating missing required checkout information is visible on CheckoutStepOneHtmlPage
+      - All previously entered values for Last Name and Postal Code remain intact and editable
+@scenario_observer_can_only_view_pages_without_interacting
+Test Scenario: Observer can only view pages without interacting
+   As a STANDARD_USER_CHECKOUT_OBSERVER I want to Views each page of the checkout flow without performing actions so that Validate that observer role is read-only and cannot modify state or advance the flow … having permissions Observer role with view-only access to checkout-related pages
+   - Observer navigates to the login page— [HomePage | navigate | data: /]
+      - Observer sees HomePage with login form visible
+      - Observer cannot submit the login form due to role restrictions (no state change actions executed)
+   - Observer views the inventory page at /inventory.html after actor has logged in— [InventoryHtmlPage | expect_visible]
+      - Observer can see product listings on InventoryHtmlPage
+      - Observer is not permitted to trigger Add to cart actions (InventoryHtmlPage_btn_AddToCart is either disabled or not actionable for observer)
+   - Observer views the cart page at /cart.html after the actor opens the cart— [CartHtmlPage | expect_visible]
+      - Observer can see cart items listed on CartHtmlPage
+      - Observer cannot trigger Remove (CartHtmlPage_btn_Remove) or Checkout (CartHtmlPage_btn_Checkout) actions due to read-only permissions
+   - Observer views the checkout information page at /checkout-step-one.html— [CheckoutStepOneHtmlPage | expect_visible]
+      - Observer can see checkout fields and any entered data on CheckoutStepOneHtmlPage
+      - Observer cannot modify field values or click CheckoutStepOneHtmlPage_btn_Continue (no state changes occur)
+   - Observer views the checkout overview page at /checkout-step-two.html— [CheckoutStepTwoHtmlPage | expect_visible]
+      - Observer can see order items and totals on CheckoutStepTwoHtmlPage
+      - Observer cannot trigger the Finish action (CheckoutStepTwoHtmlPage_btn_Finish is not actionable for observer and no navigation occurs)
+   - Observer views the checkout complete page at /checkout-complete.html— [CheckoutCompleteHtmlPage | expect_visible]
+      - Observer can see the order confirmation message on CheckoutCompleteHtmlPage
+      - Observer cannot open the hamburger menu (CheckoutCompleteHtmlPage_btn_OpenMenu) or click Logout (CheckoutCompleteHtmlPage_lnk_Logout); no session or navigation changes occur
+Roles (reused across scenarios):
+- STANDARD_USER_CHECKOUT_ACTOR: Authenticated standard user who performs the full checkout flow, including login, cart operations, checkout, and logout.
+- STANDARD_USER_CHECKOUT_OBSERVER: Read-only user who can view each page in the checkout flow but cannot perform any state-changing actions.

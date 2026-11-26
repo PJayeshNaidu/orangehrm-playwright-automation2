@@ -1,0 +1,163 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "demo-self-healing-verification;contact-form-submit-with-step-repair",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "Contact form submit with step repair",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5407265399
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 503800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62934299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I fill text \"Jane Doe\" into \"Name\" on \"HomePage\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I fill \"jane.doe@example.com\" into \"Email\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I fill \"012345678901\" into \"Phone\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I fill \"Booking Inquiry for Suite\" into \"Subject\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I fill \"Hello, I would like to inquire about suite availability.\" into \"description\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "I expect_visible \"HomePage_ctrl_auto\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 163599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Demo",
+            "line": 1
+          },
+          {
+            "name": "@Demo_Scenario1",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "demo-self-healing-verification",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Demo Self-Healing Verification",
+    "tags": [
+      {
+        "name": "@Demo",
+        "line": 1
+      }
+    ],
+    "uri": "features\\test_healing_demo.feature"
+  }
+]

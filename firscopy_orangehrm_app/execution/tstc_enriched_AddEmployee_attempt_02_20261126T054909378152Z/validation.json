@@ -1,0 +1,332 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "addemployee;end-to-end-add-and-verify-employee-with-authenticated-admin-(rule:-br-flow-001,-br-flow-002)",
+        "keyword": "Scenario Outline",
+        "line": 31,
+        "name": "End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I fill \"Admin\" into \"WebPhpLoginPage_txt_Username\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I fill \"admin123\" into \"WebPhpLoginPage_txt_Password\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I click \"WebPhpLoginPage_btn_Login\" on \"WebPhpLoginPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I expect_visible \"WebPhpDashboardPage_ctrl_auto\" on \"WebPhpDashboardPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "I fill \"perfs\" into \"Rechercher\" on \"WebPhpDashboardPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I click \"Mes Infos\" on \"WebPhpDashboardPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click \"Dashboard\" on \"WebPhpPimViewPersonalDetailsEmpNumberPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I click \"PIM\" on \"WebPhpDashboardPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I expect_visible \"WebPhpPimViewEmployeeListPage_ctrl_auto\" on \"WebPhpPimViewEmployeeListPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I click \"Add\" on \"WebPhpPimViewEmployeeListPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I expect_visible \"WebPhpPimAddEmployeePage_ctrl_auto\" on \"WebPhpPimAddEmployeePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "I fill \"Sarah\" into \"First Name\" on \"WebPhpPimAddEmployeePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I fill \"Jane\" into \"Middle Name\" on \"WebPhpPimAddEmployeePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I fill \"Conor\" into \"Last Name\" on \"WebPhpPimAddEmployeePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I click \"Save\" on \"WebPhpPimAddEmployeePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "I expect_visible \"WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto\" on \"WebPhpPimViewPersonalDetailsEmpNumberPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "I click \"Employee List\" on \"WebPhpPimViewPersonalDetailsEmpNumberPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "I fill \"Sarah Conor\" into \"Type for hints...\" on \"WebPhpPimViewEmployeeListPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "I click \"Rechercher\" on \"WebPhpPimViewEmployeeListPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "I expect_visible \"WebPhpPimViewEmployeeListPage_ctrl_auto\" on \"WebPhpPimViewEmployeeListPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "I select MUI option \"Déconnexion\" from dropdown \"Reason\" on \"WebPhpPimViewEmployeeListPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:315"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@AddEmployee",
+            "line": 1
+          },
+          {
+            "name": "@AddEmployee_Scenario1",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "addemployee",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "AddEmployee",
+    "tags": [
+      {
+        "name": "@AddEmployee",
+        "line": 1
+      }
+    ],
+    "uri": "execution\\tstc_enriched_AddEmployee_attempt_02_20261126T054909378152Z\\candidate.feature"
+  }
+]

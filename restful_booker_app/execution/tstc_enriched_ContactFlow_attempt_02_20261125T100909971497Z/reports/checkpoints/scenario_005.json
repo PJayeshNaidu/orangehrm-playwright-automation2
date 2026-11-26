@@ -1,0 +1,9 @@
+{
+  "scenario": "Contact form blocked when Phone does not meet length constraints (Rule: CF-CONTACT-PHONE-001)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

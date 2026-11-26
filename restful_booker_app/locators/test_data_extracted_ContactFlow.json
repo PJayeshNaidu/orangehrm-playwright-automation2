@@ -1,0 +1,10 @@
+{
+  "phone": 1234567890,
+  "phone_2": 12345678901,
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "subject": "Booking Inquiry for booking  suite",
+  "description": "Hello, I would like to inquire about suite availability and\n      check-in policies.",
+  "username": "admin",
+  "password": "password"
+}

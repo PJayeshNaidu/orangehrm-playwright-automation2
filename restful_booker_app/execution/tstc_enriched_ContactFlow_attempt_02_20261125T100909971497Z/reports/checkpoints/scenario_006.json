@@ -1,0 +1,9 @@
+{
+  "scenario": "Unauthenticated user blocked from interacting with contact form (Rule: CF-AUTH-001)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

@@ -1,0 +1,2371 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "app": "UNKNOWN_APP",
+    "updatedAt": "2026-11-18T03:15:34.855525Z",
+    "updatedBy": "system",
+    "lastScan": {
+      "inputDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\ps01_raw_app\\locators",
+      "stepdefsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\steps",
+      "pomDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\pom",
+      "utilsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\utils",
+      "featuresDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\features",
+      "fixtures": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\testdata",
+      "componentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\components",
+      "uiComponentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\ui_components"
+    }
+  },
+  "components": {
+    "ui": {
+      "HomePage_ctrl_auto": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page HomePage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'HomePage_ctrl_auto' with '<value>'",
+          "Then 'HomePage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_btn_MainMenu": {
+        "type": "button",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page HomePage)",
+        "locators": {
+          "css": "button#Main Menu"
+        },
+        "gherkinTemplate": [
+          "When I click 'HomePage_btn_MainMenu'"
+        ],
+        "testData": {}
+      },
+      "HomePage_mnu_ProviderEnrollment": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page HomePage)",
+        "locators": {
+          "css": "getByRole('menuitem', { name: 'Provider Enrollment' })"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_mnu_ProviderEnrollment' with '<value>'",
+          "Then 'HomePage_mnu_ProviderEnrollment' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_hov_ProviderEnrollment": {
+        "type": "hover",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page HomePage)",
+        "locators": {
+          "css": "ul#mainMenu > li.k-item.k-menu-item:nth-of-type(1)"
+        },
+        "gherkinTemplate": [
+          "When I hover over 'HomePage_hov_ProviderEnrollment'"
+        ],
+        "testData": {}
+      },
+      "HomePage_mnu_NewEnrollment": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page HomePage)",
+        "locators": {
+          "css": "getByRole('menuitem', { name: 'New Enrollment' })"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_mnu_NewEnrollment' with '<value>'",
+          "Then 'HomePage_mnu_NewEnrollment' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_lnk_ProviderenrollmentEnrollmentcreate": {
+        "type": "link",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page HomePage)",
+        "locators": {
+          "css": "a[href='/ProviderEnrollment/EnrollmentCreate']"
+        },
+        "gherkinTemplate": [
+          "When I click 'HomePage_lnk_ProviderenrollmentEnrollmentcreate'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_ctrl_auto": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_ctrl_auto' with '<value>'",
+          "Then 'ProviderEnrollmentPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Start": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#nextButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Start'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EnrollmentCreateCredentials_EmailAddressConfirmation"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPas": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EnrollmentCreateCredentials_PasswordConfirmation"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPas' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPas' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPro": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EnrollmentCreateCredentials_ProviderReference"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPro' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPro' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Register": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#nextButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Register'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Okbutton": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#okButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Okbutton'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentcreatecredOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Individual')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentcreatecredOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentcreatecredOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Physician')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentcreatecredOption3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('AddressMCE')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentcreatecredOption3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentcreatecredOption3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ProviderProvidernamePersonname": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_ProviderName_PersonName_First"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderProvidernamePersonname' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderProvidernamePersonname' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_ProviderIndividualproviderBirt": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_IndividualProvider_BirthDate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderIndividualproviderBirt' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderIndividualproviderBirt' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ProviderNationalprovideridenti": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_NationalProviderIdentifier"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderNationalprovideridenti' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderNationalprovideridenti' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ProviderTaxidentificationSsn": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_TaxIdentification_SSN"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderTaxidentificationSsn' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderTaxidentificationSsn' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ProviderTaxidentificOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('English')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ProviderTaxidentificOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ProviderTaxidentificOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ApplicantcontactContactnameLas": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ApplicantContact_ContactName_Last"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ApplicantcontactContactnameLas' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ApplicantcontactContactnameLas' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_ApplicantcontactContactnameFir": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ApplicantContact_ContactName_First"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ApplicantcontactContactnameFir' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ApplicantcontactContactnameFir' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_ApplicantcontactAddressLine1": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ApplicantContact_Address_Line1"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ApplicantcontactAddressLine1' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ApplicantcontactAddressLine1' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ApplicantcontactAddressCity": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ApplicantContact_Address_City"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ApplicantcontactAddressCity' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ApplicantcontactAddressCity' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ApplicantcontactAddrOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('District of Columbia')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ApplicantcontactAddrOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ApplicantcontactAddrOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ApplicantcontactAddressPostalc": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ApplicantContact_Address_PostalCode"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ApplicantcontactAddressPostalc' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ApplicantcontactAddressPostalc' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ApplicantcontactAddrOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Work')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ApplicantcontactAddrOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ApplicantcontactAddrOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ApplicantcontactPhonenumberPho": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ApplicantContact_PhoneNumber_PhoneNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ApplicantcontactPhonenumberPho' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ApplicantcontactPhonenumberPho' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ApplicantcontactEmailaddress": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ApplicantContact_EmailAddress"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ApplicantcontactEmailaddress' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ApplicantcontactEmailaddress' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ApplicantcontactEmailaddressco": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ApplicantContact_EmailAddressConfirmation"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ApplicantcontactEmailaddressco' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ApplicantcontactEmailaddressco' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Email')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_SaveAndContinue": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#nextButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_SaveAndContinue'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_AddNewSpecialty": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Add New Specialty' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_AddNewSpecialty'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_SelectAValue": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'select a value...' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_SelectAValue'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_chk_Isprimary": {
+        "type": "checkbox",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#IsPrimary"
+        },
+        "gherkinTemplate": [
+          "When I check 'ProviderEnrollmentPage_chk_Isprimary'",
+          "When I uncheck 'ProviderEnrollmentPage_chk_Isprimary'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('316-Family Practitioner')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Effectivedate": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EffectiveDate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Effectivedate' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Effectivedate' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Save": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#AttachmentEditFormSaveButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Save'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EffectivedateOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('207Q00000X - Family Medicine Physician')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EffectivedateOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EffectivedateOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_lnk_AddNewSpecialty": {
+        "type": "link",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "div#SpecailtyCardsId2 > div.row.card-link-container:nth-of-type(2) > a.card-link"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_lnk_AddNewSpecialty'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EffectivedateOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('310-Allergist')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EffectivedateOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EffectivedateOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_TypeHereToSearch": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "div.k-animation-container.k-animation-container-shown:nth-of-type(23) > div.k-child-animation-container > div.k-list-container.k-popup > div.k-list-filter:nth-of-type(1) > span.k-searchbox.k-input > input.k-input-inner"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_TypeHereToSearch' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_TypeHereToSearch' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_TypeHereToSearchOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('207K00000X - Allergy & Immunology Physician')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_TypeHereToSearchOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_TypeHereToSearchOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_TypeHereToSearchOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('310-Allergist')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_TypeHereToSearchOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_TypeHereToSearchOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EffectivedateOption3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('207K00000X - Allergy & Immunology Physician')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EffectivedateOption3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EffectivedateOption3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_CreateNew": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#attachmentGridAddButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_CreateNew'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EffectivedateOption4": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('101YP1600X - Pastoral Counselor')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EffectivedateOption4' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EffectivedateOption4' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EffectivedateOption5": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('101YP1600X - Pastoral Counselor')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EffectivedateOption5' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EffectivedateOption5' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_DeleteCard": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#Delete Card"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_DeleteCard'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Edit": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#edit-btn"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Edit'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Delete": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#TaxonomyDeleteButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Delete'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_chk_Isprimarylocation": {
+        "type": "checkbox",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#IsPrimaryLocation"
+        },
+        "gherkinTemplate": [
+          "When I check 'ProviderEnrollmentPage_chk_Isprimarylocation'",
+          "When I uncheck 'ProviderEnrollmentPage_chk_Isprimarylocation'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_LocationidentityName": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#LocationIdentity_Name"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_LocationidentityName' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_LocationidentityName' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_PersonnameLast": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#PersonName_Last"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_PersonnameLast' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_PersonnameLast' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_PersonnameFirst": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#PersonName_First"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_PersonnameFirst' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_PersonnameFirst' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_AddressLine1": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Address_Line1"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_AddressLine1' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_AddressLine1' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_AddressCity": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Address_City"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_AddressCity' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_AddressCity' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressCityOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Texas')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressCityOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressCityOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_AddressPostalcode": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Address_PostalCode"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_AddressPostalcode' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_AddressPostalcode' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressPostalcodeOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Travis')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressPostalcodeOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressPostalcodeOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Emailaddress": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EmailAddress"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Emailaddress' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Emailaddress' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Emailaddressconfirmation": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EmailAddressConfirmation"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Emailaddressconfirmation' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Emailaddressconfirmation' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ServicelocationServicelochours": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ServiceLocation_ServiceLocHoursAfter_HoursAfterAnswer"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ServicelocationServicelochours' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ServicelocationServicelochours' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ServicelocationServiOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Work')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ServicelocationServiOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ServicelocationServiOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_PhonenumberPhonenumber": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#PhoneNumber_PhoneNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_PhonenumberPhonenumber' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_PhonenumberPhonenumber' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_PhonenumberPhoneextension": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#PhoneNumber_PhoneExtension"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_PhonenumberPhoneextension' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_PhonenumberPhoneextension' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Monday')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('09:00 AM')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('09:45 AM')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option4": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Work')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option4' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option4' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ServicelocationServiOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Accepting new patients')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ServicelocationServiOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ServicelocationServiOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ServicelocationServiOption3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('No Restrictions')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ServicelocationServiOption3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ServicelocationServiOption3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Cancel": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#CancelAndResetButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Cancel'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr": {
+        "type": "checkbox",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#LocationPayTo_LocationModel_Address_CopyAddressInPayTo"
+        },
+        "gherkinTemplate": [
+          "When I check 'ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr'",
+          "When I uncheck 'ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_chk_LocationpaytoLocationmodelCopy": {
+        "type": "checkbox",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#LocationPayTo_LocationModel_CopyContactInformationInPayTo"
+        },
+        "gherkinTemplate": [
+          "When I check 'ProviderEnrollmentPage_chk_LocationpaytoLocationmodelCopy'",
+          "When I uncheck 'ProviderEnrollmentPage_chk_LocationpaytoLocationmodelCopy'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option5": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option5' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option5' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option6": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option6' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option6' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option7": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option7' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option7' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option8": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option8' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option8' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option9": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option9' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option9' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option10": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option10' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option10' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option11": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option11' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option11' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option12": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option12' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option12' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option13": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option13' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option13' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_AddressLine1Option14": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Service Location')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_AddressLine1Option14' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_AddressLine1Option14' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Maximummedicaidmembercount": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#MaximumMedicaidMemberCount"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Maximummedicaidmembercount' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Maximummedicaidmembercount' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_MaximummedicaidmembeOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Individual')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_MaximummedicaidmembeOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_MaximummedicaidmembeOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_MaximummedicaidmembeOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Sole Proprietor')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_MaximummedicaidmembeOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_MaximummedicaidmembeOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Licensenumber": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#LicenseNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Licensenumber' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Licensenumber' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_LicensenumberOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Florida')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_LicensenumberOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_LicensenumberOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_LicensenumberOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('OTHER - OTHER')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_LicensenumberOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_LicensenumberOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Licenseeffectivedate": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#LicenseEffectiveDate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Licenseeffectivedate' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Licenseeffectivedate' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Licenseexpirationdate": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#LicenseExpirationDate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Licenseexpirationdate' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Licenseexpirationdate' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Deanumber": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#DEANumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Deanumber' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Deanumber' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Enddate": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EndDate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Enddate' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Enddate' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ProviderMedicaidprogramsMedica": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_MedicaidPrograms_MedicaidProgramQuestionValue_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ProviderMedicaidprogramsMedica'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_LicensenumberOption3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Texas')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_LicensenumberOption3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_LicensenumberOption3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_LicensenumberOption4": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('OTHER - OTHER')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_LicensenumberOption4' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_LicensenumberOption4' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Clianumber": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#CliaNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Clianumber' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Clianumber' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ClianumberOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('2 - Waiver')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ClianumberOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ClianumberOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Cliaeffectivedate": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#CliaEffectiveDate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Cliaeffectivedate' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Cliaeffectivedate' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Cliaenddate": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#CliaEndDate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Cliaenddate' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Cliaenddate' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_CliaenddateOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Professional Liability')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_CliaenddateOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_CliaenddateOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Carriername": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#CarrierName"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Carriername' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Carriername' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_Policynumber": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#PolicyNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Policynumber' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Policynumber' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Coverageamountaggregate": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#CoverageAmountAggregate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Coverageamountaggregate' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Coverageamountaggregate' should have value '<value>'"
+        ],
+        "testData": {
+          "amount": 100
+        }
+      },
+      "ProviderEnrollmentPage_txt_Coverageamountperoccurrence": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#CoverageAmountPerOccurrence"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Coverageamountperoccurrence' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Coverageamountperoccurrence' should have value '<value>'"
+        ],
+        "testData": {
+          "amount": 100
+        }
+      },
+      "ProviderEnrollmentPage_btn_AddNewLanguage": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Add New Language' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_AddNewLanguage'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnddateOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Spanish')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnddateOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnddateOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ProviderMalpracticeinfogridId": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_MalpracticeInfoGrid_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ProviderMalpracticeinfogridId'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ProviderEnrollmentediinformati": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_EnrollmentEDIInformation_ClaimsSignatureWaiver_ClaimsSignatureWaiverQuestion_IDYes"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ProviderEnrollmentediinformati'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_mnu_PrintPreview": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByRole('menuitem', { name: 'Print Preview' })"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_mnu_PrintPreview' with '<value>'",
+          "Then 'ProviderEnrollmentPage_mnu_PrintPreview' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_hov_PrintPreview": {
+        "type": "hover",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "a#PrintPreview"
+        },
+        "gherkinTemplate": [
+          "When I hover over 'ProviderEnrollmentPage_hov_PrintPreview'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_chk_Checkednodes": {
+        "type": "checkbox",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#_25836d52-8791-4235-96da-4021c8a4dace"
+        },
+        "gherkinTemplate": [
+          "When I check 'ProviderEnrollmentPage_chk_Checkednodes'",
+          "When I uncheck 'ProviderEnrollmentPage_chk_Checkednodes'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Print": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#PrintPreviewBtn"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Print'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_mnu_PrintPreview2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByRole('menuitem', { name: 'Print Preview' })"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_mnu_PrintPreview2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_mnu_PrintPreview2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_Enrollmentselfdisclosuregroups": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EnrollmentSelfDisclosureGroups[9]_EnrollmentSelfDisclosureGroupQuestions[0]_SelfDisclosureGroupQuestios_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_Enrollmentselfdisclosuregroups'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EnrollmentSelfDisclosureGroups_8__EnrollmentSelfDisclosureGroupQuestions_1__EnrollSelfDiscGeneralDetailsQuestionTwo_PhoneNumber_PhoneNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Texas')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('United States')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Work')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption4": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Texas')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption4' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption4' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption5": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('United States')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption5' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption5' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption6": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Work')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption6' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption6' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_Enrollselfdiscsubcontownership": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EnrollSelfDiscSubContOwnerShipDetailsQuestionTwo_SubcontacterQuestions_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_Enrollselfdiscsubcontownership'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_Individualownershipquestion1Id": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#IndividualOwnershipQuestion1_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_Individualownershipquestion1Id'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption7": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Managing Employee')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption7' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EnrollmentselfdiscloOption7' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_FullnameTitle": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#FullName_Title"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_FullnameTitle' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_FullnameTitle' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_FullnameLast": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#FullName_Last"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_FullnameLast' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_FullnameLast' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_FullnameFirst": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#FullName_First"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_FullnameFirst' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_FullnameFirst' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ProviderEnrollmentPage_txt_Ssncode": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#SSNCode"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Ssncode' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Ssncode' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Birthdate": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Birthdate"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Birthdate' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Birthdate' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ManagingAddressLine1": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Managing_Address_Line1"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ManagingAddressLine1' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ManagingAddressLine1' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ManagingAddressCity": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Managing_Address_City"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ManagingAddressCity' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ManagingAddressCity' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_ManagingAddressCityOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Texas')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_ManagingAddressCityOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_ManagingAddressCityOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ManagingAddressPostalcode": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Managing_Address_PostalCode"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ManagingAddressPostalcode' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ManagingAddressPostalcode' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingemployeetwoQuestionId": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingEmployeeTwo_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingemployeetwoQuestionId'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingemployeethreemodelQues": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingEmployeeThreeModel_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingemployeethreemodelQues'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingemployeefourQuestionId": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingEmployeeFour_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingemployeefourQuestionId'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingemployeefiveQuestionId": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingEmployeeFive_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingemployeefiveQuestionId'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingemployeesixQuestionId": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingEmployeeSix_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingemployeesixQuestionId'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingemployeesevenQuestionI": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingEmployeeSeven_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingemployeesevenQuestionI'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingemployeeeightQuestionI": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingEmployeeEight_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingemployeeeightQuestionI'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingemployeenineQuestionId": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingEmployeeNine_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingemployeenineQuestionId'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingindividualtenQuestionI": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingIndividualTen_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingindividualtenQuestionI'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingindividualelevenQuesti": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingIndividualEleven_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingindividualelevenQuesti'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingindividualtwelveQuesti": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingIndividualTwelve_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingindividualtwelveQuesti'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_ManagingindividualthirteenQues": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ManagingIndividualThirteen_Question_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_ManagingindividualthirteenQues'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_rdo_Enrollbusinesstransactiondetai": {
+        "type": "radio",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EnrollBusinessTransactionDetails_BusinessTransactionQuestion_IDNo"
+        },
+        "gherkinTemplate": [
+          "When I select radio 'ProviderEnrollmentPage_rdo_Enrollbusinesstransactiondetai'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EffectivedateOption6": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('File Transfer')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EffectivedateOption6' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EffectivedateOption6' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_EffectivedateOption7": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Federal W-9 Form')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_EffectivedateOption7' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_EffectivedateOption7' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_SelectFiles": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Select Files...' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_SelectFiles'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_Files": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#files"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_Files' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_Files' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_FilesOption": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('File Transfer')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_FilesOption' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_FilesOption' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_TypeHereToSearchOption3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Physician\u2019s board certification: Evidence of current board certification by ABMS')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_TypeHereToSearchOption3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_TypeHereToSearchOption3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_FilesOption2": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('File Transfer')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_FilesOption2' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_FilesOption2' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_TypeHereToSearchOption4": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('CSR Certificate')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_TypeHereToSearchOption4' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_TypeHereToSearchOption4' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_FilesOption3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('File Transfer')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_FilesOption3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_FilesOption3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_TypeHereToSearchOption5": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Curriculum vitae: List current position and a continuous five-year work history,')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_TypeHereToSearchOption5' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_TypeHereToSearchOption5' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_FilesOption4": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('File Transfer')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_FilesOption4' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_FilesOption4' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_TypeHereToSearchOption6": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('Liability Insurance Declaration Page')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_TypeHereToSearchOption6' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_TypeHereToSearchOption6' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_FilesOption5": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('File Transfer')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_FilesOption5' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_FilesOption5' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_opt_TypeHereToSearchOption7": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByText('License')"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_opt_TypeHereToSearchOption7' with '<value>'",
+          "Then 'ProviderEnrollmentPage_opt_TypeHereToSearchOption7' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon": {
+        "type": "checkbox",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_LstMCOConsent_0__IsMCOConsentSigned"
+        },
+        "gherkinTemplate": [
+          "When I check 'ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon'",
+          "When I uncheck 'ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ProviderLstmcoconsent0Personna": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_LstMCOConsent_0__PersonName_Middle"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderLstmcoconsent0Personna' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderLstmcoconsent0Personna' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_mnu_PrintPreview3": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "getByRole('menuitem', { name: 'Print Preview' })"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_mnu_PrintPreview3' with '<value>'",
+          "Then 'ProviderEnrollmentPage_mnu_PrintPreview3' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_Proceed": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#proceedButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_Proceed'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp": {
+        "type": "checkbox",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_Agreement_LstAgreementPDFInformation_0__PEAgreementAccept"
+        },
+        "gherkinTemplate": [
+          "When I check 'ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp'",
+          "When I uncheck 'ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_chk_ProviderAgreementSignatureacce": {
+        "type": "checkbox",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_Agreement_SignatureAccept"
+        },
+        "gherkinTemplate": [
+          "When I check 'ProviderEnrollmentPage_chk_ProviderAgreementSignatureacce'",
+          "When I uncheck 'ProviderEnrollmentPage_chk_ProviderAgreementSignatureacce'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ProviderAgreementTitle": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_Agreement_Title"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderAgreementTitle' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderAgreementTitle' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ProviderAgreementLast": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_Agreement_Last"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderAgreementLast' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderAgreementLast' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ProviderAgreementFirst": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_Agreement_First"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderAgreementFirst' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderAgreementFirst' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_RequestVerificationCode": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#requestVerificationCodeButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_RequestVerificationCode'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_txt_ProviderAgreementVerificationc": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_Agreement_VerificationCode"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ProviderEnrollmentPage_txt_ProviderAgreementVerificationc' with '<value>'",
+          "Then 'ProviderEnrollmentPage_txt_ProviderAgreementVerificationc' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ProviderEnrollmentPage_btn_OpenPdf": {
+        "type": "button",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "button#fallbackOpenButton"
+        },
+        "gherkinTemplate": [
+          "When I click 'ProviderEnrollmentPage_btn_OpenPdf'"
+        ],
+        "testData": {}
+      },
+      "txt_LastName": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#Provider_ProviderName_PersonName_Last"
+        },
+        "gherkinTemplate": [
+          "When I fill 'txt_LastName' with '<value>'",
+          "Then 'txt_LastName' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "txt_TypeHereToSearch": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "div.k-animation-container.k-animation-container-shown:nth-of-type(17) > div.k-child-animation-container > div.k-list-container.k-popup > div.k-list-filter:nth-of-type(1) > span.k-searchbox.k-input > input.k-input-inner"
+        },
+        "gherkinTemplate": [
+          "When I fill 'txt_TypeHereToSearch' with '<value>'",
+          "Then 'txt_TypeHereToSearch' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "txt_EmergencyPhoneNumber": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#ServiceLocation_ServiceLocHoursAfter_PhoneNumber"
+        },
+        "gherkinTemplate": [
+          "When I fill 'txt_EmergencyPhoneNumber' with '<value>'",
+          "Then 'txt_EmergencyPhoneNumber' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "txt_ZIPCode": {
+        "type": "input",
+        "screen": "ProviderEnrollmentPage",
+        "description": "Auto-generated from slim_locator_PS-01.json (page ProviderEnrollmentPage)",
+        "locators": {
+          "css": "input#EnrollmentSelfDisclosureGroups_8__EnrollmentSelfDisclosureGroupQuestions_0__EnrollSelfDiscGeneralDetailsQuestionThree_Address_PostalCode"
+        },
+        "gherkinTemplate": [
+          "When I fill 'txt_ZIPCode' with '<value>'",
+          "Then 'txt_ZIPCode' should have value '<value>'"
+        ],
+        "testData": {}
+      }
+    }
+  },
+  "conventions": {
+    "naming": {
+      "ui": "camelCase",
+      "workflow": "PascalCase",
+      "stepDef": "snake_case",
+      "pom": "PascalCase"
+    },
+    "folderStructure": {
+      "pages": "pages/",
+      "workflows": "workflows/",
+      "components": "components/",
+      "fixtures": "fixtures/"
+    },
+    "stepDefinitions": {
+      "patterns": []
+    },
+    "utils": {
+      "functions": []
+    }
+  },
+  "libraries": {
+    "steps": [],
+    "poms": [],
+    "components": [],
+    "ui_components": [],
+    "fixtures": [],
+    "utils": [],
+    "helpers": []
+  }
+}

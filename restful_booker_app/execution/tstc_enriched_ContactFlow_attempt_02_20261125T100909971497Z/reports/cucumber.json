@@ -1,0 +1,1479 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "contactflow;end-to-end-authenticated-contactflow-with-admin-login-and-logout-(rule:-cf-auth-001,-cf-session-001)",
+        "keyword": "Scenario Outline",
+        "line": 25,
+        "name": "End-to-end authenticated ContactFlow with admin login and logout (Rule: CF-AUTH-001, CF-SESSION-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 30731167500
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 603199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 112286899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I fill \"John Doe\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 245769598
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I fill \"john.doe@example.com\" into \"Email\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 209915899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I fill \"12345678901\" into \"Phone\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173361299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I fill \"Booking Inquiry for booking  suite\" into \"Subject\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 149722599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I fill \"Hello, I would like to inquire about suite availability and check-in policies.\" into \"description\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 172552499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 261863898
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the \"HomePage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13546098
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I click \"Admin panel\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 231499900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I expect_visible \"AdminPage_ctrl_auto\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10738499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I fill \"admin\" into \"Username\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 623248398
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I fill \"password\" into \"Password\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 136339199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I click \"Login\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 199527200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "I expect_visible \"AdminRoomsPage_ctrl_auto\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16848000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I click \"Logout\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 202466899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "I expect_visible \"HomePage_ctrl_auto\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10307700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 24891199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario1",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;homepage-contact-section-visibility-via-scrolling-(rule:-cf-contact-001)",
+        "keyword": "Scenario",
+        "line": 28,
+        "name": "Homepage contact section visibility via scrolling (Rule: CF-CONTACT-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1822400
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 138399
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 60499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario2",
+            "line": 27
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;contact-form-valid-submission-with-all-required-fields-(rule:-cf-contact-submit-001)",
+        "keyword": "Scenario Outline",
+        "line": 43,
+        "name": "Contact form valid submission with all required fields (Rule: CF-CONTACT-SUBMIT-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 456700
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 55500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 32,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14759100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 33,
+            "name": "I fill \"John Doe\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1864019498
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 34,
+            "name": "I fill \"john.doe@example.com\" into \"Email\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 213535900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 35,
+            "name": "I fill \"12345678901\" into \"Phone\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 164482499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "I fill \"Booking Inquiry for booking  suite\" into \"Subject\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 242575698
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 37,
+            "name": "I fill \"Hello, I would like to inquire about suite availability and check-in policies.\" into \"description\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 207746499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 38,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 253360499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 39,
+            "name": "the \"HomePage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19286899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 33005499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario3",
+            "line": 30
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;contact-form-blocked-when-required-name-field-is-blank-(rule:-cf-contact-name-001)",
+        "keyword": "Scenario Outline",
+        "line": 55,
+        "name": "Contact form blocked when required Name field is blank (Rule: CF-CONTACT-NAME-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 4238600
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 169099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 47,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20054099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 48,
+            "name": "I fill \"value\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 230151900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 49,
+            "name": "I fill \"john.doe@example.com\" into \"Email\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31932694898
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 50,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27445230800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 51,
+            "name": "the \"HomePage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6881899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 16422400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario4",
+            "line": 45
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;contact-form-blocked-when-email-format-is-invalid-(rule:-cf-contact-email-001)",
+        "keyword": "Scenario Outline",
+        "line": 67,
+        "name": "Contact form blocked when Email format is invalid (Rule: CF-CONTACT-EMAIL-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1933799
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 73199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 59,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13449999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 60,
+            "name": "I fill \"value\" into \"Email\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31899902000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 61,
+            "name": "I fill \"John Doe\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31878401899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 62,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27407192898
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 63,
+            "name": "the \"HomePage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9305300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 12944000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario5",
+            "line": 57
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;contact-form-blocked-when-phone-does-not-meet-length-constraints-(rule:-cf-contact-phone-001)",
+        "keyword": "Scenario Outline",
+        "line": 79,
+        "name": "Contact form blocked when Phone does not meet length constraints (Rule: CF-CONTACT-PHONE-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 444099
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 52499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 71,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8194900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 72,
+            "name": "I fill \"12345678901\" into \"Phone\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31820395799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 73,
+            "name": "I fill \"John Doe\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31828459099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 74,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27371771598
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 75,
+            "name": "the \"HomePage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9226200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 14423999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario6",
+            "line": 69
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;unauthenticated-user-blocked-from-interacting-with-contact-form-(rule:-cf-auth-001)",
+        "keyword": "Scenario",
+        "line": 82,
+        "name": "Unauthenticated user blocked from interacting with contact form (Rule: CF-AUTH-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1009900
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 46299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 83,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12604298
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 84,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27429675000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 16892599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario7",
+            "line": 81
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;session-expiry-blocks-contact-form-submission-mid-flow-(rule:-cf-session-001)",
+        "keyword": "Scenario Outline",
+        "line": 95,
+        "name": "Session expiry blocks contact form submission mid-flow (Rule: CF-SESSION-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 595100
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 52100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 88,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15241900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 89,
+            "name": "I fill \"John Doe\" into \"Name\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31854813499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 90,
+            "name": "the \"HomePage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12872598
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 91,
+            "name": "I click \"Submit\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27400096999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 12499799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario8",
+            "line": 86
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;admin-panel-navigation-requires-authenticated-session-(rule:-cf-admin-nav-001)",
+        "keyword": "Scenario",
+        "line": 98,
+        "name": "Admin panel navigation requires authenticated session (Rule: CF-ADMIN-NAV-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1011999
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 62500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 99,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8886798
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 100,
+            "name": "I click \"Admin panel\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 229618999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 101,
+            "name": "the \"AdminRoomsPage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9763699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 15347299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario9",
+            "line": 97
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;admin-login-success-with-valid-credentials-(rule:-cf-admin-login-001)",
+        "keyword": "Scenario Outline",
+        "line": 113,
+        "name": "Admin login success with valid credentials (Rule: CF-ADMIN-LOGIN-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2108000
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 75500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 105,
+            "name": "I am on \"AdminPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18321398
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 106,
+            "name": "I fill \"admin\" into \"Username\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 460364200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 107,
+            "name": "I fill \"password\" into \"Password\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 139467598
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 108,
+            "name": "I click \"Login\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 123717299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 109,
+            "name": "I expect_visible \"AdminRoomsPage_ctrl_auto\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11034299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 10634799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario10",
+            "line": 103
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;admin-login-failure-with-invalid-credentials-(rule:-cf-admin-login-001)",
+        "keyword": "Scenario Outline",
+        "line": 125,
+        "name": "Admin login failure with invalid credentials (Rule: CF-ADMIN-LOGIN-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 641899
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 32600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 117,
+            "name": "I am on \"AdminPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6108500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 118,
+            "name": "I fill \"value\" into \"Username\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94342400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 119,
+            "name": "I fill \"value\" into \"Password\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:182"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 106027499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 120,
+            "name": "I click \"Login\" on \"AdminPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 141957499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 121,
+            "name": "the \"AdminPage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4843100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 29028200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario11",
+            "line": 115
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;admin-rooms-overview-dashboard-view-only-behavior-(rule:-cf-admin-rooms-001)",
+        "keyword": "Scenario",
+        "line": 128,
+        "name": "Admin rooms overview dashboard view-only behavior (Rule: CF-ADMIN-ROOMS-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 747899
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 58399
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 31700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario12",
+            "line": 127
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;admin-logout-invalidates-session-and-blocks-further-admin-access-(rule:-cf-admin-logout-001,-cf-sec-session-001)",
+        "keyword": "Scenario",
+        "line": 131,
+        "name": "Admin logout invalidates session and blocks further admin access (Rule: CF-ADMIN-LOGOUT-001, CF-SEC-SESSION-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 645599
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 51399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 132,
+            "name": "I am on \"AdminRoomsPage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 378288899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 133,
+            "name": "I click \"Logout\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 267999698
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 134,
+            "name": "I expect_visible \"HomePage_ctrl_auto\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:574"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6507300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 135,
+            "name": "the \"AdminRoomsPage\" page should be displayed",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:562"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10048299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 10315000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario13",
+            "line": 130
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "contactflow;logging-of-significant-contactflow-actions-(rule:-cf-log-001)",
+        "keyword": "Scenario",
+        "line": 138,
+        "name": "Logging of significant ContactFlow actions (Rule: CF-LOG-001)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1050700
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 105299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 139,
+            "name": "I am on \"HomePage\" page",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6888700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 140,
+            "name": "I click \"Admin panel\" on \"HomePage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1316450999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 141,
+            "name": "I click \"Logout\" on \"AdminRoomsPage\"",
+            "match": {
+              "location": "src\\steps\\generic.steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 587388999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 19801900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ContactFlow",
+            "line": 1
+          },
+          {
+            "name": "@ContactFlow_Scenario14",
+            "line": 137
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "contactflow",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "ContactFlow",
+    "tags": [
+      {
+        "name": "@ContactFlow",
+        "line": 1
+      }
+    ],
+    "uri": "features\\tstc_enriched_ContactFlow.feature"
+  }
+]

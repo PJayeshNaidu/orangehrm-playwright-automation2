@@ -1,0 +1,334 @@
+Online Provider Enrollment application creation and submission
+
+@scenario_end_to_end_enrollment_creation_with_verification_code_failure_blocking_submission
+Test Scenario: End-to-end enrollment creation with verification code failure blocking submission
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Create and complete an online provider enrollment application through all sections up to Agreement/Submit so that Verify full workflow behavior, business rules, and that verification-code generation failure blocks submission
+   - Given the user navigates to the Welcome Enrollment page at "/ProviderEnrollment/EnrollmentCreate"
+      - The page "/ProviderEnrollment/EnrollmentCreate" loads successfully.
+      - The Welcome Enrollment Page is displayed.
+   - Then the user verifies the Welcome page content and actions are displayed
+      - The Welcome page shows instructional content and action buttons.
+      - The Welcome page is identified as the enrollment start point.
+   - Then the user verifies the instructional and pre-checklist HTML block is rendered
+      - The instructional/pre-checklist HTML block is visible on "/ProviderEnrollment/EnrollmentCreate".
+      - The block content is loaded without error.
+   - Then the user verifies both "Start Enrollment" and "Generate Pre-Checklist" actions are available
+      - The Start Enrollment action labeled "Start" is present.
+      - The Generate Pre-Checklist action is present on the Welcome page.
+   - When the user clicks the "Start" action to begin enrollment
+      - Clicking the Start button opens the registration form.
+      - The URL remains within the ProviderEnrollment flow after clicking Start.
+   - Then the registration form for general information is displayed
+      - The registration form shows fields for email, password, and provider reference.
+      - The registration form is ready for input.
+   - When the user enters "<email_address>" and confirmation "<email_address_confirmation>" in the email fields
+      - The entered email and confirmation values match "<email_address>" and "<email_address_confirmation>".
+      - No email format validation error is shown for the provided values.
+   - When the user enters "<password_value>" and confirmation "<password_confirmation_value>" in the password fields
+      - The password and confirmation values match "<password_value>" and "<password_confirmation_value>".
+      - No password policy validation error is shown for the provided values.
+   - When the user enters "<provider_reference_value>" in the provider reference field
+      - The provider reference field contains "<provider_reference_value>".
+      - No validation error is shown for the provider reference value.
+   - When the user clicks the "Register" button to submit registration
+      - Clicking Register triggers issuance of an Application Tracking Number.
+      - The system transitions from the registration form to the General Information page.
+   - Then the system issues an Application Tracking Number (ATN) for the enrollment
+      - An ATN value is generated and associated with the new enrollment.
+      - The ATN is available for display in subsequent pages.
+   - Then the General Information page is loaded after successful registration
+      - The General Information page is displayed immediately after registration.
+      - The page shows sections for provider type and address information.
+   - Then the system does not send a registration confirmation notification and this failure is captured
+      - No registration confirmation notification is recorded as successfully sent.
+      - A log or evidence record indicates the notification was not sent.
+   - Then a completion modal displays the issued ATN to the user
+      - The completion modal shows the ATN value associated with the enrollment.
+      - The modal appears on top of the General Information page.
+   - When the user clicks "OK" on the completion modal to confirm the ATN
+      - Clicking OK closes the completion modal.
+      - The General Information page remains active with the ATN context confirmed.
+   - When the user selects provider type "Individual" on the General Information page
+      - The Provider Type field is set to "Individual".
+      - No validation error is shown for selecting Individual.
+   - When the user confirms the "Individual" provider type selection
+      - The Individual provider type selection is saved.
+      - The page reflects Individual as the locked provider type after saving.
+   - When the user selects provider subtype "Physician"
+      - The Provider Subtype field is set to "Physician".
+      - No validation error is shown for selecting Physician.
+   - When the user confirms the "Physician" provider subtype selection
+      - The Physician subtype selection is saved.
+      - The General Information page shows Physician as the selected subtype.
+   - When the user selects the Address section tab on the General Information page
+      - The AddressMCE section becomes active on the General Information page.
+      - Fields for provider demographics and identifiers are visible.
+   - When the user enters provider first name "<provider_first_name>" and last name "<provider_last_name>"
+      - The provider name fields contain "<provider_first_name>" and "<provider_last_name>".
+      - No validation error is shown for the provider name values.
+   - When the user enters provider birth date "<provider_birth_date>"
+      - The birth date field contains "<provider_birth_date>".
+      - The birth date passes date format and age validation rules.
+   - When the user enters National Provider Identifier "<provider_npi_value>"
+      - The NPI field contains "<provider_npi_value>".
+      - The NPI passes format and length validation.
+   - When the user enters Tax Identification SSN "<provider_ssn_value>"
+      - The SSN field contains "<provider_ssn_value>".
+      - The SSN passes format and length validation.
+   - When the user selects preferred language "English" for the provider
+      - The Preferred Language field is set to "English".
+      - No validation error is shown for selecting English.
+   - When the user enters applicant contact first name "<contact_first_name>" and last name "<contact_last_name>"
+      - The contact name fields contain "<contact_first_name>" and "<contact_last_name>".
+      - No validation error is shown for the contact name values.
+   - When the user enters applicant contact address line1 "<contact_address_line1>" and city "<contact_city>"
+      - The contact address line1 and city fields contain "<contact_address_line1>" and "<contact_city>".
+      - No validation error is shown for the contact address values.
+   - When the user selects contact state "District of Columbia"
+      - The contact state field is set to "District of Columbia".
+      - No validation error is shown for the selected state.
+   - When the user enters contact postal code "<contact_postal_code>"
+      - The contact postal code field contains "<contact_postal_code>".
+      - The postal code passes format and length validation.
+   - When the user selects phone type "Work" for the contact phone
+      - The contact phone type field is set to "Work".
+      - No validation error is shown for the selected phone type.
+   - When the user enters contact phone number "<contact_phone_number>"
+      - The contact phone number field contains "<contact_phone_number>".
+      - The phone number passes format and length validation.
+   - When the user enters contact email "<contact_email_address>" and confirmation "<contact_email_confirmation>"
+      - The contact email and confirmation fields contain "<contact_email_address>" and "<contact_email_confirmation>".
+      - The contact email and confirmation values match and pass format validation.
+   - When the user selects preferred contact method "Email"
+      - The preferred contact method field is set to "Email".
+      - No validation error is shown for selecting Email as contact method.
+   - When the user clicks "Save and Continue" on the General Information page
+      - The General Information data is saved successfully.
+      - The flow advances to the Specialties page.
+   - Then the Specialties page at "/ProviderEnrollment/Specialities/" is displayed
+      - The URL is "/ProviderEnrollment/Specialities/".
+      - The Specialties page shows specialty and taxonomy fields.
+   - Then the user verifies navigation labels show "General Information" and "Specialties"
+      - The left navigation lists Page 1 as General Information.
+      - The left navigation lists Page 2 as Specialties.
+   - Then the user verifies that primary specialty is mandatory before continuing
+      - The primary specialty field is marked as required.
+      - Attempting to continue without a primary specialty shows a validation error.
+   - Then the user validates that specialty effective date must be on or before requested effective date "<requested_effective_date>"
+      - The system enforces that specialty effective date is not after "<requested_effective_date>".
+      - Entering an effective date after "<requested_effective_date>" triggers a validation error.
+   - Then the user verifies duplicate specialty cards and duplicate additional taxonomy rows are rejected
+      - Attempting to add a duplicate specialty card results in a rejection or error.
+      - Attempting to add duplicate additional taxonomy rows results in a rejection or error.
+   - When the user saves a primary specialty "<primary_specialty_value>" and primary taxonomy "<primary_taxonomy_value>"
+      - The primary specialty and taxonomy fields contain "<primary_specialty_value>" and "<primary_taxonomy_value>".
+      - The primary specialty record is saved without validation errors.
+   - When the user saves an additional specialty "<additional_specialty_value>" and taxonomy "<additional_taxonomy_value>"
+      - The additional specialty and taxonomy fields contain "<additional_specialty_value>" and "<additional_taxonomy_value>".
+      - The additional specialty record is saved without validation errors.
+   - Then the user verifies the saved specialty effective date equals requested effective date "<requested_effective_date>"
+      - The saved specialty effective date matches "<requested_effective_date>".
+      - No misalignment between specialty effective date and requested effective date is reported.
+   - Then the user cleans up duplicate additional taxonomy rows so only one valid row remains
+      - Duplicate additional taxonomy rows are removed.
+      - Exactly one valid additional taxonomy row remains after cleanup.
+   - When the user clicks "Save and Continue" on the Specialties page
+      - Specialty and taxonomy data are saved successfully.
+      - The flow advances to the Service Location page.
+   - Then the Service Location page at "/ProviderEnrollment/EnrollmentServiceLocation/" is displayed
+      - The URL is "/ProviderEnrollment/EnrollmentServiceLocation/".
+      - The Service Location page shows fields for service location address and primary flag.
+   - Then the user verifies specialty and taxonomy rules have been enforced before service location creation
+      - The system does not allow progression to Service Location if specialty rules are violated.
+      - The current Service Location page is accessible only after valid specialties are saved.
+   - When the user creates a service location with a validated suggested address "<service_location_address_value>"
+      - The service location address fields contain "<service_location_address_value>".
+      - The system validates and suggests the address before saving.
+   - Then the system sets the created service location as Primary
+      - The created service location is marked as Primary.
+      - No other service location is marked as Primary at this point.
+   - When the user clicks "Save and Continue" on the Service Location page
+      - The service location record is saved successfully.
+      - The flow advances to the Addresses page.
+   - Then the Addresses page at "/ProviderEnrollment/Addresses/" is displayed
+      - The URL is "/ProviderEnrollment/Addresses/".
+      - The Addresses page shows Pay To, Mail To, Remit To, Doing Business As, and Medical Records Request sections.
+   - When the user selects "Same as Service Location" for the Pay To address
+      - The Pay To address fields are populated from the Primary Service Location.
+      - The Pay To address fields become read-only after copy.
+   - Then the user verifies the Pay To address is populated and read-only
+      - The Pay To address matches the Primary Service Location address.
+      - The Pay To address fields cannot be edited by the user.
+   - When the user selects "Same as Service Location" for the Mail To address
+      - The Mail To address fields are populated from the Primary Service Location.
+      - The Mail To address fields become read-only after copy.
+   - Then the user verifies the Mail To address is populated and read-only
+      - The Mail To address matches the Primary Service Location address.
+      - The Mail To address fields cannot be edited by the user.
+   - When the user selects "Same as Service Location" for the Remit To address
+      - The Remit To address fields are populated from the Primary Service Location.
+      - The Remit To address fields reflect the copied address.
+   - When the user selects "Same as Service Location" for the Doing Business As address
+      - The Doing Business As address fields are populated from the Primary Service Location.
+      - The Doing Business As address fields reflect the copied address.
+   - When the user selects "Same as Service Location" for the Medical Records Request address
+      - The Medical Records Request address fields are populated from the Primary Service Location.
+      - The Medical Records Request address fields reflect the copied address.
+   - When the user clicks "Save and Continue" on the Addresses page
+      - Address data is saved successfully.
+      - The flow advances to the Credential Information navigation page.
+   - Then the Credential Information navigation page at "/ProviderEnrollment/CredentialInformation/" is displayed
+      - The URL is "/ProviderEnrollment/CredentialInformation/".
+      - The navigation shows conditional pages Capacity, Organization, and Associations.
+   - Then the user verifies the Capacity page is present in conditional navigation
+      - Capacity appears as a conditional page in the Credential Information navigation.
+      - Capacity can be selected in the navigation if applicable.
+   - Then the user verifies the Organization page is present in conditional navigation
+      - Organization appears as a conditional page in the Credential Information navigation.
+      - Organization can be selected in the navigation if applicable.
+   - Then the user verifies the Associations page is present in conditional navigation
+      - Associations appears as a conditional page in the Credential Information navigation.
+      - Associations can be selected in the navigation if applicable.
+   - Then the flow advances past conditional pages to the Credentials page
+      - After conditional pages, the next page is Credentials.
+      - The Credentials page becomes the current page in the navigation.
+   - Then the Credentials page is current and displayed with ATN context
+      - The Credentials page is active in the Credential Information section.
+      - The current ATN tracking number is displayed on the Credentials page.
+   - When the user clicks "Save and Continue" on the Credentials page
+      - Credential information is saved successfully.
+      - The flow advances to the Provider Type Information page.
+   - Then the Provider Type Information page at "/ProviderEnrollment/ProviderTypeInformation/" is displayed
+      - The URL is "/ProviderEnrollment/ProviderTypeInformation/".
+      - The Provider Type Information page shows CLIA certification fields.
+   - Then the user verifies a CLIA certification record is present before continuing
+      - At least one CLIA certification record is present on the Provider Type Information page.
+      - The system prevents continuation if no CLIA record exists.
+   - When the user clicks "Save and Continue" on the Provider Type Information page
+      - Provider Type Information data is saved successfully.
+      - The flow advances to the EFT page.
+   - Then the EFT page at "/ProviderEnrollment/EFT/" is displayed
+      - The URL is "/ProviderEnrollment/EFT/".
+      - The EFT page shows the EFT panel and current selection.
+   - Then the user verifies the EFT panel is present and the current selection is "No"
+      - The EFT panel is visible on the EFT page.
+      - The EFT selection is set to "No" by default or as configured.
+   - Then the user verifies the current step/page context for EFT is indicated
+      - The navigation or step indicator shows EFT as the current step.
+      - The EFT step is correctly ordered within the overall workflow.
+   - Then the user verifies Print Preview shows the Credentials step available
+      - Print Preview lists Credentials as a selected or available step.
+      - The Credentials step appears in the Print Preview after prior work.
+   - Then the user verifies Print Preview shows the Provider Type step available
+      - Print Preview lists Provider Type as a selected or available step.
+      - The Provider Type step appears in the Print Preview after prior work.
+   - Then the user verifies Print Preview shows the Other step available
+      - Print Preview lists Other as a selected or available step.
+      - The Other step appears in the Print Preview after prior work.
+   - When the user clicks "Save and Continue" on the EFT page
+      - EFT information is saved successfully.
+      - The flow advances to the Disclosures page.
+   - Then the Disclosures page at "/ProviderEnrollment/Disclosures/" is displayed
+      - The URL is "/ProviderEnrollment/Disclosures/".
+      - The Disclosures page shows the disclosure form set for the enrollment type.
+   - Then the user verifies the disclosure form set for this enrollment type is presented
+      - The Disclosures page lists Provider Self Disclosure, Sub-Contractor Disclosure, Ownership and Control Interest, Managing Employees, and Business Transaction forms.
+      - Each required disclosure form shows a current status indicator.
+   - Then the user verifies that Save and Continue is blocked when required disclosure forms are not completed
+      - Attempting to click Save and Continue with incomplete required disclosures is blocked.
+      - An error or status message indicates that all required disclosure forms must be completed.
+   - When the user completes the Provider Self Disclosure form
+      - The Provider Self Disclosure form status changes to completed.
+      - No validation errors remain on the Provider Self Disclosure form.
+   - When the user completes the Sub-Contractor Disclosure form
+      - The Sub-Contractor Disclosure form status changes to completed.
+      - No validation errors remain on the Sub-Contractor Disclosure form.
+   - When the user completes the Ownership and Control Interest form
+      - The Ownership and Control Interest form status changes to completed.
+      - No validation errors remain on the Ownership and Control Interest form.
+   - When the user completes the Managing Employees form
+      - The Managing Employees form status changes to completed.
+      - No validation errors remain on the Managing Employees form.
+   - When the user completes the Business Transaction form
+      - The Business Transaction form status changes to completed.
+      - No validation errors remain on the Business Transaction form.
+   - Then the system recognizes all required disclosure forms as completed
+      - All required disclosure forms show a completed status.
+      - The Save and Continue action becomes available after completion.
+   - When the user clicks "Save and Continue" on the Disclosures page
+      - Disclosure data is saved successfully.
+      - The flow advances to the Enrollment Attachment page.
+   - Then the Enrollment Attachment page at "/ProviderEnrollment/EnrollmentAttachment/" is displayed
+      - The URL is "/ProviderEnrollment/EnrollmentAttachment/".
+      - The page shows required attachment upload controls.
+   - Then the user verifies required attachment conditions are met
+      - All required attachments for this enrollment type are present or uploaded.
+      - Attachment validation passes without errors.
+   - When the user clicks "Save and Continue" on the Enrollment Attachment page
+      - Attachment information is saved successfully.
+      - The flow advances to the Agreement and Submit page.
+   - Then the Agreement and Submit page at "/ProviderEnrollment/Submit/" is displayed
+      - The URL is "/ProviderEnrollment/Submit/".
+      - The page shows agreement, consent, identity, and service location blocks.
+   - Then the user verifies MCO Consent is presented in the enrollment table of contents for this application
+      - The enrollment TOC lists MCO Consent as a step for this application.
+      - MCO Consent can be accessed or is shown as completed on the Agreement and Submit page.
+   - Then the user verifies the workflow is at the end with no Fees or Additional Information step appearing in the TOC
+      - The TOC does not list any Fees or Additional Information step.
+      - The Agreement and Submit page is indicated as the final step in the workflow.
+   - Then the user verifies the current page context is Agreement and Submit after prior steps
+      - The navigation highlights Agreement and Submit as the current page.
+      - All prior sections are shown as completed in the TOC.
+   - Then the user verifies the identity block is populated on the Agreement and Submit page
+      - The identity block shows provider identity details from earlier sections.
+      - No missing or blank required identity fields are present in the block.
+   - Then the user verifies the service location block is populated on the Agreement and Submit page
+      - The service location block shows the Primary Service Location details.
+      - No missing or blank required service location fields are present in the block.
+   - When the system attempts to generate a verification code for submission
+      - A verification code generation request is initiated when submission is prepared.
+      - The system records the outcome of the verification code generation attempt.
+   - Then the system fails to generate the verification code and this failure blocks submission
+      - A verification-code generation failure is recorded and displayed.
+      - Submission controls remain disabled or submission is prevented due to the failure.
+
+@scenario_required_disclosures_incomplete_blocks_save_and_continue
+Test Scenario: Required disclosures incomplete blocks Save and Continue
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Attempt to progress from Disclosures page with one or more required disclosure forms incomplete so that Verify that Save and Continue is blocked until all required disclosure forms are completed
+   - Given the user is on the Disclosures page at "/ProviderEnrollment/Disclosures/" with an in-progress enrollment
+      - The Disclosures page at "/ProviderEnrollment/Disclosures/" is displayed.
+      - The page shows the disclosure form set for the enrollment type.
+   - Then the user verifies the required disclosure forms are listed with their current statuses
+      - Provider Self Disclosure, Sub-Contractor Disclosure, Ownership and Control Interest, Managing Employees, and Business Transaction forms are listed.
+      - At least one required disclosure form shows a status of incomplete.
+   - When the user leaves at least one required disclosure form incomplete
+      - The system recognizes that one or more required disclosure forms are not completed.
+      - The incomplete form status remains as incomplete.
+   - When the user clicks "Save and Continue" on the Disclosures page with incomplete required forms
+      - The Save and Continue action is blocked and the user remains on "/ProviderEnrollment/Disclosures/".
+      - An error or warning message indicates that all required disclosure forms must be completed before continuing.
+
+@scenario_verification_code_success_allows_application_submission
+Test Scenario: Verification code success allows application submission
+   As a ONLINE PROVIDER ENROLLMENT APPLICATION SUBMITTER I want to Submit a completed enrollment application when verification code generation succeeds so that Verify that successful verification code generation enables submission and results in application submitted status
+   - Given the user with submitter role accesses the Agreement and Submit page at "/ProviderEnrollment/Submit/" for a completed application
+      - The Agreement and Submit page at "/ProviderEnrollment/Submit/" is displayed in read-only mode for completed sections.
+      - The application shows all prior sections as completed in the TOC.
+   - Then the user verifies MCO Consent is present and completed in the enrollment table of contents
+      - MCO Consent appears in the TOC for the application.
+      - MCO Consent shows a completed status before submission.
+   - Then the user verifies the identity and service location blocks are populated on the Agreement and Submit page
+      - The identity block displays provider identity details.
+      - The service location block displays the Primary Service Location details.
+   - When the system generates a verification code for submission successfully
+      - A verification code is generated without error.
+      - The generated verification code is associated with the current submission attempt.
+   - When the user clicks the "Submit Enrollment Application" button
+      - Clicking Submit Enrollment Application sends a submission request using the generated verification code.
+      - The system transitions to a submission confirmation state upon success.
+   - Then the application is successfully submitted and a confirmation with tracking ID is displayed
+      - The application status changes to Submitted or In Review.
+      - A submission confirmation message shows the tracking ID (ATN) for the application.
+Roles (reused across scenarios):
+- ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR: Can create and edit provider enrollment applications through all sections, manage documents, and save drafts, but cannot submit applications for processing.
+- ONLINE PROVIDER ENROLLMENT APPLICATION SUBMITTER: Can review completed applications in read-only mode, validate readiness, sign, and submit applications, and view submission confirmations and statuses, but cannot create or edit application content.

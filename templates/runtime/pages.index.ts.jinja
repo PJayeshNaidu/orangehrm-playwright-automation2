@@ -1,0 +1,12 @@
+{% for page_class in page_classes -%}
+import { {{ page_class }} } from "./{{ page_class }}";
+{% endfor %}
+/**
+ * Pages registry - dynamically generated from pom/pages/*.ts
+ * This registry is referenced by: steps_from_gherkin (Option A)
+ */
+export const Pages: Record<string, any> = {
+{%- for page_class in page_classes %}
+  {{ page_class }},
+{%- endfor %}
+};

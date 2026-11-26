@@ -1,0 +1,319 @@
+{
+  "pages": {
+    "TransactionsPage": {
+      "controls": {
+        "lnk_Transfer": {
+          "type": "Link",
+          "locator": "a[href='/transfer']",
+          "status": "inferred",
+          "label": "Transfer Funds",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        },
+        "ctrl_Logout": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Logout' })",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "button"
+        }
+      },
+      "nextPage": "TransferPage",
+      "transitions": [
+        {
+          "to": "TransferPage",
+          "via": "lnk_Transfer"
+        },
+        {
+          "to": "TransferPage"
+        },
+        {
+          "to": "LoginPage"
+        }
+      ]
+    },
+    "LoginPage": {
+      "controls": {
+        "txt_Username": {
+          "type": "TextBox",
+          "locator": "input[name='username']",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "textbox"
+        },
+        "txt_Password": {
+          "type": "TextBox",
+          "locator": "input[name='password']",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "textbox"
+        },
+        "ctrl_Login": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Login' })",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "button"
+        },
+        "lnk_Dashboard": {
+          "type": "Link",
+          "locator": "a[href='/dashboard']",
+          "status": "inferred",
+          "label": "Dashboard",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        }
+      },
+      "nextPage": "DashboardPage",
+      "transitions": [
+        {
+          "to": "DashboardPage",
+          "via": "lnk_Dashboard"
+        },
+        {
+          "to": "DashboardPage"
+        }
+      ]
+    },
+    "TransferPage": {
+      "controls": {
+        "txt_ReceiverId": {
+          "type": "TextBox",
+          "locator": "input[name='receiver_id']",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "assertions": {
+            "expectedValue": "data: invalid_receiver_id"
+          },
+          "dataType": "textbox"
+        },
+        "txt_Amount": {
+          "type": "TextBox",
+          "locator": "input[name='amount']",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "assertions": {
+            "expectedValue": "data: amount_case1"
+          },
+          "dataType": "textbox"
+        },
+        "lnk_Transfer": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Transfer' })",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "button"
+        },
+        "lnk_Transactions": {
+          "type": "Link",
+          "locator": "a[href='/transactions']",
+          "status": "inferred",
+          "label": "Transaction History",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        },
+        "lnk_Dashboard": {
+          "type": "Link",
+          "locator": "a[href='/dashboard']",
+          "status": "inferred",
+          "label": "Dashboard",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        }
+      },
+      "nextPage": "TransactionsPage",
+      "transitions": [
+        {
+          "to": "TransactionsPage",
+          "via": "lnk_Transactions"
+        },
+        {
+          "to": "TransactionsPage"
+        },
+        {
+          "to": "DashboardPage",
+          "via": "lnk_Dashboard"
+        },
+        {
+          "to": "DashboardPage"
+        }
+      ]
+    },
+    "LoanStatusPage": {
+      "controls": {
+        "ctrl_Logout": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Logout' })",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "button"
+        }
+      },
+      "nextPage": "LoginPage",
+      "transitions": [
+        {
+          "to": "LoginPage"
+        }
+      ]
+    },
+    "StaffDashboardPage": {
+      "controls": {
+        "ctrl_Approve": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Approve' })",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "button"
+        },
+        "ctrl_Logout": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Logout' })",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "button"
+        }
+      },
+      "nextPage": "LoginPage",
+      "transitions": [
+        {
+          "to": "LoginPage"
+        }
+      ]
+    },
+    "LoanApplicationPage": {
+      "controls": {
+        "txt_Amount": {
+          "type": "TextBox",
+          "locator": "input[name='loan_amount']",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "assertions": {
+            "expectedValue": "data: amount_case1"
+          },
+          "dataType": "textbox"
+        },
+        "txt_Tenure": {
+          "type": "TextBox",
+          "locator": "input[name='tenure']",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "textbox"
+        },
+        "ctrl_ApplyForLoan": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Apply for Loan' })",
+          "status": "real",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "button"
+        },
+        "lnk_LoanStatus": {
+          "type": "Link",
+          "locator": "a[href='/loan-status']",
+          "status": "inferred",
+          "label": "Loan Status",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        }
+      },
+      "nextPage": "LoanStatusPage",
+      "transitions": [
+        {
+          "to": "LoanStatusPage",
+          "via": "lnk_LoanStatus"
+        },
+        {
+          "to": "LoanStatusPage"
+        }
+      ]
+    },
+    "DashboardPage": {
+      "controls": {
+        "lnk_Transfer": {
+          "type": "Link",
+          "locator": "a[href='/transfer']",
+          "status": "inferred",
+          "label": "Transfer Funds",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        },
+        "lnk_Transactions": {
+          "type": "Link",
+          "locator": "a[href='/transactions']",
+          "status": "inferred",
+          "label": "Transaction History",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        },
+        "lnk_LoanApplication": {
+          "type": "Link",
+          "locator": "a[href='/loan-application']",
+          "status": "inferred",
+          "label": "Loan Application",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        },
+        "lnk_StaffDashboard": {
+          "type": "Link",
+          "locator": "a[href='/staff-dashboard']",
+          "status": "inferred",
+          "label": "Staff Dashboard",
+          "errorMessageCandidates": [],
+          "popupMessage": null,
+          "dataType": "link"
+        }
+      },
+      "nextPage": "TransferPage",
+      "transitions": [
+        {
+          "to": "TransferPage",
+          "via": "lnk_Transfer"
+        },
+        {
+          "to": "TransferPage"
+        },
+        {
+          "to": "TransactionsPage",
+          "via": "lnk_Transactions"
+        },
+        {
+          "to": "TransactionsPage"
+        },
+        {
+          "to": "LoanApplicationPage",
+          "via": "lnk_LoanApplication"
+        },
+        {
+          "to": "LoanApplicationPage"
+        },
+        {
+          "to": "StaffDashboardPage",
+          "via": "lnk_StaffDashboard"
+        },
+        {
+          "to": "StaffDashboardPage"
+        }
+      ]
+    }
+  }
+}

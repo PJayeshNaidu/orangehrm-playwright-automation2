@@ -1,0 +1,11 @@
+--- C:\temp\Packaged-mss-qe-scripts-generator-workflow\orangehrm_app\features\tstc_enriched_AddEmployee.feature
++++ C:\temp\Packaged-mss-qe-scripts-generator-workflow\orangehrm_app\features\tstc_enriched_AddEmployee.feature
+@@ -6,7 +6,7 @@
+     Given I am on "WebPhpLoginPage" page
+     When I fill "<Admin>" into "WebPhpLoginPage_txt_Username" on "WebPhpLoginPage"
+     And I fill "<admin123>" into "WebPhpLoginPage_txt_Password" on "WebPhpLoginPage"
+-    And I click "Connexion" on "WebPhpLoginPage"
++    And I click "WebPhpLoginPage_btn_Connexion" on "WebPhpLoginPage"
+     Then I expect_visible "WebPhpDashboardPage_ctrl_auto" on "WebPhpDashboardPage"
+     When I fill "<perfs>" into "Rechercher" on "WebPhpDashboardPage"
+     And I click "Mes Infos" on "WebPhpDashboardPage"

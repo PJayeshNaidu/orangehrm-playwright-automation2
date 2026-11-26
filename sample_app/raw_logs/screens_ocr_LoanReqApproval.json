@@ -1,0 +1,956 @@
+{
+  "project": "mss_banking_app",
+  "scenario": "LoanReqApproval",
+  "generatedAt": "2025-11-23T08:26:15.499119Z",
+  "screens": [
+    {
+      "file": "app_json_LoanReqApproval_screens/step_001_nav.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_001_req.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_002_dom.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_002_initial.png",
+      "pageNameCandidates": [
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\n,\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_002_load.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_002_nav.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_002_req.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_006_input_username.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_007_input_username.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_008_input_username.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_014_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_015_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_016_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_017_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_020_click_Login.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_020_form_.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_020_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\n\nApp\n\nBalance: $10\n\n@ Dashboard\n\n= Transfer Funds\n\u2018D Transactions\n\n= Loan Application\n\n= Loan Status\n\nWelcome, Sesha \u00ab&\n\nUse the navigation to access your account features.\n\nTransfer Funds\n\nSend money to other accounts.\n\nTransaction History\n\nView your recent transactions.\n\nSesha G Logout\n\nLoan Status\n\nView the status of your loan\napplications.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_021_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\n@ Dashboard\n\n= Transfer Funds\n\u2018D Transactions\n\n= Loan Application\n\n= Loan Status\n\nWelcome, Sesha \u00ab&\n\nUse the navigation to access your account features.\n\nTransfer Funds\n\nSend money to other accounts.\n\nTransaction History\n\nView your recent transactions.\n\nSesha G Logout\n\nLoan Status\n\nView the status of your loan\napplications.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_021_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App",
+        "McLaren Banking",
+        "App"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance: $10\n\n@ Dashboard\n\n= Transfer Funds\n\u2018D Transactions\n\n= Loan Application\n\n= Loan Status\n\nWelcome, Sesha \u00ab&\n\nUse the navigation to access your account features.\n\nTransfer Funds\n\nSend money to other accounts.\n\nTransaction History\n\nView your recent transactions.\n\nSesha G Logout\n\nLoan Status\n\nView the status of your loan\napplications.\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_026_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\nBalance:\n# Dashboard . .\nLoan Application\n= Transfer Funds\nUser ID\n\u00ae Transactions\n> 80001\n& _Loan Application\nLoan Type\n& Loan Status\nHome Loan\n\nLoan Amount ($)\n\nTenure (Months)\n\nApply for Loan\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_026_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\nBalance:\n# Dashboard . .\nLoan Application\n= Transfer Funds\nUser ID\n\u00ae Transactions\n> 80001\n& _Loan Application\nLoan Type\n& Loan Status\nHome Loan\n\nLoan Amount ($)\n\nTenure (Months)\n\nApply for Loan\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_029_input_loan_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\nBalance:\n# Dashboard . .\nLoan Application\n= Transfer Funds\nUser ID\n\u00ae Transactions\n> 80001\n& _Loan Application\nLoan Type\n\n= Loan Status\nPersonal Loan\n\nLoan Amount ($)\n\n1\n\nTenure (Months)\n\nApply for Loan\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_030_input_loan_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\nBalance:\n# Dashboard . .\nLoan Application\n= Transfer Funds\nUser ID\n\u00ae Transactions\n> 80001\n& _Loan Application\nLoan Type\n\n= Loan Status\nPersonal Loan\n\nLoan Amount ($)\n\n10\n\nTenure (Months)\n\nApply for Loan\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_031_input_loan_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\nBalance:\n# Dashboard . .\nLoan Application\n= Transfer Funds\nUser ID\n\u00ae Transactions\n> 80001\n& _Loan Application\nLoan Type\n\n= Loan Status\nPersonal Loan\n\nLoan Amount ($)\n\n100\n\nTenure (Months)\n\nApply for Loan\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_032_input_loan_amount.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\nBalance:\n# Dashboard . .\nLoan Application\n= Transfer Funds\nUser ID\n\u00ae Transactions\n> 80001\n& _Loan Application\nLoan Type\n\n= Loan Status\nPersonal Loan\n\nLoan Amount ($)\n\n1000\n\nTenure (Months)\n\nApply for Loan\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_033_input_tenure.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\nBalance:\n# Dashboard . .\nLoan Application\n= Transfer Funds\nUser ID\n\u00ae Transactions\n> 80001\n& _Loan Application\nLoan Type\n\n= Loan Status\nPersonal Loan\n\nLoan Amount ($)\n\n1000\n\nTenure (Months)\n\na * |\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_034_input_tenure.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\n\nApp\nBalance:\n# Dashboard . .\nLoan Application\n= Transfer Funds\nUser ID\n\u00ae Transactions\n> 80001\n& _Loan Application\nLoan Type\n\n= Loan Status\nPersonal Loan\n\nLoan Amount ($)\n\n1000\n\nTenure (Months)\n\n12 |\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_035_click_Apply_for_Loan.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance:\nLoan Application\n@ Dashboard User ID\n= Transfer Funds 0001\n\u2018D Transactions\nLoan Type\n= Loan Application\n\nPersonal Loan\n\n= _Loan Status\nLoan Amount ($)\n\n1000\n\nTenure (Months)\n\n12\n\nApply for Loan\n\nLoan Application Submitted Successfully!\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_035_form_.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance:\nLoan Application\n@ Dashboard User ID\n= Transfer Funds 0001\n\u2018D Transactions\nLoan Type\n= Loan Application\n\nPersonal Loan\n\n= _Loan Status\nLoan Amount ($)\n\n1000\n\nTenure (Months)\n\n12\n\nApply for Loan\n\nLoan Application Submitted Successfully!\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_035_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "Sesha > Logout",
+        "@ McLaren Banking App",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [
+        "Sesha > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Sesha > Logout\n\n@ McLaren Banking App\n\nMcLaren Banking\nApp\n\nBalance:\nLoan Application\n@ Dashboard User ID\n= Transfer Funds 0001\n\u2018D Transactions\nLoan Type\n= Loan Application\n\nPersonal Loan\n\n= _Loan Status\nLoan Amount ($)\n\n1000\n\nTenure (Months)\n\n12\n\nApply for Loan\n\nLoan Application Submitted Successfully!\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_038_nav.png",
+      "pageNameCandidates": [
+        "Balance",
+        "Banking",
+        "McLaren"
+      ],
+      "primaryHeadings": [
+        "McLaren Banking",
+        "Balance: $10",
+        ">"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "McLaren Banking\n\nBalance: $10\n\n>\n\n@\u00ae Mck\n\nApp\n\nDashboard\nTransfer Funds\nTransactions\n-Loan Application\n\nLoan Status\n\ninking App\n\nLoan yi\n\n2 home\n\n3 home\n\n4 home\n\n5 home\n\n6 home\npersonal\npersonal\n\nYour Loan Status\n\nAmount ($)\n\n$20000.00\n$10000.00\n$1002.00\n$1000.00\n$2000.00\n$1000.00\n\n$1000.00\n\ninterest Rate (%) Tenure (Months)\n7.50% 50\n7.50% 12\n7.50% 12\n7.50% 12\n7.50% 12\n12.00% 12\n12.00% 12\n\nStatus\n\napproved\napproved\napproved\napproved\napproved\napproved\n\npending\n\nLearn Mode\n\nSesha G Logout\n\nApplied On\nWed, 11 Jun 2025 14:56:49 GMT\nThu, 25 Sep 2025 17:06:53 GMT\nThu, 13 Nov 2025 19:39:10 GMT\nTue, 18 Nov 2025 20:38:21 GMT\n\nTue, 18 Nov 2025 20:40:26 GMT\n\nFri, 21 Nov 2025 15:40:36 GMT\n\nFri, 21 Nov 2025 15:45:12 GMT\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_038_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Mch",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "@\u00ae Mch",
+        "inking App Sesha @ Logout",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@\u00ae Mch\n\ninking App Sesha @ Logout\n\nMcLaren Banking\n\nApp\nYour Loan Status\nBalance: $10\nLoan Ty; Amount ($) interest Rate (%) Tenure (Months) Status Applied On\n@ Dashboard\n2 home $20000.00 7.50% 50 approved Wed, 11 Jun 2025 14:56:49 GMT\n= Transfer Funds\n3 home $10000.00 7.50% 12 approved Thu, 25 Sep 2025 17:06:53 GMT\n\u2018D Transactions\n4 home $1002.00 7.50% 12 approved Thu, 13 Nov 2025 19:39:10 GMT\n= Loan Application\n5 home $1000.00 7.50% 12 approved Tue, 18 Nov 2025 20:38:21 GMT\n& Loan Status\n6 home $2000.00 7.50% 12 approved Tue, 18 Nov 2025 20:40:26 GMT\n7 personal $1000.00 12.00% 12 approved Fri, 21 Nov 2025 15:40:36 GMT\n8 personal $1000.00 12.00% 12 pending Fri, 21 Nov 2025 15:45:12 GMT\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_043_human_verification.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Mch",
+        "Sesha"
+      ],
+      "primaryHeadings": [
+        "@\u00ae Mch",
+        "inking App Sesha @ Logout",
+        "McLaren Banking"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@\u00ae Mch\n\ninking App Sesha @ Logout\n\nMcLaren Banking\n\nApp\nYour Loan Status\nBalance: $10\nLoan Ty; Amount ($) interest Rate (%) Tenure (Months) Status Applied On\n@ Dashboard\n2 home $20000.00 7.50% 50 approved Wed, 11 Jun 2025 14:56:49 GMT\n= Transfer Funds\n3 home $10000.00 7.50% 12 approved Thu, 25 Sep 2025 17:06:53 GMT\n\u2018D Transactions\n4 home $1002.00 7.50% 12 approved Thu, 13 Nov 2025 19:39:10 GMT\n= Loan Application\n5 home $1000.00 7.50% 12 approved Tue, 18 Nov 2025 20:38:21 GMT\n& Loan Status\n6 home $2000.00 7.50% 12 approved Tue, 18 Nov 2025 20:40:26 GMT\n7 personal $1000.00 12.00% 12 approved Fri, 21 Nov 2025 15:40:36 GMT\n8 personal $1000.00 12.00% 12 pending Fri, 21 Nov 2025 15:45:12 GMT\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_044_click_Logout.png",
+      "pageNameCandidates": [
+        "Dbiciick",
+        "Learn",
+        "Mode",
+        "QEEReaw",
+        "RightCtick",
+        "Shit"
+      ],
+      "primaryHeadings": [
+        "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)"
+      ],
+      "breadcrumbs": [
+        "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_044_nav.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_044_req.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_047_input_username.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_048_input_username.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_051_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_052_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_053_input_password.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_057_click_Login.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_057_form_.png",
+      "pageNameCandidates": [],
+      "primaryHeadings": [
+        ","
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": ",\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_057_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Welcome"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App @ Logout",
+        "McLaren Banking",
+        "Welcome, jane \u00ab\u00a7"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App @ Logout\n\nMcLaren Banking\nWelcome, jane \u00ab\u00a7\n\nUse the navigation to access your account features.\n\n$0.\n\n@\u00ae Dashboard\n= Transfer Funds\n\n*D Transactions . .\nTransfer Funds Transaction History Loan Status\n\n&& Loan Application Send money to other accounts. View your recent transactions. View the status of your loan\napplications.\n\n& Loan Status\n. vei\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_058_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Welcome"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App @ Logout",
+        "McLaren Banking",
+        "Welcome, jane \u00ab\u00a7"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App @ Logout\n\nMcLaren Banking\nWelcome, jane \u00ab\u00a7\n\nUse the navigation to access your account features.\n\n$0.\n\n@\u00ae Dashboard\n= Transfer Funds\n\n*D Transactions . .\nTransfer Funds Transaction History Loan Status\n\n&& Loan Application Send money to other accounts. View your recent transactions. View the status of your loan\napplications.\n\n& Loan Status\n. vei\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_058_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Logout",
+        "McLaren",
+        "Welcome"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App @ Logout",
+        "McLaren Banking",
+        "Welcome, jane \u00ab\u00a7"
+      ],
+      "breadcrumbs": [],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App @ Logout\n\nMcLaren Banking\nWelcome, jane \u00ab\u00a7\n\nUse the navigation to access your account features.\n\n$0.\n\n@\u00ae Dashboard\n= Transfer Funds\n\n*D Transactions . .\nTransfer Funds Transaction History Loan Status\n\n&& Loan Application Send money to other accounts. View your recent transactions. View the status of your loan\napplications.\n\n& Loan Status\n. vei\n\nLearn Mode\n\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_063_nav.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Dashboard",
+        "Logout",
+        "McLaren",
+        "Staff"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App jane > Logout",
+        "McLaren Banking",
+        "ma Staff Dashboard"
+      ],
+      "breadcrumbs": [
+        "@ McLaren Banking App jane > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App jane > Logout\n\nMcLaren Banking\nma Staff Dashboard\n\nBal 0\nQ Search Customer\n@ Dashboard Enter username, phone, or account ID\n\n= Transfer Funds\nCS) emery |) Pending Loan Approvals\n& Loan Application Loan ID User ID Amount Type Action\n\ntf Stuck Transactions\n\nTransaction ID Account ID Amount Type Action\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_063_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Dashboard",
+        "Logout",
+        "McLaren",
+        "Staff"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App jane > Logout",
+        "McLaren Banking",
+        "ma Staff Dashboard"
+      ],
+      "breadcrumbs": [
+        "@ McLaren Banking App jane > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App jane > Logout\n\nMcLaren Banking\nma Staff Dashboard\n\nBal 0\nQ Search Customer\n@ Dashboard Enter username, phone, or account ID\n\n= Transfer Funds\nCS) emery |) Pending Loan Approvals\n& Loan Application Loan ID User ID Amount Type Action\n\ntf Stuck Transactions\n\nTransaction ID Account ID Amount Type Action\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_070_click_Approve.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Dashboard",
+        "Logout",
+        "McLaren",
+        "Staff"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App jane > Logout",
+        "McLaren Banking",
+        "Oo Staff Dashboard"
+      ],
+      "breadcrumbs": [
+        "@ McLaren Banking App jane > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App jane > Logout\n\nMcLaren Banking\n\nOo Staff Dashboard\n\nBal 0\nQ Search Customer\n@ Dashboard Enter username, phone, or account ID\n\n= Transfer Funds\nCS) emery |) Pending Loan Approvals\n& Loan Application Loan ID User ID Amount Type Action\n\nBS Lk Stat .\n= ene = Stuck Transactions\n\nTransaction ID Account ID Amount Type Action\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_070_req.png",
+      "pageNameCandidates": [
+        "App",
+        "Banking",
+        "Dashboard",
+        "Logout",
+        "McLaren",
+        "Staff"
+      ],
+      "primaryHeadings": [
+        "@ McLaren Banking App jane > Logout",
+        "McLaren Banking",
+        "Oo Staff Dashboard"
+      ],
+      "breadcrumbs": [
+        "@ McLaren Banking App jane > Logout"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "@ McLaren Banking App jane > Logout\n\nMcLaren Banking\n\nOo Staff Dashboard\n\nBal 0\nQ Search Customer\n@ Dashboard Enter username, phone, or account ID\n\n= Transfer Funds\nCS) emery |) Pending Loan Approvals\n& Loan Application Loan ID User ID Amount Type Action\n\nBS Lk Stat .\n= ene = Stuck Transactions\n\nTransaction ID Account ID Amount Type Action\n\nLearn Mode\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_073_click_Logout.png",
+      "pageNameCandidates": [
+        "Dbiciick",
+        "Learn",
+        "Mode",
+        "QEEReaw",
+        "RightCtick",
+        "Shit"
+      ],
+      "primaryHeadings": [
+        "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)"
+      ],
+      "breadcrumbs": [
+        "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Learn Mode QEEReaw (Shit-ciick / Dbiciick / RightCtick)\n"
+    },
+    {
+      "file": "app_json_LoanReqApproval_screens/step_073_nav.png",
+      "pageNameCandidates": [
+        "Dbictick",
+        "Leam",
+        "Mode",
+        "QEEIERSRD",
+        "Riohtctick",
+        "Shit",
+        "Username"
+      ],
+      "primaryHeadings": [
+        "Username",
+        "i",
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "breadcrumbs": [
+        "Se 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)"
+      ],
+      "errorBanners": [],
+      "wizardStep": null,
+      "isModal": false,
+      "rawText": "Username\n\ni\nSe 1 \u2014 Le Leam Mode QEEIERSRD (Shit-click / Dbictick /Riohtctick)\n"
+    }
+  ]
+}

@@ -1,0 +1,735 @@
+{
+  "schema_version": "1.0",
+  "raw_log": "restful_booker_app\\raw_logs\\app_json_ContactUs_pruned_version.json",
+  "workflow": "restful_booker_app\\workflows\\ContactUs.workflow.json",
+  "summary": {
+    "raw_controls": 11,
+    "tested_controls": 11,
+    "untested_controls": 0,
+    "coverage_rate": 100.0,
+    "raw_coverage_rate": 100.0,
+    "is_padded": false
+  },
+  "tested_controls": [
+    {
+      "id": "adminpage::clickadminpanel",
+      "page": "AdminPage",
+      "control": "click_Admin_panel",
+      "candidates": [
+        "click_Admin_panel",
+        "Admin panel",
+        "div > footer.bg-dark.text-white > div.container > div.text-center:nth-of-type(2) > small > a:nth-of-type(4)",
+        "Restful Booker Platform Demo Front Page Logout Login Username Password Login Learn Mode Marking: OFF (Shift+Click / DblClick / RightClick)",
+        "//*[@id=\"root-container\"]/div[1]/footer[1]/div[1]/div[2]/small[1]/a[4]",
+        "/html/body[1]/div[2]/div[1]/footer[1]/div[1]/div[2]/small[1]/a[4]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "body",
+        "label": "Restful Booker Platform Demo Front Page Logout Login Username Password Login Learn Mode Marking: OFF (Shift+Click / DblClick / RightClick)"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 8,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 9,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 10,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 11,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 12,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 13,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 14,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 16,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Navigation to admin panel from homepage and access control (Rule: BR-NAV-01, BR-LOG-03)",
+          "step": 1,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Navigation to admin panel from homepage and access control (Rule: BR-NAV-01, BR-LOG-03)",
+          "step": 2,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Admin logout terminates session and redirects to homepage (Rule: BR-ADMIN-02, BR-LOG-04)",
+          "step": 1,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "adminpage::clicklogin",
+      "page": "AdminPage",
+      "control": "click_Login",
+      "candidates": [
+        "click_Login",
+        "Login",
+        "button#doLogin",
+        "doLogin",
+        "#doLogin",
+        "//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/button[1]",
+        "button.btn.mt-3",
+        "/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "id": "doLogin",
+        "label": "Login",
+        "selector": "#doLogin"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 12,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 14,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 3,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 3,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "adminpage::password",
+      "page": "AdminPage",
+      "control": "password",
+      "candidates": [
+        "password",
+        "input_password",
+        "input#password",
+        "Password",
+        "#password",
+        "//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[2]/input[1]",
+        "input.form-control.mt-2",
+        "/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[2]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event",
+        "catalog"
+      ],
+      "value": "password",
+      "metadata": {
+        "tag": "input",
+        "id": "password",
+        "label": "Password",
+        "selector": "input#password",
+        "value": "[REDACTED]",
+        "key": "password",
+        "input_type": "password",
+        "normalized_label": "password",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "strategies": [
+          {
+            "type": "id",
+            "value": "password"
+          },
+          {
+            "type": "role",
+            "value": "Password",
+            "role": "textbox"
+          },
+          {
+            "type": "label",
+            "value": "Password"
+          },
+          {
+            "type": "placeholder",
+            "value": "Password"
+          },
+          {
+            "type": "xpath",
+            "value": "//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[2]/input[1]",
+            "anchor": "root-container"
+          },
+          {
+            "type": "css",
+            "value": "#password"
+          },
+          {
+            "type": "css",
+            "value": "input.form-control.mt-2"
+          },
+          {
+            "type": "css",
+            "value": "input#password"
+          },
+          {
+            "type": "xpath-absolute",
+            "value": "/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[2]/input[1]"
+          }
+        ],
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 11,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 13,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 2,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "adminpage::username",
+      "page": "AdminPage",
+      "control": "username",
+      "candidates": [
+        "username",
+        "input_username",
+        "input#username",
+        "Enter username",
+        "#username",
+        "Username",
+        "//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[1]/input[1]",
+        "input.form-control.mt-2",
+        "/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event",
+        "catalog"
+      ],
+      "value": "admin",
+      "metadata": {
+        "tag": "input",
+        "id": "username",
+        "label": "Username",
+        "selector": "input#username",
+        "value": "admin",
+        "key": "username",
+        "input_type": "text",
+        "normalized_label": "username",
+        "visible": true,
+        "hidden": false,
+        "required": false,
+        "readonly": false,
+        "field_type": "text",
+        "strategies": [
+          {
+            "type": "id",
+            "value": "username"
+          },
+          {
+            "type": "role",
+            "value": "Username",
+            "role": "textbox"
+          },
+          {
+            "type": "label",
+            "value": "Username"
+          },
+          {
+            "type": "placeholder",
+            "value": "Enter username"
+          },
+          {
+            "type": "xpath",
+            "value": "//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[1]/input[1]",
+            "anchor": "root-container"
+          },
+          {
+            "type": "css",
+            "value": "#username"
+          },
+          {
+            "type": "css",
+            "value": "input.form-control.mt-2"
+          },
+          {
+            "type": "css",
+            "value": "input#username"
+          },
+          {
+            "type": "xpath-absolute",
+            "value": "/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[1]/input[1]"
+          }
+        ],
+        "dynamic": false
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 9,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 10,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Navigation to admin panel from homepage and access control (Rule: BR-NAV-01, BR-LOG-03)",
+          "step": 2,
+          "action": "visible"
+        },
+        {
+          "scenario": "Test Scenario: Admin login failure with incorrect password (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Admin login success with correct credentials and rooms overview access (Rule: BR-ADMIN-01, BR-LOG-04)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "adminroomspage::clicklogout",
+      "page": "AdminRoomsPage",
+      "control": "click_Logout",
+      "candidates": [
+        "click_Logout",
+        "Logout",
+        "div#navbarSupportedContent > ul.navbar-nav.ms-auto:nth-of-type(2) > li.nav-item:nth-of-type(2) > button.btn.btn-outline-danger",
+        "//*[@id=\"navbarSupportedContent\"]/ul[2]/li[2]/button[1]",
+        "//*[@id=\"root-container\"]/div[1]/nav[1]/div[1]/div[1]/ul[2]/li[2]/button[1]",
+        "button.btn.btn-outline-danger.my-2",
+        "/html/body[1]/div[2]/div[1]/nav[1]/div[1]/div[1]/ul[2]/li[2]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "button",
+        "label": "Logout"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 16,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Admin logout terminates session and redirects to homepage (Rule: BR-ADMIN-02, BR-LOG-04)",
+          "step": 1,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "automationintestingonlinepage::clicksubmit",
+      "page": "AutomationintestingOnlinePage",
+      "control": "click_Submit",
+      "candidates": [
+        "click_Submit",
+        "Submit",
+        "div.col-lg-8 > div.card.shadow > div.card-body.p-4 > form > div.d-grid:nth-of-type(6) > button.btn.btn-primary",
+        "Shady Meadows B&B Rooms Booking Amenities Location Contact Admin Welcome to Shady Meadows B&B Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A p",
+        "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[6]/button[1]",
+        "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[6]/button[1]",
+        "button.btn",
+        "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[6]/button[1]"
+      ],
+      "actions": [
+        "click"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": null,
+      "metadata": {
+        "tag": "body",
+        "label": "Shady Meadows B&B Rooms Booking Amenities Location Contact Admin Welcome to Shady Meadows B&B Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A p"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 6,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+          "step": 6,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Name field is invalid (Rule: BR-FORM-01, BR-FORM-06)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Email field is invalid (Rule: BR-FORM-02, BR-FORM-06)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Phone field is invalid (Rule: BR-FORM-03, BR-FORM-06)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Subject field is invalid (Rule: BR-FORM-04, BR-FORM-06)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Description field is invalid (Rule: BR-FORM-05, BR-FORM-06)",
+          "step": 2,
+          "action": "click"
+        },
+        {
+          "scenario": "Test Scenario: Contact form submission blocked when session expires before submit (Rule: BR-SESSION-01, BR-FORM-06)",
+          "step": 2,
+          "action": "click"
+        }
+      ]
+    },
+    {
+      "id": "automationintestingonlinepage::description",
+      "page": "AutomationintestingOnlinePage",
+      "control": "description",
+      "candidates": [
+        "description",
+        "input_description",
+        "textarea#description",
+        "[data-testid=\"ContactDescription\"]",
+        "ContactDescription",
+        "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/textarea[1]",
+        "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/textarea[1]",
+        "#description",
+        "textarea.form-control",
+        "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/textarea[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Hello, I would like to inquire about suite availability and check-in policies.",
+      "metadata": {
+        "tag": "textarea",
+        "id": "description",
+        "selector": "[data-testid=\"ContactDescription\"]",
+        "value": "Hello, I would like to inquire about suite availability and check-in policies."
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 5,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+          "step": 5,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Description field is invalid (Rule: BR-FORM-05, BR-FORM-06)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form submission blocked when session expires before submit (Rule: BR-SESSION-01, BR-FORM-06)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "automationintestingonlinepage::email",
+      "page": "AutomationintestingOnlinePage",
+      "control": "email",
+      "candidates": [
+        "email",
+        "input_email",
+        "input#email",
+        "[data-testid=\"ContactEmail\"]",
+        "ContactEmail",
+        "Email",
+        "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]",
+        "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]",
+        "#email",
+        "input.form-control",
+        "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "jane.doe@example.com",
+      "metadata": {
+        "tag": "input",
+        "id": "email",
+        "selector": "[data-testid=\"ContactEmail\"]",
+        "value": "jane.doe@example.com"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+          "step": 2,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Email field is invalid (Rule: BR-FORM-02, BR-FORM-06)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "automationintestingonlinepage::name",
+      "page": "AutomationintestingOnlinePage",
+      "control": "name",
+      "candidates": [
+        "name",
+        "input_name",
+        "input#name",
+        "[data-testid=\"ContactName\"]",
+        "ContactName",
+        "Name",
+        "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+        "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+        "#name",
+        "input.form-control",
+        "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Jane Doe",
+      "metadata": {
+        "tag": "input",
+        "id": "name",
+        "selector": "[data-testid=\"ContactName\"]",
+        "value": "Jane Doe"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+          "step": 1,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Name field is invalid (Rule: BR-FORM-01, BR-FORM-06)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "automationintestingonlinepage::phone",
+      "page": "AutomationintestingOnlinePage",
+      "control": "phone",
+      "candidates": [
+        "phone",
+        "input_phone",
+        "input#phone",
+        "[data-testid=\"ContactPhone\"]",
+        "ContactPhone",
+        "Phone",
+        "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/input[1]",
+        "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/input[1]",
+        "#phone",
+        "input.form-control",
+        "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "012345678901",
+      "metadata": {
+        "tag": "input",
+        "id": "phone",
+        "selector": "[data-testid=\"ContactPhone\"]",
+        "value": "012345678901"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+          "step": 3,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Phone field is invalid (Rule: BR-FORM-03, BR-FORM-06)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    },
+    {
+      "id": "automationintestingonlinepage::subject",
+      "page": "AutomationintestingOnlinePage",
+      "control": "subject",
+      "candidates": [
+        "subject",
+        "input_subject",
+        "input#subject",
+        "[data-testid=\"ContactSubject\"]",
+        "ContactSubject",
+        "Subject",
+        "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/input[1]",
+        "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/input[1]",
+        "#subject",
+        "input.form-control",
+        "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/input[1]"
+      ],
+      "actions": [
+        "fill"
+      ],
+      "sources": [
+        "event"
+      ],
+      "value": "Booking Inquiry for Suite",
+      "metadata": {
+        "tag": "input",
+        "id": "subject",
+        "selector": "[data-testid=\"ContactSubject\"]",
+        "value": "Booking Inquiry for Suite"
+      },
+      "matched_steps": [
+        {
+          "scenario": "Test Scenario: End-to-end authenticated contact inquiry and admin rooms access (Rule: BR-AUTH-01, BR-SESSION-01, BR-FORM-06, BR-ADMIN-01)",
+          "step": 4,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+          "step": 4,
+          "action": "fill"
+        },
+        {
+          "scenario": "Test Scenario: Contact form blocked when Subject field is invalid (Rule: BR-FORM-04, BR-FORM-06)",
+          "step": 1,
+          "action": "fill"
+        }
+      ]
+    }
+  ],
+  "untested_controls": [],
+  "synthesized_steps": 0
+}

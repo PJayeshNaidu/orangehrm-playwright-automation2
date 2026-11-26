@@ -1,0 +1,43 @@
+Generate a unified, high-quality Mermaid application flow for scenario {scenario_suffix}.
+
+Inputs:
+
+1) Authored app flow Markdown (may contain a Mermaid diagram and prose):
+{flow_markdown}
+
+2) Mermaid diagram extracted from the authored flow (if any):
+{original_mermaid}
+
+3) Navigation locator pages (JSON excerpt):
+{locator_json}
+
+4) Auto-generated navigation-only Mermaid diagram based on locator transitions:
+{auto_mermaid}
+
+Your goals:
+
+- Merge the authored flow and navigation structure into a single coherent Mermaid flowchart.
+- Preserve all business decisions, user actions, and system processes from the authored flow.
+- Incorporate relevant page-to-page navigation implied by the locator / auto-generated diagram.
+- Deduplicate and normalize node labels; prefer clear, human-readable text.
+- If the authored flow and navigation disagree, bias toward the authored flow for semantics, and use locator info only to add/clarify navigation.
+
+Output format:
+
+- Return ONLY a single Mermaid flowchart inside a ```mermaid fenced block.
+- Use `flowchart TD` (top-down) as the diagram type.
+- Use shapes consistently:
+  - User actions in rounded nodes: (Action title)
+  - System processes in rectangles: [Process title]
+  - Decision points in diamond nodes: {{Decision?}}
+- Include clear Start and End nodes where appropriate.
+- Do not output any explanatory prose outside the Mermaid block.
+
+Mermaid parse-safety (CRITICAL — these break the diagram):
+- Do NOT use double quotes (") or curly braces inside ANY node label.
+- Do NOT use URL paths (e.g. `/dashboard`, `/`) as bare node labels — a leading slash triggers trapezoid parsing.
+- Do NOT use `end` or `END` (any case) as a node identifier. `end` is a reserved Mermaid keyword (closes `subgraph` blocks, case-insensitive); using it as a node id makes the parser abort.
+  - WRONG: `END([End])` … `A10 --> END`
+  - RIGHT: `ENDNODE([End])` … `A10 --> ENDNODE` — display text is still "End"
+  - RIGHT: `STOP([End])` … `A10 --> STOP`
+

@@ -1,0 +1,7 @@
+User navigates to the hotel website and scrolls to the contact section.
+User enters Name 'Jane Doe', Email 'jane.doe@example.com', Phone '012345678901', Subject 'Booking Inquiry for Suite', and Description 'Hello, I would like to inquire about suite availability and check-in policies.'.
+User clicks the Submit button and verifies confirmation of the inquiry submission.
+User navigates to the Admin panel via the footer link.
+User logs into the Admin portal with username 'admin' and password 'password'.
+User verifies the admin rooms overview dashboard.
+User clicks Logout to terminate the administrative session.

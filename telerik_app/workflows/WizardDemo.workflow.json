@@ -1,0 +1,508 @@
+{
+  "feature": "WizardDemo",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end registration wizard completion with valid data (Rule: WD-NAV-001, WD-NAV-003, WD-CONF-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Next",
+          "fieldKey": "Next"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PersonaldetailsFullname",
+          "fieldKey": "Full Name:",
+          "data": "<personaldetails_fullname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PersonaldetailsCountry",
+          "fieldKey": "Country:",
+          "data": "<personaldetails_country>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "clickByText",
+          "control": "AspnetCoreWizardPage_opt_PersonaldetailsCountOption",
+          "fieldKey": "Germany",
+          "textKey": "personaldetailscount",
+          "defaultValue": "Germany"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "select_radio",
+          "control": "AspnetCoreWizardPage_rdo_Gender",
+          "fieldKey": "Female"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PersonaldetailsAbout",
+          "fieldKey": "About:(Optional)",
+          "data": "<personaldetails_about>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Next",
+          "fieldKey": "Next"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "select_radio",
+          "control": "AspnetCoreWizardPage_rdo_PaymentdetailsPaymenttype",
+          "fieldKey": "PaymentDetails.PaymentType"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PaymentdetailsCardnumber",
+          "fieldKey": "Card Number:",
+          "data": "<paymentdetails_cardnumber>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PaymentdetailsCsvnumber",
+          "fieldKey": "CSV Number:",
+          "data": "<paymentdetails_csvnumber>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PaymentdetailsExpirationdate",
+          "fieldKey": "Expiration Date:",
+          "data": "<paymentdetails_expirationdate>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PaymentdetailsCardholdername",
+          "fieldKey": "Card Holder Name:",
+          "data": "<paymentdetails_cardholdername>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Done",
+          "fieldKey": "Done"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AspnetCoreWizardPage",
+          "action": "visible",
+          "control": "AspnetCoreWizardPage_btn_Ok",
+          "fieldKey": "OK",
+          "success_indicator": "- A registration confirmation dialog is shown after successful submission.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_btn_Ok]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Ok",
+          "fieldKey": "OK"
+        }
+      ],
+      "examples": [
+        {
+          "personaldetails_fullname": ""
+        },
+        {
+          "personaldetails_country": ""
+        },
+        {
+          "personaldetailscount": "Germany"
+        },
+        {
+          "personaldetails_about": ""
+        },
+        {
+          "paymentdetails_cardnumber": ""
+        },
+        {
+          "paymentdetails_csvnumber": ""
+        },
+        {
+          "paymentdetails_expirationdate": ""
+        },
+        {
+          "paymentdetails_cardholdername": ""
+        }
+      ],
+      "notes": [
+        "As a REGISTRATION_WIZARD_USER I want to Complete the full Telerik registration wizard flow from landing to confirmation so that Verify guided step sequence, successful submission via Done, and confirmation acknowledgment \u2026 having permissions Full wizard interaction including navigation, data entry, submission, and confirmation acknowledgment",
+        "- User opens the Telerik Wizard demo page \"/aspnet-core/wizard\" and views the initial account details step.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User opens the Telerik Wizard demo page \"/aspnet-core/wizard\" and views the initial account details step.\">>",
+        "- User reviews the initial account details step without changing any fields.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_btn_Next]",
+        "[AUTOCOMPLETE_OPTION] AspnetCoreWizardPage_opt_PersonaldetailsCountOption \u2192 textKey: personaldetailscount, default: Germany"
+      ]
+    },
+    {
+      "name": "Test Scenario: Account details step blocks progression when invalid (Rule: WD-NAV-002, WD-VAL-004)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Next",
+          "fieldKey": "Next"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a REGISTRATION_WIZARD_USER I want to Attempt to proceed from account details step with missing required data so that Verify navigation is blocked and validation errors are shown for account details \u2026 having permissions Full wizard interaction including navigation and data entry on account details step",
+        "- User is on the account details step of the wizard page \"/aspnet-core/wizard\" with required fields blank.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_btn_Next]",
+        "- User corrects the invalid account details fields with valid values.\u2014 [AspnetCoreWizardPage | fill]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Personal information step validation errors and correction loop (Rule: WD-PERS-001, WD-PERS-002, WD-PERS-003, WD-PERS-004)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Next",
+          "fieldKey": "Next"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PersonaldetailsFullname",
+          "fieldKey": "Full Name:",
+          "data": "<personaldetails_fullname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PersonaldetailsCountry",
+          "fieldKey": "Country:",
+          "data": "<personaldetails_country>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "clickByText",
+          "control": "AspnetCoreWizardPage_opt_PersonaldetailsCountOption",
+          "fieldKey": "Germany",
+          "textKey": "personaldetailscount",
+          "defaultValue": "Germany"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "select_radio",
+          "control": "AspnetCoreWizardPage_rdo_Gender",
+          "fieldKey": "Female"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PersonaldetailsAbout",
+          "fieldKey": "About:(Optional)",
+          "data": "<personaldetails_about>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Next",
+          "fieldKey": "Next"
+        }
+      ],
+      "examples": [
+        {
+          "personaldetails_fullname": ""
+        },
+        {
+          "personaldetails_country": ""
+        },
+        {
+          "personaldetailscount": "Germany"
+        },
+        {
+          "personaldetails_about": ""
+        }
+      ],
+      "notes": [
+        "As a REGISTRATION_WIZARD_USER I want to Enter invalid or incomplete personal information and attempt to proceed so that Verify personal information validation errors, correction, and successful progression \u2026 having permissions Full wizard interaction including navigation and data entry on personal information step",
+        "- User has navigated to the personal information step on \"/aspnet-core/wizard\" with all personal fields initially empty.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_txt_PersonaldetailsFullname]",
+        "[AUTOCOMPLETE_OPTION] AspnetCoreWizardPage_opt_PersonaldetailsCountOption \u2192 textKey: personaldetailscount, default: Germany"
+      ]
+    },
+    {
+      "name": "Test Scenario: Payment and preferences step validation errors and correction loop (Rule: WD-PAY-001 to WD-PAY-005)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Done",
+          "fieldKey": "Done"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "select_radio",
+          "control": "AspnetCoreWizardPage_rdo_PaymentdetailsPaymenttype",
+          "fieldKey": "PaymentDetails.PaymentType"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PaymentdetailsCardnumber",
+          "fieldKey": "Card Number:",
+          "data": "<paymentdetails_cardnumber>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PaymentdetailsCsvnumber",
+          "fieldKey": "CSV Number:",
+          "data": "<paymentdetails_csvnumber>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PaymentdetailsExpirationdate",
+          "fieldKey": "Expiration Date:",
+          "data": "<paymentdetails_expirationdate>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "AspnetCoreWizardPage_txt_PaymentdetailsCardholdername",
+          "fieldKey": "Card Holder Name:",
+          "data": "<paymentdetails_cardholdername>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Done",
+          "fieldKey": "Done"
+        }
+      ],
+      "examples": [
+        {
+          "paymentdetails_cardnumber": ""
+        },
+        {
+          "paymentdetails_csvnumber": ""
+        },
+        {
+          "paymentdetails_expirationdate": ""
+        },
+        {
+          "paymentdetails_cardholdername": ""
+        }
+      ],
+      "notes": [
+        "As a REGISTRATION_WIZARD_USER I want to Enter invalid payment details and attempt to submit via Done so that Verify payment step validation errors, correction, and successful submission readiness \u2026 having permissions Full wizard interaction including data entry and submission on payment and preferences step",
+        "- User is on the payment and preferences step on \"/aspnet-core/wizard\" with all payment fields initially empty.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_txt_PaymentdetailsCardnumber]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Submission error handling and retry on wizard form (Rule: WD-NAV-003, WD-VAL-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Done",
+          "fieldKey": "Done"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a REGISTRATION_WIZARD_USER I want to Handle a submission failure after clicking Done and retry so that Verify submission error display and ability to retry submission \u2026 having permissions Full wizard interaction including submission and retry on payment and preferences step",
+        "- User has completed all wizard steps and is on the payment and preferences step ready to submit.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_btn_Done]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Post-submission confirmation acknowledgment requirement (Rule: WD-NAV-004, WD-CONF-002)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Ok",
+          "fieldKey": "OK"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a REGISTRATION_WIZARD_USER I want to Acknowledge the registration confirmation dialog after successful submission so that Verify that confirmation is shown and must be explicitly acknowledged via OK \u2026 having permissions Full wizard interaction including viewing and acknowledging confirmation dialog",
+        "- Wizard form submission has succeeded and a confirmation dialog is displayed.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_btn_Ok]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Viewer role read-only access to wizard steps (Rule: WD-SCOPE-001, WD-UX-001)",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "click",
+          "control": "AspnetCoreWizardPage_btn_Next",
+          "fieldKey": "Next"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "AspnetCoreWizardPage",
+          "action": "visible",
+          "control": "AspnetCoreWizardPage_txt_PersonaldetailsFullname",
+          "fieldKey": "Full Name:",
+          "success_indicator": "- Viewer inspects personal information and payment fields without editing.\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_txt_PersonaldetailsFullname]",
+          "from_explicit_tag": true
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a REGISTRATION_WIZARD_VIEWER I want to Navigate to the wizard demo and inspect steps without editing so that Verify viewer can only view wizard pages and cannot modify fields or progress steps \u2026 having permissions Read-only access to wizard pages with no ability to edit fields or submit",
+        "- Viewer opens the Telerik Wizard demo page \"/aspnet-core/wizard\".\u2014 [AspnetCoreWizardPage | expect_visible | AspnetCoreWizardPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"Viewer opens the Telerik Wizard demo page \"/aspnet-core/wizard\".\">>",
+        "Roles (reused across scenarios):"
+      ]
+    },
+    {
+      "name": "Raw log coverage: AspnetCoreWizardPage",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "democontent",
+          "fieldKey": "democontent",
+          "coverage_control_id": "aspnetcorewizardpage::democontent",
+          "coverage_generated": true,
+          "data": "<coverage_democontent>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "demourl",
+          "fieldKey": "demourl",
+          "coverage_control_id": "aspnetcorewizardpage::demourl",
+          "coverage_generated": true,
+          "data": "<coverage_demourl>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "field",
+          "fieldKey": "Full Name:",
+          "coverage_control_id": "aspnetcorewizardpage::field",
+          "coverage_generated": true,
+          "data": "<coverage_field>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "q",
+          "fieldKey": "q",
+          "coverage_control_id": "aspnetcorewizardpage::q",
+          "coverage_generated": true,
+          "data": "<coverage_q>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "AspnetCoreWizardPage",
+          "action": "fill",
+          "control": "themename",
+          "fieldKey": "themename",
+          "coverage_control_id": "aspnetcorewizardpage::themename",
+          "coverage_generated": true,
+          "data": "<coverage_themename>"
+        }
+      ],
+      "examples": [
+        {
+          "coverage_democontent": ""
+        },
+        {
+          "coverage_demourl": ""
+        },
+        {
+          "coverage_field": "3"
+        },
+        {
+          "coverage_q": ""
+        },
+        {
+          "coverage_themename": ""
+        }
+      ],
+      "notes": [
+        "[AUTO_GENERATED_RAW_LOG_COVERAGE]"
+      ],
+      "coverage_generated": true
+    }
+  ]
+}

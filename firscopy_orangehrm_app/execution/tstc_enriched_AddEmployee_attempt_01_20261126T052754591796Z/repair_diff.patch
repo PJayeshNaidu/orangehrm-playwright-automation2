@@ -1,0 +1,11 @@
+--- C:\temp\Packaged-mss-qe-scripts-generator-workflow\orangehrm_app\features\tstc_enriched_AddEmployee.feature
++++ C:\temp\Packaged-mss-qe-scripts-generator-workflow\orangehrm_app\features\tstc_enriched_AddEmployee.feature
+@@ -4,7 +4,7 @@
+   @AddEmployee_Scenario1
+   Scenario Outline: End-to-end add and verify employee with authenticated admin (Rule: BR-FLOW-001, BR-FLOW-002)
+     Given I am on "WebPhpLoginPage" page
+-    When I fill "<Admin>" into "Nom d'utilisateur" on "WebPhpLoginPage"
++    When I fill "<Admin>" into "WebPhpLoginPage_txt_Username" on "WebPhpLoginPage"
+     And I fill "<admin123>" into "Mot de passe" on "WebPhpLoginPage"
+     And I click "Connexion" on "WebPhpLoginPage"
+     Then I expect_visible "WebPhpDashboardPage_ctrl_auto" on "WebPhpDashboardPage"

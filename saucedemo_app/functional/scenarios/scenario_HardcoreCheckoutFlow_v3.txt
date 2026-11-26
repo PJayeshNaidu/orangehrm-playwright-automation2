@@ -1,0 +1,10 @@
+User logs into SauceDemo with username 'standard_user' and password 'secret_sauce'.
+On the products inventory page, user adds 'Sauce Labs Backpack' and 'Sauce Labs Bike Light' to the shopping cart.
+User clicks on the shopping cart icon to view the cart.
+In the cart page, user removes 'Sauce Labs Bike Light' to verify cart item state update.
+User clicks Checkout button.
+On the checkout information page, user enters First Name 'Alex', Last Name 'Morgan', and Postal Code '94103'.
+User clicks Continue.
+On the checkout overview page, user verifies order items and clicks Finish button.
+User verifies confirmation message 'Thank you for your order!' is displayed.
+User clicks on the hamburger menu button and clicks Logout to terminate the session.

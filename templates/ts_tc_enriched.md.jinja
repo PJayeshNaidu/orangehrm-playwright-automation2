@@ -1,0 +1,39 @@
+{#
+Template: Enriched Test Scenarios & Test Cases (Markdown)
+Deterministic & idempotent layout with minimal blank lines
+#}
+
+{%- set title = use_case_title or 'Use Case' -%}
+{{ title }}
+
+{%- for sc in (scenarios or []) %}
+{{ sc.tag or ('@scenario_' + (sc.title or 'scenario')|lower|replace(' ', '_')) }}
+Test Scenario: {{ sc.title or 'Scenario' }}
+   As a {{ sc.role }} I want to {{ sc.action }} so that {{ sc.outcome }} … having permissions {{ sc.permissions }}
+
+{%- if sc.steps and sc.steps|length > 0 %}
+{%- for step in sc.steps %}
+   - {{ step.text }}{%- if step.page or step.action or step.control_alias or step.data -%} — [{{ step.page or 'Page?' }} | {{ (step.action or 'action?')|lower }}{%- if step.control_alias %} | {{ step.control_alias }}{%- endif -%}{%- if step.data %} | data: {{ step.data }}{%- endif -%}]{%- endif %}
+{%- if step.unresolved and step.unresolved_annotation %}
+      {{ step.unresolved_annotation }}
+{%- endif %}
+{%- if step.acceptance_criteria and step.acceptance_criteria|length > 0 %}
+{%- for ac in step.acceptance_criteria %}
+      - {{ ac }}
+{%- endfor %}
+{%- else %}
+      - (no acceptance criteria provided)
+{%- endif %}
+{%- endfor %}
+{%- else -%}
+   - (no steps provided)
+{%- endif %}
+
+{%- endfor %}
+
+{%- if roles and roles|length > 0 %}
+Roles (reused across scenarios):
+{%- for r in (roles | sort(attribute='name')) %}
+- {{ r.name }}: {{ r.description }}
+{%- endfor %}
+{%- endif %}

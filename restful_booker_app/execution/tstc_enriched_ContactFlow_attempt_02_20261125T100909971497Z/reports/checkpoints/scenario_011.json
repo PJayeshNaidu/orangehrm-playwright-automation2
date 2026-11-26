@@ -1,0 +1,20 @@
+{
+  "scenario": "Admin logout invalidates session and blocks further admin access (Rule: CF-ADMIN-LOGOUT-001, CF-SEC-SESSION-001)",
+  "url": "https://automationintesting.online/admin/rooms",
+  "storageState": {
+    "cookies": [
+      {
+        "name": "token",
+        "value": "PyqY5BMzr7k4Im4q",
+        "domain": "automationintesting.online",
+        "path": "/",
+        "expires": -1,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "None"
+      }
+    ],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

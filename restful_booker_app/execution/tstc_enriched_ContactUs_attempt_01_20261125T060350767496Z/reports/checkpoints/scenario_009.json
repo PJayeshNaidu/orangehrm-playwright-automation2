@@ -1,0 +1,9 @@
+{
+  "scenario": "Navigation to admin panel from homepage and access control (Rule: BR-NAV-01, BR-LOG-03)",
+  "url": "https://automationintesting.online/admin",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

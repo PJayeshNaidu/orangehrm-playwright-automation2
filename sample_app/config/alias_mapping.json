@@ -1,0 +1,18 @@
+{
+  "username": "txt_Username",
+  "password": "txt_Password",
+  "login": "ctrl_Login",
+  "dashboard": "lnk_Dashboard",
+  "transfer": "lnk_Transfer",
+  "receiver_id": "txt_ReceiverId",
+  "amount": "txt_Amount",
+  "transactions": "lnk_Transactions",
+  "logout": "ctrl_Logout",
+  "loan-application": "lnk_LoanApplication",
+  "loan_amount": "txt_LoanAmount",
+  "tenure": "txt_Tenure",
+  "apply for loan": "ctrl_ApplyForLoan",
+  "loan-status": "lnk_LoanStatus",
+  "staff-dashboard": "lnk_StaffDashboard",
+  "approve": "ctrl_Approve"
+}

@@ -1,0 +1,957 @@
+{
+  "pages": {
+    "CheckoutStepOneHtmlPage": {
+      "controls": {
+        "CheckoutStepOneHtmlPage_txt_Firstname": {
+          "type": "TextBox",
+          "locator": "input#first-name",
+          "status": "real",
+          "fieldKey": "First Name",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "firstName"
+            },
+            {
+              "type": "id",
+              "value": "first-name"
+            },
+            {
+              "type": "role",
+              "value": "First Name",
+              "role": "textbox"
+            },
+            {
+              "type": "aria-label",
+              "value": "First Name"
+            },
+            {
+              "type": "label",
+              "value": "First Name"
+            },
+            {
+              "type": "name",
+              "value": "firstName"
+            },
+            {
+              "type": "placeholder",
+              "value": "First Name"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"checkout_info_container\"]/div[1]/form[1]/div[1]/div[1]/input[1]",
+              "anchor": "checkout_info_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/form[1]/div[1]/div[1]/input[1]",
+              "anchor": "contents_wrapper"
+            },
+            {
+              "type": "css",
+              "value": "#first-name"
+            },
+            {
+              "type": "css",
+              "value": "input.input_error.form_input"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"firstName\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[1]/input[1]"
+            }
+          ]
+        },
+        "CheckoutStepOneHtmlPage_txt_Lastname": {
+          "type": "TextBox",
+          "locator": "input#last-name",
+          "status": "real",
+          "fieldKey": "Last Name",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "lastName"
+            },
+            {
+              "type": "id",
+              "value": "last-name"
+            },
+            {
+              "type": "role",
+              "value": "Last Name",
+              "role": "textbox"
+            },
+            {
+              "type": "aria-label",
+              "value": "Last Name"
+            },
+            {
+              "type": "label",
+              "value": "Last Name"
+            },
+            {
+              "type": "name",
+              "value": "lastName"
+            },
+            {
+              "type": "placeholder",
+              "value": "Last Name"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"checkout_info_container\"]/div[1]/form[1]/div[1]/div[2]/input[1]",
+              "anchor": "checkout_info_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/form[1]/div[1]/div[2]/input[1]",
+              "anchor": "contents_wrapper"
+            },
+            {
+              "type": "css",
+              "value": "#last-name"
+            },
+            {
+              "type": "css",
+              "value": "input.input_error.form_input"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"lastName\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "CheckoutStepOneHtmlPage_txt_Postalcode": {
+          "type": "TextBox",
+          "locator": "input#postal-code",
+          "status": "real",
+          "fieldKey": "Zip/Postal Code",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "postalCode"
+            },
+            {
+              "type": "id",
+              "value": "postal-code"
+            },
+            {
+              "type": "role",
+              "value": "Zip/Postal Code",
+              "role": "textbox"
+            },
+            {
+              "type": "aria-label",
+              "value": "Zip/Postal Code"
+            },
+            {
+              "type": "label",
+              "value": "Zip/Postal Code"
+            },
+            {
+              "type": "name",
+              "value": "postalCode"
+            },
+            {
+              "type": "placeholder",
+              "value": "Zip/Postal Code"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"checkout_info_container\"]/div[1]/form[1]/div[1]/div[3]/input[1]",
+              "anchor": "checkout_info_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/form[1]/div[1]/div[3]/input[1]",
+              "anchor": "contents_wrapper"
+            },
+            {
+              "type": "css",
+              "value": "#postal-code"
+            },
+            {
+              "type": "css",
+              "value": "input.input_error.form_input"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"postalCode\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[3]/input[1]"
+            }
+          ]
+        },
+        "CheckoutStepOneHtmlPage_btn_Continue": {
+          "type": "Button",
+          "locator": "button#continue",
+          "status": "real",
+          "text": "Continue",
+          "fieldKey": "Continue",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "continue"
+            },
+            {
+              "type": "id",
+              "value": "continue"
+            },
+            {
+              "type": "name",
+              "value": "continue"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"checkout_info_container\"]/div[1]/form[1]/div[2]/input[1]",
+              "anchor": "checkout_info_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/form[1]/div[2]/input[1]",
+              "anchor": "contents_wrapper"
+            },
+            {
+              "type": "css",
+              "value": "#continue"
+            },
+            {
+              "type": "css",
+              "value": "input.submit-button.btn.btn_primary"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"continue\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "CheckoutStepOneHtmlPage_btn_Submit": {
+          "type": "Button",
+          "locator": "input#continue",
+          "status": "real"
+        }
+      },
+      "nextPage": "CheckoutStepTwoHtmlPage",
+      "transitions": [
+        {
+          "to": "CheckoutStepTwoHtmlPage"
+        }
+      ]
+    },
+    "CheckoutCompleteHtmlPage": {
+      "controls": {
+        "CheckoutCompleteHtmlPage_btn_OpenMenu": {
+          "type": "Button",
+          "locator": "button#react-burger-menu-btn",
+          "status": "real",
+          "text": "Open Menu",
+          "fieldKey": "Open Menu",
+          "strategies": [
+            {
+              "type": "id",
+              "value": "react-burger-menu-btn"
+            },
+            {
+              "type": "role",
+              "value": "Open Menu",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Open Menu"
+            },
+            {
+              "type": "exact-text",
+              "value": "Open Menu"
+            },
+            {
+              "type": "text",
+              "value": "Open Menu"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"menu_button_container\"]/div[1]/div[1]/div[1]/button[1]",
+              "anchor": "menu_button_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"header_container\"]/div[1]/div[1]/div[1]/div[1]/div[1]/button[1]",
+              "anchor": "header_container"
+            },
+            {
+              "type": "css",
+              "value": "#react-burger-menu-btn"
+            },
+            {
+              "type": "css",
+              "value": "button#react-burger-menu-btn"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/button[1]"
+            }
+          ]
+        },
+        "CheckoutCompleteHtmlPage_lnk_Logout": {
+          "type": "Link",
+          "locator": "button#logout_sidebar_link",
+          "status": "real",
+          "text": "Logout",
+          "fieldKey": "Logout",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "logout-sidebar-link"
+            },
+            {
+              "type": "id",
+              "value": "logout_sidebar_link"
+            },
+            {
+              "type": "role",
+              "value": "Logout",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Logout"
+            },
+            {
+              "type": "exact-text",
+              "value": "Logout"
+            },
+            {
+              "type": "text",
+              "value": "Logout"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"menu_button_container\"]/div[1]/div[2]/div[1]/nav[1]/a[4]",
+              "anchor": "menu_button_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"header_container\"]/div[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/a[4]",
+              "anchor": "header_container"
+            },
+            {
+              "type": "css",
+              "value": "#logout_sidebar_link"
+            },
+            {
+              "type": "css",
+              "value": "a.bm-item.menu-item"
+            },
+            {
+              "type": "css",
+              "value": "a#logout_sidebar_link"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[2]/div[1]/nav[1]/a[4]"
+            }
+          ]
+        }
+      },
+      "nextPage": "HomePage",
+      "transitions": [
+        {
+          "to": "HomePage",
+          "via": "CheckoutCompleteHtmlPage_lnk_Logout"
+        },
+        {
+          "to": "HomePage"
+        }
+      ]
+    },
+    "HomePage": {
+      "controls": {
+        "HomePage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "HomePage_txt_UserName": {
+          "type": "TextBox",
+          "locator": "input#user-name",
+          "status": "real",
+          "fieldKey": "Username",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "username"
+            },
+            {
+              "type": "id",
+              "value": "user-name"
+            },
+            {
+              "type": "role",
+              "value": "Username",
+              "role": "textbox"
+            },
+            {
+              "type": "aria-label",
+              "value": "Username"
+            },
+            {
+              "type": "label",
+              "value": "Username"
+            },
+            {
+              "type": "name",
+              "value": "user-name"
+            },
+            {
+              "type": "placeholder",
+              "value": "Username"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"login_button_container\"]/div[1]/form[1]/div[1]/input[1]",
+              "anchor": "login_button_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root\"]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+              "anchor": "root"
+            },
+            {
+              "type": "css",
+              "value": "#user-name"
+            },
+            {
+              "type": "css",
+              "value": "input.input_error.form_input"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"user-name\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]"
+            }
+          ]
+        },
+        "HomePage_txt_Password": {
+          "type": "TextBox",
+          "locator": "input#password",
+          "status": "real",
+          "fieldKey": "Password",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "password"
+            },
+            {
+              "type": "id",
+              "value": "password"
+            },
+            {
+              "type": "role",
+              "value": "Password",
+              "role": "textbox"
+            },
+            {
+              "type": "aria-label",
+              "value": "Password"
+            },
+            {
+              "type": "label",
+              "value": "Password"
+            },
+            {
+              "type": "name",
+              "value": "password"
+            },
+            {
+              "type": "placeholder",
+              "value": "Password"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"login_button_container\"]/div[1]/form[1]/div[2]/input[1]",
+              "anchor": "login_button_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root\"]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]",
+              "anchor": "root"
+            },
+            {
+              "type": "css",
+              "value": "#password"
+            },
+            {
+              "type": "css",
+              "value": "input.input_error.form_input"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"password\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "HomePage_btn_Login": {
+          "type": "Button",
+          "locator": "button#login-button",
+          "status": "real",
+          "text": "Login",
+          "fieldKey": "Login",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "login-button"
+            },
+            {
+              "type": "id",
+              "value": "login-button"
+            },
+            {
+              "type": "name",
+              "value": "login-button"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"login_button_container\"]/div[1]/form[1]/input[1]",
+              "anchor": "login_button_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root\"]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/input[1]",
+              "anchor": "root"
+            },
+            {
+              "type": "css",
+              "value": "#login-button"
+            },
+            {
+              "type": "css",
+              "value": "input.submit-button.btn_action"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"login-button\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/input[1]"
+            }
+          ]
+        },
+        "HomePage_btn_Submit": {
+          "type": "Button",
+          "locator": "input#login-button",
+          "status": "real",
+          "fieldKey": "login-button",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "login-button"
+            },
+            {
+              "type": "id",
+              "value": "login-button"
+            },
+            {
+              "type": "name",
+              "value": "login-button"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"login_button_container\"]/div[1]/form[1]/input[1]",
+              "anchor": "login_button_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root\"]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/input[1]",
+              "anchor": "root"
+            },
+            {
+              "type": "css",
+              "value": "#login-button"
+            },
+            {
+              "type": "css",
+              "value": "input.submit-button.btn_action"
+            },
+            {
+              "type": "css",
+              "value": "input[name=\"login-button\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/form[1]/input[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "InventoryHtmlPage",
+      "transitions": [
+        {
+          "to": "InventoryHtmlPage"
+        }
+      ]
+    },
+    "CheckoutStepTwoHtmlPage": {
+      "controls": {
+        "CheckoutStepTwoHtmlPage_btn_Finish": {
+          "type": "Button",
+          "locator": "button#finish",
+          "status": "real",
+          "text": "Finish",
+          "fieldKey": "Finish",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "finish"
+            },
+            {
+              "type": "id",
+              "value": "finish"
+            },
+            {
+              "type": "role",
+              "value": "Finish",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Finish"
+            },
+            {
+              "type": "name",
+              "value": "finish"
+            },
+            {
+              "type": "exact-text",
+              "value": "Finish"
+            },
+            {
+              "type": "text",
+              "value": "Finish"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"checkout_summary_container\"]/div[1]/div[2]/div[9]/button[2]",
+              "anchor": "checkout_summary_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/div[2]/div[9]/button[2]",
+              "anchor": "contents_wrapper"
+            },
+            {
+              "type": "css",
+              "value": "#finish"
+            },
+            {
+              "type": "css",
+              "value": "button.btn.btn_action.btn_medium"
+            },
+            {
+              "type": "css",
+              "value": "button[name=\"finish\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[9]/button[2]"
+            }
+          ]
+        }
+      },
+      "nextPage": "CheckoutCompleteHtmlPage",
+      "transitions": [
+        {
+          "to": "CheckoutCompleteHtmlPage"
+        }
+      ]
+    },
+    "CartHtmlPage": {
+      "controls": {
+        "CartHtmlPage_btn_Checkout": {
+          "type": "Button",
+          "locator": "button#checkout",
+          "status": "real",
+          "text": "Checkout",
+          "fieldKey": "Checkout",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "checkout"
+            },
+            {
+              "type": "id",
+              "value": "checkout"
+            },
+            {
+              "type": "role",
+              "value": "Checkout",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Checkout"
+            },
+            {
+              "type": "name",
+              "value": "checkout"
+            },
+            {
+              "type": "exact-text",
+              "value": "Checkout"
+            },
+            {
+              "type": "text",
+              "value": "Checkout"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"cart_contents_container\"]/div[1]/div[2]/button[2]",
+              "anchor": "cart_contents_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/div[2]/button[2]",
+              "anchor": "contents_wrapper"
+            },
+            {
+              "type": "css",
+              "value": "#checkout"
+            },
+            {
+              "type": "css",
+              "value": "button.btn.btn_action.btn_medium"
+            },
+            {
+              "type": "css",
+              "value": "button[name=\"checkout\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/button[2]"
+            }
+          ]
+        },
+        "CartHtmlPage_btn_Remove": {
+          "type": "Button",
+          "locator": "button#remove-sauce-labs-bike-light",
+          "status": "real",
+          "text": "Remove",
+          "fieldKey": "Remove",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "remove-sauce-labs-bike-light"
+            },
+            {
+              "type": "id",
+              "value": "remove-sauce-labs-bike-light"
+            },
+            {
+              "type": "role",
+              "value": "Remove",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Remove"
+            },
+            {
+              "type": "name",
+              "value": "remove-sauce-labs-bike-light"
+            },
+            {
+              "type": "exact-text",
+              "value": "Remove"
+            },
+            {
+              "type": "text",
+              "value": "Remove"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"cart_contents_container\"]/div[1]/div[1]/div[4]/div[2]/div[2]/button[1]",
+              "anchor": "cart_contents_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/div[1]/div[4]/div[2]/div[2]/button[1]",
+              "anchor": "contents_wrapper"
+            },
+            {
+              "type": "css",
+              "value": "#remove-sauce-labs-bike-light"
+            },
+            {
+              "type": "css",
+              "value": "button.btn.btn_secondary.btn_small"
+            },
+            {
+              "type": "css",
+              "value": "button[name=\"remove-sauce-labs-bike-light\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[2]/button[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "CheckoutStepOneHtmlPage",
+      "transitions": [
+        {
+          "to": "CheckoutStepOneHtmlPage"
+        }
+      ]
+    },
+    "InventoryHtmlPage": {
+      "controls": {
+        "InventoryHtmlPage_btn_AddToCart": {
+          "type": "Button",
+          "locator": "button#add-to-cart-sauce-labs-bike-light",
+          "status": "real",
+          "text": "Add to cart",
+          "fieldKey": "Add to cart",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "add-to-cart-sauce-labs-backpack"
+            },
+            {
+              "type": "id",
+              "value": "add-to-cart-sauce-labs-backpack"
+            },
+            {
+              "type": "role",
+              "value": "Add to cart",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Add to cart"
+            },
+            {
+              "type": "name",
+              "value": "add-to-cart-sauce-labs-backpack"
+            },
+            {
+              "type": "exact-text",
+              "value": "Add to cart"
+            },
+            {
+              "type": "text",
+              "value": "Add to cart"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[2]/div[2]/button[1]",
+              "anchor": "inventory_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"inventory_container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[1]",
+              "anchor": "inventory_container"
+            },
+            {
+              "type": "css",
+              "value": "#add-to-cart-sauce-labs-backpack"
+            },
+            {
+              "type": "css",
+              "value": "button.btn.btn_primary.btn_small"
+            },
+            {
+              "type": "css",
+              "value": "button[name=\"add-to-cart-sauce-labs-backpack\"]"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[1]"
+            }
+          ]
+        },
+        "InventoryHtmlPage_lnk_Cart2Items": {
+          "type": "Link",
+          "locator": "button#Cart, 2 items",
+          "status": "real",
+          "text": "2",
+          "fieldKey": "2",
+          "strategies": [
+            {
+              "type": "data-test",
+              "value": "shopping-cart-link"
+            },
+            {
+              "type": "role",
+              "value": "Cart, 2 items",
+              "role": "button"
+            },
+            {
+              "type": "aria-label",
+              "value": "Cart, 2 items"
+            },
+            {
+              "type": "label",
+              "value": "Cart, 2 items"
+            },
+            {
+              "type": "exact-text",
+              "value": "2"
+            },
+            {
+              "type": "text",
+              "value": "2"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"shopping_cart_container\"]/a[1]",
+              "anchor": "shopping_cart_container"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"header_container\"]/div[1]/div[3]/a[1]",
+              "anchor": "header_container"
+            },
+            {
+              "type": "css",
+              "value": "a.shopping_cart_link"
+            },
+            {
+              "type": "css",
+              "value": "div#shopping_cart_container > a.shopping_cart_link"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[1]/div[1]/div[1]/header[1]/div[1]/div[3]/a[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "CartHtmlPage",
+      "transitions": [
+        {
+          "to": "CartHtmlPage"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "pages": {
+    "WebPhpLoginPage": {
+      "controls": {
+        "WebPhpLoginPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpLoginPage_txt_Username": {
+          "type": "TextBox",
+          "locator": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real"
+        },
+        "WebPhpLoginPage_txt_Password": {
+          "type": "TextBox",
+          "locator": "div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-row:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real"
+        },
+        "WebPhpLoginPage_btn_Login": {
+          "type": "Button",
+          "locator": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium",
+          "status": "real",
+          "text": "Login"
+        },
+        "WebPhpLoginPage_btn_Connexion": {
+          "type": "Button",
+          "locator": "div.orangehrm-login-slot-wrapper > div.orangehrm-login-slot:nth-of-type(2) > div.orangehrm-login-form:nth-of-type(2) > form.oxd-form > div.oxd-form-actions.orangehrm-login-action:nth-of-type(3) > button.oxd-button.oxd-button--medium",
+          "status": "real",
+          "text": "Connexion"
+        }
+      },
+      "nextPage": "WebPhpDashboardPage",
+      "waitFor": "WebPhpLoginPage_btn_Login",
+      "transitions": [
+        {
+          "to": "WebPhpDashboardPage"
+        }
+      ]
+    },
+    "WebPhpDashboardPage": {
+      "controls": {
+        "WebPhpDashboardPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpDashboardPage_mnu_Logout": {
+          "type": "MenuItem",
+          "locator": "getByRole('menuitem', { name: 'Logout' })",
+          "status": "real",
+          "text": "Logout"
+        },
+        "WebPhpDashboardPage_txt_Rechercher": {
+          "type": "TextBox",
+          "locator": "aside.oxd-sidepanel > nav.oxd-navbar-nav > div.oxd-sidepanel-body:nth-of-type(2) > div.oxd-main-menu.--fixed > div.oxd-main-menu-search > input.oxd-input.oxd-input--focus",
+          "status": "real"
+        },
+        "WebPhpDashboardPage_lnk_MesInfos": {
+          "type": "Link",
+          "locator": "a[href='/web/index.php/pim/viewMyDetails']",
+          "status": "real",
+          "text": "Mes Infos"
+        },
+        "WebPhpDashboardPage_lnk_Pim": {
+          "type": "Link",
+          "locator": "a[href='/web/index.php/pim/viewPimModule']",
+          "status": "real",
+          "text": "PIM"
+        }
+      },
+      "nextPage": "WebIndexPhpDashboardIndexPage",
+      "transitions": [
+        {
+          "to": "WebIndexPhpDashboardIndexPage",
+          "via": "WebPhpDashboardPage_mnu_Logout"
+        },
+        {
+          "to": "WebPhpLoginPage"
+        },
+        {
+          "to": "WebIndexPhpDashboardIndexPage",
+          "via": "WebPhpDashboardPage_lnk_MesInfos"
+        },
+        {
+          "to": "WebPhpPimViewPersonalDetailsEmpNumberPage"
+        },
+        {
+          "to": "WebIndexPhpDashboardIndexPage",
+          "via": "WebPhpDashboardPage_lnk_Pim"
+        },
+        {
+          "to": "WebPhpPimViewEmployeeListPage"
+        }
+      ]
+    },
+    "WebIndexPhpDashboardIndexPage": {
+      "controls": {},
+      "nextPage": null
+    },
+    "WebPhpPimViewPersonalDetailsEmpNumberPage": {
+      "controls": {
+        "WebPhpPimViewPersonalDetailsEmpNumberPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_Dashboard": {
+          "type": "Link",
+          "locator": "a[href='/web/index.php/dashboard/index']",
+          "status": "real",
+          "text": "Dashboard"
+        },
+        "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_EmployeeList": {
+          "type": "Link",
+          "locator": "a[href='#']",
+          "status": "real",
+          "text": "Employee List"
+        },
+        "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_WebIndexPhpPimViewemployeelist": {
+          "type": "Link",
+          "locator": "a[href='/web/index.php/pim/viewEmployeeList']",
+          "status": "inferred"
+        }
+      },
+      "nextPage": "WebIndexPhpPimViewpersonaldetailsEmpnumberPage",
+      "transitions": [
+        {
+          "to": "WebIndexPhpPimViewpersonaldetailsEmpnumberPage",
+          "via": "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_Dashboard"
+        },
+        {
+          "to": "WebPhpDashboardPage"
+        },
+        {
+          "to": "WebIndexPhpPimViewpersonaldetailsEmpnumberPage",
+          "via": "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_EmployeeList"
+        },
+        {
+          "to": "WebPhpPimViewEmployeeListPage",
+          "via": "WebPhpPimViewPersonalDetailsEmpNumberPage_lnk_WebIndexPhpPimViewemployeelist"
+        },
+        {
+          "to": "WebPhpPimViewEmployeeListPage"
+        }
+      ]
+    },
+    "WebIndexPhpPimViewpersonaldetailsEmpnumberPage": {
+      "controls": {},
+      "nextPage": null
+    },
+    "WebPhpPimViewEmployeeListPage": {
+      "controls": {
+        "WebPhpPimViewEmployeeListPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpPimViewEmployeeListPage_btn_Add": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Add' })",
+          "status": "real",
+          "text": "Add"
+        },
+        "WebPhpPimViewEmployeeListPage_txt_TypeForHints": {
+          "type": "TextBox",
+          "locator": "div.oxd-grid-item.oxd-grid-item--gutters:nth-of-type(1) > div.oxd-input-group.oxd-input-field-bottom-space > div:nth-of-type(2) > div.oxd-autocomplete-wrapper > div.oxd-autocomplete-text-input.oxd-autocomplete-text-input--focus:nth-of-type(1) > input",
+          "status": "real"
+        },
+        "WebPhpPimViewEmployeeListPage_btn_Rechercher": {
+          "type": "Button",
+          "locator": "div.orangehrm-background-container > div.oxd-table-filter:nth-of-type(1) > div.oxd-table-filter-area:nth-of-type(2) > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)",
+          "status": "real",
+          "text": "Rechercher"
+        },
+        "WebPhpPimViewEmployeeListPage_mnu_Dconnexion": {
+          "type": "MenuItem",
+          "locator": "getByRole('menuitem', { name: 'D\u00e9connexion' })",
+          "status": "real",
+          "text": "D\u00e9connexion"
+        }
+      },
+      "nextPage": "WebPhpPimAddEmployeePage",
+      "waitFor": "WebPhpPimViewEmployeeListPage_btn_Add",
+      "transitions": [
+        {
+          "to": "WebPhpPimAddEmployeePage"
+        },
+        {
+          "to": "WebIndexPhpPimViewemployeelistPage",
+          "via": "WebPhpPimViewEmployeeListPage_mnu_Dconnexion"
+        },
+        {
+          "to": "WebPhpLoginPage"
+        }
+      ]
+    },
+    "WebPhpPimAddEmployeePage": {
+      "controls": {
+        "WebPhpPimAddEmployeePage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "WebPhpPimAddEmployeePage_txt_Firstname": {
+          "type": "TextBox",
+          "locator": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(1) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real"
+        },
+        "WebPhpPimAddEmployeePage_txt_Middlename": {
+          "type": "TextBox",
+          "locator": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(2) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real"
+        },
+        "WebPhpPimAddEmployeePage_txt_Lastname": {
+          "type": "TextBox",
+          "locator": "div.oxd-grid-item.oxd-grid-item--gutters > div.oxd-input-group > div.--name-grouped-field:nth-of-type(2) > div.oxd-input-group.oxd-input-field-bottom-space:nth-of-type(3) > div:nth-of-type(2) > input.oxd-input.oxd-input--focus",
+          "status": "real"
+        },
+        "WebPhpPimAddEmployeePage_btn_Save": {
+          "type": "Button",
+          "locator": "div.oxd-layout-context:nth-of-type(2) > div.orangehrm-background-container > div.orangehrm-card-container > form.oxd-form > div.oxd-form-actions:nth-of-type(2) > button.oxd-button.oxd-button--medium:nth-of-type(2)",
+          "status": "real",
+          "text": "Save"
+        }
+      },
+      "nextPage": "WebPhpPimViewPersonalDetailsEmpNumberPage",
+      "waitFor": "WebPhpPimAddEmployeePage_btn_Save",
+      "transitions": [
+        {
+          "to": "WebPhpPimViewPersonalDetailsEmpNumberPage"
+        }
+      ]
+    },
+    "WebIndexPhpPimViewemployeelistPage": {
+      "controls": {},
+      "nextPage": null
+    }
+  }
+}

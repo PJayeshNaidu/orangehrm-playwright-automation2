@@ -1,0 +1,25 @@
+{
+  "raw_log": "app_json_SauceDemoCheckout.json",
+  "recorded_actions": 24,
+  "steps": 24,
+  "checks": {
+    "see": 1,
+    "message": 1,
+    "url": 11,
+    "goto": 3
+  },
+  "not_turned_into_checks": {
+    "loading/unnamed/volatile popups": 2,
+    "repeated popup/toast reports": 1
+  },
+  "pages": {
+    "HomePage": 3,
+    "InventoryHtmlPage": 9,
+    "CartHtmlPage": 3,
+    "CheckoutStepOneHtmlPage": 4,
+    "CheckoutStepTwoHtmlPage": 1,
+    "CheckoutCompleteHtmlPage": 4
+  },
+  "skipped": [],
+  "suspect_values": []
+}

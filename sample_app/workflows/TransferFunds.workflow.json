@@ -1,0 +1,234 @@
+{
+  "feature": "TransferFunds",
+  "scenarios": [
+    {
+      "name": "Test Scenario",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "navigate",
+          "control": ""
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "click",
+          "control": "ctrl_Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "DashboardPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "User is redirected to the DashboardPage after successful login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "DashboardPage",
+          "action": "click",
+          "control": "lnk_Transfer"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "DashboardPage",
+          "action": "visible",
+          "control": "lnk_Transfer",
+          "success_indicator": "Transfer Funds Page is displayed"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "TransferPage",
+          "action": "fill",
+          "control": "txt_ReceiverId",
+          "data": "<data: invalid_receiver_id>"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "TransferPage",
+          "action": "error_message",
+          "control": "txt_ReceiverId",
+          "success_indicator": "Input fields accept valid data without errors"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "TransferPage",
+          "action": "fill",
+          "control": "txt_Amount",
+          "data": "<data: amount_case1>"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "TransferPage",
+          "action": "error_message",
+          "control": "txt_Amount",
+          "success_indicator": "Input fields accept valid data without errors"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "TransferPage",
+          "action": "click",
+          "control": "lnk_Transfer"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "TransferPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "A success message is displayed confirming the transfer"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "TransactionsPage",
+          "action": "click",
+          "control": "lnk_Transactions"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "TransferPage",
+          "action": "visible",
+          "control": "txt_Amount",
+          "success_indicator": "User's account balance reflects the deducted amount"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "TransactionsPage",
+          "action": "click",
+          "control": "ctrl_Logout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "LoginPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "User is redirected to the LoginPage after logout"
+        }
+      ],
+      "examples": [
+        {
+          "data: invalid_receiver_id": ""
+        },
+        {
+          "data: amount_case1": ""
+        }
+      ],
+      "notes": [
+        "As a EndUser I want to transfer funds so that Funds are successfully transferred to the recipient \u2026 having permissions EndUser"
+      ]
+    },
+    {
+      "name": "Test Scenario",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "navigate",
+          "control": ""
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "click",
+          "control": "ctrl_Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "DashboardPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "User is redirected to the DashboardPage after successful login"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "DashboardPage",
+          "action": "click",
+          "control": "lnk_Transfer"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "DashboardPage",
+          "action": "visible",
+          "control": "lnk_Transfer",
+          "success_indicator": "Transfer Funds Page is displayed"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "TransferPage",
+          "action": "fill",
+          "control": "txt_ReceiverId",
+          "data": "<data: invalid_receiver_id>"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "TransferPage",
+          "action": "error_message",
+          "control": "txt_ReceiverId",
+          "success_indicator": "Input fields show an error message for invalid data"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "TransferPage",
+          "action": "click",
+          "control": "lnk_Transfer"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "TransferPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "The transfer is not processed and an actionable error message is displayed"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "TransactionsPage",
+          "action": "click",
+          "control": "ctrl_Logout"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "LoginPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "User is redirected to the LoginPage after logout"
+        }
+      ],
+      "examples": [
+        {
+          "data: invalid_receiver_id": ""
+        }
+      ],
+      "notes": [
+        "As a EndUser I want to attempt to transfer funds with invalid input so that User receives an error message for invalid input \u2026 having permissions EndUser",
+        "- Admin: Can manage users and permissions, configure role-based access, but cannot perform actions without audit logging.",
+        "- Approver: Can review and approve or reject requests, view approval history, but cannot alter requester ownership.",
+        "- EndUser: Can sign in and access assigned areas, view relevant information, but cannot access administrative settings."
+      ]
+    }
+  ]
+}

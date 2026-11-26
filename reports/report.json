@@ -1,0 +1,118 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "loginanddashboard;end-to-end-admin-login-and-navigation-to-pim-and-other-main-modules-(rule:-br-auth-01,-br-auth-03,-br-nav-01,-br-nav-02,-br-nav-03)",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "End-to-end admin login and navigation to PIM and other main modules (Rule: BR-AUTH-01, BR-AUTH-03, BR-NAV-01, BR-NAV-02, BR-NAV-03)",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I am on \"WebPhpLoginPage\" page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I fill \"Admin\" into \"Username\" on \"WebPhpLoginPage\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I fill \"admin123\" into \"Password\" on \"WebPhpLoginPage\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I click \"Login\" on \"WebPhpLoginPage\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I expect_visible \"WebPhpDashboardPage_ctrl_auto\" on \"WebPhpDashboardPage\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I expect_visible \"PIM\" on \"WebPhpDashboardPage\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I click \"PIM\" on \"WebPhpDashboardPage\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the \"WebIndexPhpDashboardIndexPage\" page should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@LoginAndDashboard",
+            "line": 1
+          },
+          {
+            "name": "@LoginAndDashboard_Scenario1",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "loginanddashboard",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "LoginAndDashboard",
+    "tags": [
+      {
+        "name": "@LoginAndDashboard",
+        "line": 1
+      }
+    ],
+    "uri": "orangehrm_app\\features\\tstc_enriched_LoginAndDashboard.feature"
+  }
+]

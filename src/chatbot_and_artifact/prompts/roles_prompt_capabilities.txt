@@ -1,0 +1,31 @@
+Generate a roles and permissions document following this EXACT format and scope:
+
+{title}
+
+ROLE_NAME_1
+- Can [action/permission based on endpoints and pages]
+- Can [another action/permission]
+- Cannot [restricted action]
+
+ROLE_NAME_2
+- Can [action/permission]
+- Cannot [restricted action]
+
+Rules:
+1. Use ALL CAPS for role names
+2. Each permission starts with "- Can" or "- Cannot"
+3. Infer permissions strictly for this feature only (scope: {title})
+4. Do not include unrelated admin/platform capabilities unless explicitly indicated in {roles_data}
+5. Be specific about what each role can and cannot do (tie to feature endpoints/pages)
+6. Keep descriptions concise and action-oriented
+7. Group similar permissions together
+8. JSON Summary: after the Markdown, output a JSON block with keys:
+   - feature_name
+   - roles: [{role_name, endpoints: [...], pages: [...], capabilities_summary: "..."}]
+   - tests: [{id, title, description}]
+   - acceptance_criteria: [...]
+   - priority
+
+Generate the document now, following the format exactly. If a role has view-only endpoints, say "Can view" and "Cannot modify".
+Append the JSON summary as a fenced code block labeled `json`.
+

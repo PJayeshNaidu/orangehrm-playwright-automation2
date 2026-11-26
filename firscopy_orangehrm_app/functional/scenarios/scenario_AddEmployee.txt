@@ -1,0 +1,11 @@
+Scenario: Administrative user logs in, adds a new employee in the PIM module, verifies the employee in the employee list search, and logs out.
+
+Overview:
+This end-to-end scenario covers human resource employee provisioning and search. An administrator authenticates into OrangeHRM, navigates via the main sidebar to the Personnel Information Management (PIM) module, initiates the Add Employee sub-flow, enters personal identification details, and persists the new employee record. Subsequently, the administrator returns to the Employee List directory, queries for the newly created record by name, verifies search results, and terminates the session via user profile logout.
+
+Scope:
+- Authentication: /web/index.php/auth/login
+- PIM Employee List: /web/index.php/pim/viewEmployeeList
+- PIM Add Employee: /web/index.php/pim/addEmployee
+- PIM Personal Details: /web/index.php/pim/viewPersonalDetails
+- Key Controls: Username, Password, Login button, PIM sidebar link, Add button, First Name, Middle Name, Last Name, Save button, Employee Name search input, Search button, User Profile dropdown, Logout link.

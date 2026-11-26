@@ -1,0 +1,78 @@
+// Auto-generated Page Object for {{ page_name }}
+// Generated from navigation locator JSON. Edit the JSON and re-generate rather than editing this file.
+
+import type { Page, Locator } from '@playwright/test';
+
+export class {{ page_name }} {
+  constructor(private page: Page) {}
+
+  // Page root (container) — used for page-level visibility checks
+  root(): Locator {
+    // If a page-level selector is provided in locator JSON in future, wire it here.
+    // For now, fall back to the main document body.
+    return this.page.locator('body');
+  }
+
+{% for alias, ctrl in controls.items() %}
+  // {{ (ctrl.fieldType or ctrl.type or 'control') }}{% if ctrl.status and ctrl.status != 'real' %} (status: {{ ctrl.status }}){% endif %}{% if ctrl.componentType %} | component: {{ ctrl.componentType }}{% endif %}
+  get {{ alias }}(): Locator {
+    const loc = {{ (ctrl.locator or ctrl.selector) | tojson }};
+    return typeof loc === 'string' ? this.page.locator(loc) : this.page.locator(loc as any);
+  }
+{% endfor %}
+
+{% for alias, ctrl in controls.items() %}
+{% set fieldType = (ctrl.fieldType or ctrl.type or '') | lower %}
+{% set mn = ctrl.method_names or {} %}
+{% if fieldType in ['textbox','password','input'] %}
+  async {{ mn.fill or ('fill_' ~ alias) }}(value: string | number): Promise<void> { await this.{{ alias }}.fill(String(value ?? '')); }
+  async {{ mn.get or ('get_' ~ alias) }}(): Promise<string> { return this.{{ alias }}.inputValue(); }
+  async {{ mn.is_readonly or ('is_readonly_' ~ alias) }}(): Promise<boolean> {
+    const ro = await this.{{ alias }}.getAttribute('readonly');
+    const dis = await this.{{ alias }}.isDisabled();
+    const aria = await this.{{ alias }}.getAttribute('aria-readonly');
+    return !!(ro || dis || (aria && aria.toLowerCase() === 'true'));
+  }
+  async {{ mn.is_mandatory or ('is_mandatory_' ~ alias) }}(): Promise<boolean> {
+    const req = await this.{{ alias }}.getAttribute('required');
+    const aria = await this.{{ alias }}.getAttribute('aria-required');
+    return !!(req || (aria && aria.toLowerCase() === 'true'));
+  }
+{% elif fieldType in ['button','link'] %}
+  async {{ mn.click or ('click_' ~ alias) }}(): Promise<void> { await this.{{ alias }}.click(); }
+{% elif fieldType in ['dropdown','select'] %}
+  async {{ mn.select or ('select_' ~ alias) }}(value: string | number): Promise<void> { await this.{{ alias }}.selectOption({ label: String(value ?? '') }); }
+  async {{ mn.get_selected or ('get_selected_' ~ alias) }}(): Promise<string> {
+    try {
+      const el = await this.{{ alias }}.elementHandle();
+      return await this.page.evaluate((e: any) => e?.value ?? '', el);
+    } catch { return ''; }
+  }
+{% elif fieldType == 'radio' %}
+  async {{ mn.select_radio or ('select_radio_' ~ alias) }}(): Promise<void> { await this.{{ alias }}.check(); }
+  async {{ mn.is_checked or ('is_checked_' ~ alias) }}(): Promise<boolean> { return this.{{ alias }}.isChecked(); }
+{% elif fieldType in ['display','message'] %}
+  async {{ mn.get_display or ('get_display_' ~ alias) }}(): Promise<string> { return this.{{ alias }}.innerText(); }
+{% else %}
+  async act_{{ alias }}(value?: string | number): Promise<void> { await this.{{ alias }}.click(); }
+{% endif %}
+
+{% if ctrl.ocr_fallback_enabled %}
+  async readTextWithOCR_{{ alias }}(): Promise<string> {
+    // OCR fallback hook: wire to your OCR util if available
+    return this.{{ alias }}.innerText();
+  }
+{% endif %}
+
+{% if ctrl.popupMessage or fieldType == 'popup' %}
+  async {{ mn.assert_popup or ('assertPopup_' ~ alias) }}(): Promise<void> { await this.{{ alias }}.waitFor({ state: 'visible' }); }
+{% endif %}
+
+{% if ctrl.has_inline_errors %}
+  async {{ mn.get_inline_error or ('get_inline_error_' ~ alias) }}(): Promise<string> {
+    // Caller is expected to assert visibility/text using Utils message helpers
+    return this.{{ alias }}.innerText();
+  }
+{% endif %}
+{% endfor %}
+}

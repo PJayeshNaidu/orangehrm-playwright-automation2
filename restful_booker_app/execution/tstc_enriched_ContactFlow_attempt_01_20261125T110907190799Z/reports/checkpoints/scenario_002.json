@@ -1,0 +1,9 @@
+{
+  "scenario": "Homepage contact section visibility via scrolling (Rule: CF-CONTACT-001)",
+  "url": "https://automationintesting.online/admin",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

@@ -1,0 +1,60 @@
+// Auto-generated Cucumber step definitions powered by Playwright
+// Minimal bootstrap included for a working cucumber-js + playwright setup
+const { Given, When, Then, BeforeAll, AfterAll, Before, After } = require('@cucumber/cucumber');
+const { firefox } = require('playwright');
+const locators = require('{{ locator_import_path }}');
+
+let browser;
+let context;
+
+BeforeAll(async () => {
+  browser = await firefox.launch();
+});
+
+AfterAll(async () => {
+  if (browser) await browser.close();
+});
+
+Before(async function () {
+  context = await browser.newContext();
+  this.page = await context.newPage();
+});
+
+After(async function () {
+  if (context) await context.close();
+});
+
+function findControl(alias) {
+  for (const [pageName, pageObj] of Object.entries(locators.pages || {})) {
+    if (pageObj && pageObj.controls && pageObj.controls[alias]) {
+      return { pageName, ctrl: pageObj.controls[alias] };
+    }
+  }
+  throw new Error(`Control alias not found in locators: ${alias}`);
+}
+
+When(/^I (?:enter|type|fill) "([^"]+)" into "([^"]+)"$/, async function (value, alias) {
+  const { ctrl } = findControl(alias);
+  await this.page.fill(ctrl.locator, String(value));
+});
+
+When(/^I select "([^"]+)" in "([^"]+)"$/, async function (value, alias) {
+  const { ctrl } = findControl(alias);
+  await this.page.selectOption(ctrl.locator, { label: String(value) });
+});
+
+When(/^I click "([^"]+)"$/, async function (alias) {
+  const { ctrl } = findControl(alias);
+  await this.page.click(ctrl.locator);
+});
+
+Then(/^I should see "([^"]+)"$/, async function (alias) {
+  const { ctrl } = findControl(alias);
+  await this.page.locator(ctrl.locator).waitFor({ state: 'visible' });
+});
+
+When(/^I select radio "([^"]+)"$/, async function (alias) {
+  const { ctrl } = findControl(alias);
+  await this.page.locator(ctrl.locator).check();
+});
+

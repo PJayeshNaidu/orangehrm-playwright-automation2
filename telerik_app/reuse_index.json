@@ -1,0 +1,66 @@
+{
+  "steps": [],
+  "poms": [],
+  "ui_components": [],
+  "utils": [],
+  "locators": {
+    "AspnetCoreWizardPage_ctrl_auto": "",
+    "AspnetCoreWizardPage_btn_Next": "getByRole('button', { name: 'Next' })",
+    "AspnetCoreWizardPage_txt_PersonaldetailsFullname": "input#PersonalDetails.FullName",
+    "AspnetCoreWizardPage_txt_PersonaldetailsCountry": "input#PersonalDetails.Country",
+    "AspnetCoreWizardPage_opt_PersonaldetailsCountOption": "getByText('Germany')",
+    "AspnetCoreWizardPage_rdo_Gender": "input#e9465aa6-3b6b-4f07-8321-4ea662c6b3fa",
+    "AspnetCoreWizardPage_txt_PersonaldetailsAbout": "input#PersonalDetails.About",
+    "AspnetCoreWizardPage_txt_PaymentdetailsCardnumber": "input#PaymentDetails.CardNumber",
+    "AspnetCoreWizardPage_txt_PaymentdetailsCsvnumber": "input#PaymentDetails.CSVNumber",
+    "AspnetCoreWizardPage_txt_PaymentdetailsExpirationdate": "input#PaymentDetails.ExpirationDate",
+    "AspnetCoreWizardPage_txt_PaymentdetailsCardholdername": "input#PaymentDetails.CardHolderName",
+    "AspnetCoreWizardPage_btn_Done": "div#wizard-2 > div.k-wizard-buttons:nth-of-type(2) > span.k-wizard-buttons-right:nth-of-type(2) > button.k-button.k-button-primary:nth-of-type(2)",
+    "AspnetCoreWizardPage_rdo_PaymentdetailsPaymenttype": "input#visa",
+    "AspnetCoreWizardPage_btn_Ok": "getByRole('button', { name: 'OK' })"
+  },
+  "reverse": {
+    "aspnetcorewizardpagectrlauto": [
+      "alias:AspnetCoreWizardPage_ctrl_auto"
+    ],
+    "aspnetcorewizardpagebtnnext": [
+      "alias:AspnetCoreWizardPage_btn_Next"
+    ],
+    "aspnetcorewizardpagetxtpersonaldetailsfullname": [
+      "alias:AspnetCoreWizardPage_txt_PersonaldetailsFullname"
+    ],
+    "aspnetcorewizardpagetxtpersonaldetailscountry": [
+      "alias:AspnetCoreWizardPage_txt_PersonaldetailsCountry"
+    ],
+    "aspnetcorewizardpageoptpersonaldetailscountoption": [
+      "alias:AspnetCoreWizardPage_opt_PersonaldetailsCountOption"
+    ],
+    "aspnetcorewizardpagerdogender": [
+      "alias:AspnetCoreWizardPage_rdo_Gender"
+    ],
+    "aspnetcorewizardpagetxtpersonaldetailsabout": [
+      "alias:AspnetCoreWizardPage_txt_PersonaldetailsAbout"
+    ],
+    "aspnetcorewizardpagetxtpaymentdetailscardnumber": [
+      "alias:AspnetCoreWizardPage_txt_PaymentdetailsCardnumber"
+    ],
+    "aspnetcorewizardpagetxtpaymentdetailscsvnumber": [
+      "alias:AspnetCoreWizardPage_txt_PaymentdetailsCsvnumber"
+    ],
+    "aspnetcorewizardpagetxtpaymentdetailsexpirationdate": [
+      "alias:AspnetCoreWizardPage_txt_PaymentdetailsExpirationdate"
+    ],
+    "aspnetcorewizardpagetxtpaymentdetailscardholdername": [
+      "alias:AspnetCoreWizardPage_txt_PaymentdetailsCardholdername"
+    ],
+    "aspnetcorewizardpagebtndone": [
+      "alias:AspnetCoreWizardPage_btn_Done"
+    ],
+    "aspnetcorewizardpagerdopaymentdetailspaymenttype": [
+      "alias:AspnetCoreWizardPage_rdo_PaymentdetailsPaymenttype"
+    ],
+    "aspnetcorewizardpagebtnok": [
+      "alias:AspnetCoreWizardPage_btn_Ok"
+    ]
+  }
+}

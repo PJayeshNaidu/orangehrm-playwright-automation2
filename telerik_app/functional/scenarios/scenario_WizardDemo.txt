@@ -1,0 +1,1 @@
+User navigates to the Telerik Wizard demo, fills account details, proceeds through personal information and user preferences, and completes the registration wizard confirmation.

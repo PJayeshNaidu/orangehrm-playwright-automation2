@@ -1,0 +1,15 @@
+{
+  "name": "txt_Name",
+  "email": "txt_Email",
+  "phone": "txt_Phone",
+  "subject": "txt_Subject",
+  "description": "txt_Description",
+  "submit": "ctrl_Submit",
+  "admin panel": "ctrl_AdminPanel",
+  "admin": "lnk_Admin",
+  "username": "txt_Username",
+  "password": "txt_Password",
+  "login": "ctrl_Login",
+  "admin/rooms": "lnk_AdminRooms",
+  "logout": "ctrl_Logout"
+}

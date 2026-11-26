@@ -1,0 +1,76 @@
+You are an automation generator.
+
+Generate Playwright test specifications from the following WORKFLOW JSON:
+
+{{ workflow_json }}
+
+OUTPUT FORMAT:
+Return ONLY a valid JSON object in this structure:
+
+{
+  "specs": {
+    "<filename>.spec.ts": "<playwright test code>"
+  }
+}
+
+DO NOT return explanations.
+DO NOT return comments.
+DO NOT return markdown.
+DO NOT return code fences.
+
+RULES FOR THE GENERATED SPEC FILE:
+
+1. Use the Playwright test runner ONLY:
+     import { test } from '@playwright/test';
+     import * as fs from 'fs';
+     import * as path from 'path';
+
+2. Construct the Pages registry:
+     import { Pages } from '../pom/pages/Pages';
+
+3. Import the Workflow class EXACTLY as written below. DO NOT change the
+   casing, DO NOT lowercase any letter, DO NOT camelCase, DO NOT split
+   "PatientRegister" into "Patient register". The class name MUST be used
+   verbatim, character-for-character:
+     import { {{ workflow_class }} } from '../pom/workflows/{{ workflow_class }}';
+
+4. Inline the testdata loader exactly as below (DO NOT import getData from
+   a separate testdata-loader module — that module does not exist):
+     function loadScenarioData(scenarioId: string): Record<string, unknown> {
+       const dataPath = path.resolve(__dirname, '../testdata', `${scenarioId}.json`);
+       try {
+         return JSON.parse(fs.readFileSync(dataPath, 'utf-8'));
+       } catch {
+         return {};
+       }
+     }
+
+5. For each scenario in the workflow JSON, emit one `test()` block of this
+   exact shape. DO NOT invent per-scenario method names; ALWAYS call the
+   canonical `executeScenario` entry point with the scenarioId as the
+   first argument:
+
+     test('Scenario <N> - <clean scenario name>', async ({ page }) => {
+       const pages = new Pages(page);
+       const wf = new {{ workflow_class }}(pages);
+       const data = loadScenarioData('{{ feature_name }}_Scenario<N>');
+       await wf.executeScenario('{{ feature_name }}_Scenario<N>', data);
+     });
+
+   The scenarioId follows the pattern `{{ feature_name }}_Scenario<N>` where
+   <N> is the 1-based scenario index. The first arg to `executeScenario`
+   and the arg to `loadScenarioData` MUST be identical.
+
+6. Wrap the `test()` blocks in a single `test.describe('{{ feature_name }}', () => { ... })`.
+   Include an initial navigation in `test.beforeEach`:
+     test.beforeEach(async ({ page }) => {
+       const startUrl = process.env.BASE_URL || '{{ start_url }}';
+       if (startUrl) {
+         await page.goto(startUrl);
+       }
+       await page.waitForLoadState('domcontentloaded');
+     });
+
+7. Specs MUST NOT contain domain logic. Only call `wf.executeScenario(...)`.
+
+Return ONLY the JSON. Nothing else.

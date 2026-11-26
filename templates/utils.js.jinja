@@ -1,0 +1,24 @@
+// Auto-generated Playwright utility helpers
+// Safe to extend manually; can be re-generated if desired
+
+async function waitVisible(page, locator) {
+  await page.locator(locator).waitFor({ state: 'visible' });
+}
+
+async function click(page, locator) {
+  await waitVisible(page, locator);
+  await page.click(locator);
+}
+
+async function fill(page, locator, value) {
+  await waitVisible(page, locator);
+  await page.fill(locator, String(value));
+}
+
+async function selectByLabel(page, locator, text) {
+  await waitVisible(page, locator);
+  await page.selectOption(locator, { label: String(text) });
+}
+
+module.exports = { waitVisible, click, fill, selectByLabel };
+

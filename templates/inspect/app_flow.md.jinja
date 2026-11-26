@@ -1,0 +1,10 @@
+```mermaid
+graph TD
+{%- if pages|length == 1 %}
+  A[Start] --> {{ pages[0] }}
+{%- else %}
+{%- for i in range(pages|length - 1) %}
+  {{ pages[i] }} --> {{ pages[i+1] }}
+{%- endfor %}
+{%- endif %}
+```

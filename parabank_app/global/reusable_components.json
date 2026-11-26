@@ -1,0 +1,176 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "app": "UNKNOWN_APP",
+    "updatedAt": "2026-11-17T03:54:16.483588Z",
+    "updatedBy": "system",
+    "lastScan": {
+      "inputDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\parabank_app\\locators",
+      "stepdefsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\steps",
+      "pomDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\pom",
+      "utilsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\utils",
+      "featuresDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\features",
+      "fixtures": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\testdata",
+      "componentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\components",
+      "uiComponentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\ui_components"
+    }
+  },
+  "components": {
+    "ui": {
+      "ParabankPage_ctrl_auto": {
+        "type": "input",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'ParabankPage_ctrl_auto' with '<value>'",
+          "Then 'ParabankPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ParabankPage_txt_Username": {
+        "type": "input",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "div#loginPanel > form > div.login:nth-of-type(1) > input.input"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ParabankPage_txt_Username' with '<value>'",
+          "Then 'ParabankPage_txt_Username' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "ParabankPage_txt_Password": {
+        "type": "input",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "div#loginPanel > form > div.login:nth-of-type(2) > input.input"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ParabankPage_txt_Password' with '<value>'",
+          "Then 'ParabankPage_txt_Password' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ParabankPage_btn_LogIn": {
+        "type": "button",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Log In' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'ParabankPage_btn_LogIn'"
+        ],
+        "testData": {}
+      },
+      "ParabankPage_btn_Submit": {
+        "type": "button",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "form#transferForm > div:nth-of-type(2) > input.button"
+        },
+        "gherkinTemplate": [
+          "When I click 'ParabankPage_btn_Submit'"
+        ],
+        "testData": {}
+      },
+      "ParabankPage_lnk_TransferFunds": {
+        "type": "link",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "a[href='transfer.htm']"
+        },
+        "gherkinTemplate": [
+          "When I click 'ParabankPage_lnk_TransferFunds'"
+        ],
+        "testData": {}
+      },
+      "ParabankPage_txt_Input": {
+        "type": "input",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "input#amount"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ParabankPage_txt_Input' with '<value>'",
+          "Then 'ParabankPage_txt_Input' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "ParabankPage_btn_Transfer": {
+        "type": "button",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "getByRole('button', { name: 'Transfer' })"
+        },
+        "gherkinTemplate": [
+          "When I click 'ParabankPage_btn_Transfer'"
+        ],
+        "testData": {}
+      },
+      "ParabankPage_lnk_LogOut": {
+        "type": "link",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "a[href='logout.htm']"
+        },
+        "gherkinTemplate": [
+          "When I click 'ParabankPage_lnk_LogOut'"
+        ],
+        "testData": {}
+      },
+      "ctrl_IdLoginPanelForm1Div3Input1": {
+        "type": "input",
+        "screen": "ParabankPage",
+        "description": "Auto-generated from slim_locator_ParaBankTransferFlow.json (page ParabankPage)",
+        "locators": {
+          "css": "div#loginPanel > form > div.login:nth-of-type(3) > input.button"
+        },
+        "gherkinTemplate": [
+          "When I fill 'ctrl_IdLoginPanelForm1Div3Input1' with '<value>'",
+          "Then 'ctrl_IdLoginPanelForm1Div3Input1' should have value '<value>'"
+        ],
+        "testData": {}
+      }
+    }
+  },
+  "conventions": {
+    "naming": {
+      "ui": "camelCase",
+      "workflow": "PascalCase",
+      "stepDef": "snake_case",
+      "pom": "PascalCase"
+    },
+    "folderStructure": {
+      "pages": "pages/",
+      "workflows": "workflows/",
+      "components": "components/",
+      "fixtures": "fixtures/"
+    },
+    "stepDefinitions": {
+      "patterns": []
+    },
+    "utils": {
+      "functions": []
+    }
+  },
+  "libraries": {
+    "steps": [],
+    "poms": [],
+    "components": [],
+    "ui_components": [],
+    "fixtures": [],
+    "utils": [],
+    "helpers": []
+  }
+}

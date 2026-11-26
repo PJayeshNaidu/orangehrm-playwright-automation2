@@ -1,0 +1,14 @@
+Scenario: ParaBank Customer Transfer and Logout Journey
+URL: https://parabank.parasoft.com/parabank/index.htm
+Description: An end-to-end banking workflow verifying customer authentication, accounts navigation, funds transfer execution, confirmation verification, and secure session logout on the ParaBank application.
+
+Steps:
+1. Navigate to the ParaBank home page at https://parabank.parasoft.com/parabank/index.htm.
+2. In the Customer Login panel, enter "john" in the Username field.
+3. Enter "demo" in the Password field.
+4. Click the "Log In" button.
+5. On the Accounts Overview page, verify account balances and click the "Transfer Funds" navigation link.
+6. On the Transfer Funds page, enter "250" in the Amount field.
+7. Click the "Transfer" button to execute the transfer.
+8. Verify the "Transfer Complete!" confirmation message appears.
+9. Click the "Log Out" link in the left navigation panel to safely terminate the session.

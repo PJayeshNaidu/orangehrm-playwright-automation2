@@ -1,0 +1,9 @@
+{
+  "scenario": "Contact form submit with step repair",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

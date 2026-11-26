@@ -1,0 +1,728 @@
+{
+  "feature": "PS-01",
+  "scenarios": [
+    {
+      "name": "Test Scenario: End-to-end enrollment creation with verification code failure blocking submission",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "HomePage",
+          "action": "click",
+          "control": "HomePage_lnk_ProviderenrollmentEnrollmentcreate",
+          "fieldKey": "HomePage_lnk_ProviderenrollmentEnrollmentcreate",
+          "data": "</ProviderEnrollment/EnrollmentCreate>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_Start",
+          "fieldKey": "Start",
+          "data": "<Start>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma",
+          "fieldKey": "Confirm Email",
+          "data": "<enrollmentcreatecredentials_ema>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPas",
+          "fieldKey": "Confirm Password",
+          "data": "<enrollmentcreatecredentials_pas>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsPro",
+          "fieldKey": "Provider Reference",
+          "data": "<enrollmentcreatecredentials_pro>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_Register",
+          "fieldKey": "Register",
+          "data": "<Register>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_Okbutton",
+          "fieldKey": "OK",
+          "data": "<OK>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_EnrollmentcreatecredOption",
+          "fieldKey": "Individual",
+          "textKey": "enrollmentcreatecred",
+          "defaultValue": "Individual"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2",
+          "fieldKey": "Physician",
+          "textKey": "enrollmentcreatecred2",
+          "defaultValue": "Physician"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_EnrollmentcreatecredOption3",
+          "fieldKey": "AddressMCE",
+          "textKey": "enrollmentcreatecred3",
+          "defaultValue": "AddressMCE"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ProviderProvidernamePersonname",
+          "fieldKey": "First Name",
+          "data": "<provider_providername_personname>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ProviderIndividualproviderBirt",
+          "fieldKey": "Birth Date",
+          "data": "<provider_individualprovider_birt>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ProviderNationalprovideridenti",
+          "fieldKey": "NPI",
+          "data": "<provider_nationalprovideridenti>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ProviderTaxidentificationSsn",
+          "fieldKey": "SSN",
+          "data": "<provider_taxidentification_ssn>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_ProviderTaxidentificOption",
+          "fieldKey": "English",
+          "textKey": "providertaxidentific",
+          "defaultValue": "English"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ApplicantcontactContactnameFir",
+          "fieldKey": "ProviderEnrollmentPage_txt_ApplicantcontactContactnameFir",
+          "data": "<applicantcontact_contactname_fir>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ApplicantcontactAddressLine1",
+          "fieldKey": "Address Line 1",
+          "data": "<applicantcontact_address_line1>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_ApplicantcontactAddrOption",
+          "fieldKey": "District of Columbia",
+          "textKey": "applicantcontactaddr",
+          "defaultValue": "District of Columbia"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ApplicantcontactAddressPostalc",
+          "fieldKey": "ZIP Code/ Postal Code",
+          "data": "<applicantcontact_address_postalc>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_ApplicantcontactAddrOption2",
+          "fieldKey": "Work",
+          "textKey": "applicantcontactaddr2",
+          "defaultValue": "Work"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ApplicantcontactPhonenumberPho",
+          "fieldKey": "Phone Number",
+          "data": "<applicantcontact_phonenumber_pho>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_ApplicantcontactEmailaddress",
+          "fieldKey": "Email Address",
+          "data": "<applicantcontact_emailaddress>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption",
+          "fieldKey": "ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption",
+          "textKey": "applicantcontactemai",
+          "defaultValue": "Email"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SaveAndContinue",
+          "fieldKey": "Save and Continue",
+          "data": "<Save and Continue>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_Effectivedate",
+          "fieldKey": "Effective Date",
+          "data": "<effectivedate>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_AddNewSpecialty",
+          "fieldKey": "Add New Specialty"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SelectAValue",
+          "fieldKey": "select a value...",
+          "data": "<type_here_to_search>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_lnk_AddNewSpecialty",
+          "fieldKey": "ProviderEnrollmentPage_lnk_AddNewSpecialty"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_DeleteCard",
+          "fieldKey": "Delete Card"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SaveAndContinue",
+          "fieldKey": "Save and Continue",
+          "data": "<Save and Continue>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_LocationidentityName",
+          "fieldKey": "Location Name",
+          "data": "<locationidentity_name>"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "ProviderEnrollmentPage",
+          "action": "check",
+          "control": "ProviderEnrollmentPage_chk_Isprimarylocation",
+          "fieldKey": "ProviderEnrollmentPage_chk_Isprimarylocation",
+          "success_indicator": "- System sets the created service location as Primary\u2014 [ProviderEnrollmentPage | check | ProviderEnrollmentPage_chk_Isprimarylocation]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SaveAndContinue",
+          "fieldKey": "Save and Continue",
+          "data": "<Save and Continue>"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "ProviderEnrollmentPage",
+          "action": "check",
+          "control": "ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr",
+          "fieldKey": "Same as Service Location",
+          "success_indicator": "- User selects \"Same as Service Location\" for the Pay To address\u2014 [ProviderEnrollmentPage | check | ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr | data: Same as Service Location]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "ProviderEnrollmentPage",
+          "action": "check",
+          "control": "ProviderEnrollmentPage_chk_LocationpaytoLocationmodelCopy",
+          "fieldKey": "ProviderEnrollmentPage_chk_LocationpaytoLocationmodelCopy",
+          "success_indicator": "- User selects \"Same as Service Location\" for the Mail To address\u2014 [ProviderEnrollmentPage | check | ProviderEnrollmentPage_chk_LocationpaytoLocationmodelCopy | data: Same as Service Location]",
+          "from_explicit_tag": true
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_AddressLine1Option6",
+          "fieldKey": "ProviderEnrollmentPage_opt_AddressLine1Option6",
+          "textKey": "addressline16",
+          "defaultValue": "Service Location"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_AddressLine1Option7",
+          "fieldKey": "ProviderEnrollmentPage_opt_AddressLine1Option7",
+          "textKey": "addressline17",
+          "defaultValue": "Service Location"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "clickByText",
+          "control": "ProviderEnrollmentPage_opt_AddressLine1Option8",
+          "fieldKey": "ProviderEnrollmentPage_opt_AddressLine1Option8",
+          "textKey": "addressline18",
+          "defaultValue": "Service Location"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SaveAndContinue",
+          "fieldKey": "Save and Continue",
+          "data": "<Save and Continue>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "hover",
+          "control": "ProviderEnrollmentPage_hov_PrintPreview",
+          "fieldKey": "ProviderEnrollmentPage_hov_PrintPreview"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_mnu_PrintPreview",
+          "fieldKey": "Print Preview",
+          "data": "<selection_printpreview>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_mnu_PrintPreview2",
+          "fieldKey": "ProviderEnrollmentPage_mnu_PrintPreview2",
+          "data": "<selection_printpreview2>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SaveAndContinue",
+          "fieldKey": "Save and Continue",
+          "data": "<Save and Continue>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups",
+          "fieldKey": "ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups",
+          "data": "<enrollmentselfdisclosuregroups>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups",
+          "fieldKey": "ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups",
+          "data": "<enrollmentselfdisclosuregroups_2>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups",
+          "fieldKey": "ProviderEnrollmentPage_txt_Enrollmentselfdisclosuregroups",
+          "data": "<enrollmentselfdisclosuregroups_3>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_FullnameTitle",
+          "fieldKey": "Title",
+          "data": "<fullname_title>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_rdo_Enrollbusinesstransactiondetai",
+          "fieldKey": "ProviderEnrollmentPage_rdo_Enrollbusinesstransactiondetai"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SaveAndContinue",
+          "fieldKey": "Save and Continue",
+          "data": "<Save and Continue>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "fill",
+          "control": "ProviderEnrollmentPage_txt_Files",
+          "fieldKey": "ProviderEnrollmentPage_txt_Files",
+          "data": "<files>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SaveAndContinue",
+          "fieldKey": "Save and Continue",
+          "data": "<Save and Continue>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_RequestVerificationCode",
+          "fieldKey": "Request Verification Code",
+          "data": "<Request Verification Code>"
+        }
+      ],
+      "examples": [
+        {
+          "/ProviderEnrollment/EnrollmentCreate": ""
+        },
+        {
+          "Start": ""
+        },
+        {
+          "enrollmentcreatecredentials_ema": ""
+        },
+        {
+          "enrollmentcreatecredentials_pas": ""
+        },
+        {
+          "enrollmentcreatecredentials_pro": ""
+        },
+        {
+          "Register": ""
+        },
+        {
+          "OK": ""
+        },
+        {
+          "enrollmentcreatecred": "Individual"
+        },
+        {
+          "enrollmentcreatecred2": "Physician"
+        },
+        {
+          "enrollmentcreatecred3": "AddressMCE"
+        },
+        {
+          "provider_providername_personname": ""
+        },
+        {
+          "provider_individualprovider_birt": ""
+        },
+        {
+          "provider_nationalprovideridenti": ""
+        },
+        {
+          "provider_taxidentification_ssn": ""
+        },
+        {
+          "providertaxidentific": "English"
+        },
+        {
+          "applicantcontact_contactname_fir": ""
+        },
+        {
+          "applicantcontact_address_line1": ""
+        },
+        {
+          "applicantcontactaddr": "District of Columbia"
+        },
+        {
+          "applicantcontact_address_postalc": ""
+        },
+        {
+          "applicantcontactaddr2": "Work"
+        },
+        {
+          "applicantcontact_phonenumber_pho": ""
+        },
+        {
+          "applicantcontact_emailaddress": ""
+        },
+        {
+          "applicantcontactemai": "Email"
+        },
+        {
+          "Save and Continue": ""
+        },
+        {
+          "effectivedate": ""
+        },
+        {
+          "type_here_to_search": ""
+        },
+        {
+          "locationidentity_name": ""
+        },
+        {
+          "addressline16": "Service Location"
+        },
+        {
+          "addressline17": "Service Location"
+        },
+        {
+          "addressline18": "Service Location"
+        },
+        {
+          "selection_printpreview": ""
+        },
+        {
+          "selection_printpreview2": ""
+        },
+        {
+          "enrollmentselfdisclosuregroups": ""
+        },
+        {
+          "enrollmentselfdisclosuregroups_2": ""
+        },
+        {
+          "enrollmentselfdisclosuregroups_3": ""
+        },
+        {
+          "fullname_title": ""
+        },
+        {
+          "files": ""
+        },
+        {
+          "Request Verification Code": ""
+        }
+      ],
+      "notes": [
+        "As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Create and complete an online provider enrollment application through all sections up to Agreement/Submit so that Verify full workflow behavior, business rules, and that verification-code generation failure blocks submission \u2026 having permissions Can create and edit provider enrollment applications through all sections, manage documents, and save drafts, but cannot submit applications for processing.",
+        "- User verifies the Welcome page content and actions are displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the Welcome page content and actions are displayed\">>",
+        "- User verifies the instructional and pre-checklist HTML block is rendered\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the instructional and pre-checklist HTML block is rendered\">>",
+        "- User verifies both \"Start Enrollment\" and \"Generate Pre-Checklist\" actions are available\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_Start]",
+        "- Registration form for general information is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_EnrollmentcreatecredentialsEma]",
+        "- System issues an Application Tracking Number (ATN) for the enrollment\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_Okbutton]",
+        "- General Information page is loaded after successful registration\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption]",
+        "- System does not send a registration confirmation notification and this failure is captured\u2014 [ProviderEnrollmentPage | expect_visible]",
+        "- Completion modal displays the issued ATN to the user\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_Okbutton]",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_EnrollmentcreatecredOption \u2192 textKey: enrollmentcreatecred, default: Individual",
+        "- User confirms the \"Individual\" provider type selection\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption]",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2 \u2192 textKey: enrollmentcreatecred2, default: Physician",
+        "- User confirms the \"Physician\" provider subtype selection\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_EnrollmentcreatecredOption2]",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_EnrollmentcreatecredOption3 \u2192 textKey: enrollmentcreatecred3, default: AddressMCE",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_ProviderTaxidentificOption \u2192 textKey: providertaxidentific, default: English",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_ApplicantcontactAddrOption \u2192 textKey: applicantcontactaddr, default: District of Columbia",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_ApplicantcontactAddrOption2 \u2192 textKey: applicantcontactaddr2, default: Work",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_ApplicantcontactEmaiOption \u2192 textKey: applicantcontactemai, default: Email",
+        "- Specialties page at \"/ProviderEnrollment/Specialities/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_AddNewSpecialty]",
+        "- User verifies navigation labels show \"General Information\" and \"Specialties\"\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies navigation labels show \"General Information\" and \"Specialties\"\">>",
+        "- User verifies that primary specialty is mandatory before continuing\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_Isprimary]",
+        "- User verifies the saved specialty effective date equals requested effective date \"<requested_effective_date>\"\u2014 [ProviderEnrollmentPage | assert_text | ProviderEnrollmentPage_txt_Effectivedate | data: effectivedate]",
+        "- Service Location page at \"/ProviderEnrollment/EnrollmentServiceLocation/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_CreateNew]",
+        "- User verifies specialty and taxonomy rules have been enforced before service location creation\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_CreateNew]",
+        "- Addresses page at \"/ProviderEnrollment/Addresses/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_LocationpaytoLocationmodelAddr]",
+        "- User verifies the Pay To address is populated and read-only\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_AddressLine1Option5]",
+        "- User verifies the Mail To address is populated and read-only\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_opt_AddressLine1Option5]",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_AddressLine1Option6 \u2192 textKey: addressline16, default: Service Location",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_AddressLine1Option7 \u2192 textKey: addressline17, default: Service Location",
+        "[AUTOCOMPLETE_OPTION] ProviderEnrollmentPage_opt_AddressLine1Option8 \u2192 textKey: addressline18, default: Service Location",
+        "- Credential Information navigation page at \"/ProviderEnrollment/CredentialInformation/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Maximummedicaidmembercount]",
+        "- User verifies the Capacity page is present in conditional navigation\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Maximummedicaidmembercount]",
+        "- User verifies the Organization page is present in conditional navigation\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Licensenumber]",
+        "- User verifies the Associations page is present in conditional navigation\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Deanumber]",
+        "- Flow advances past conditional pages to the Credentials page\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_ProviderEnrollmentediinformati]",
+        "- Credentials page is current and displayed with ATN context\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_ProviderEnrollmentediinformati]",
+        "- Provider Type Information page at \"/ProviderEnrollment/ProviderTypeInformation/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Clianumber]",
+        "- User verifies a CLIA certification record is present before continuing\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_Clianumber]",
+        "- EFT page at \"/ProviderEnrollment/EFT/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_ProviderMedicaidprogramsMedica]",
+        "- User verifies the EFT panel is present and the current selection is \"No\"\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_ProviderMedicaidprogramsMedica]",
+        "- User verifies the current step/page context for EFT is indicated\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the current step/page context for EFT is indicated\">>",
+        "- Disclosures page at \"/ProviderEnrollment/Disclosures/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_Enrollmentselfdisclosuregroups]",
+        "- User verifies the disclosure form set for this enrollment type is presented\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the disclosure form set for this enrollment type is presented\">>",
+        "- System recognizes all required disclosure forms as completed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_SaveAndContinue]",
+        "- Enrollment Attachment page at \"/ProviderEnrollment/EnrollmentAttachment/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_SelectFiles]",
+        "- Agreement and Submit page at \"/ProviderEnrollment/Submit/\" is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp]",
+        "- User verifies MCO Consent is presented in the enrollment table of contents for this application\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon]",
+        "- User verifies the workflow is at the end with no Fees or Additional Information step appearing in the TOC\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the workflow is at the end with no Fees or Additional Information step appearing in the TOC\">>",
+        "- User verifies the current page context is Agreement and Submit after prior steps\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp]",
+        "- User verifies the identity block is populated on the Agreement and Submit page\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_ProviderAgreementFirst]",
+        "- User verifies the service location block is populated on the Agreement and Submit page\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_LocationidentityName]",
+        "- System fails to generate the verification code and this failure blocks submission\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_ProviderAgreementVerificationc]"
+      ]
+    },
+    {
+      "name": "Test Scenario: Required disclosures incomplete blocks Save and Continue",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_SaveAndContinue",
+          "fieldKey": "Save and Continue",
+          "data": "<Save and Continue>"
+        }
+      ],
+      "examples": [
+        {
+          "Save and Continue": ""
+        }
+      ],
+      "notes": [
+        "As a ONLINE PROVIDER ENROLLMENT APPLICATION CREATOR I want to Attempt to progress from Disclosures page with one or more required disclosure forms incomplete so that Verify that Save and Continue is blocked until all required disclosure forms are completed \u2026 having permissions Can create and edit provider enrollment applications through all sections, manage documents, and save drafts, but cannot submit applications for processing.",
+        "- User is on the Disclosures page at \"/ProviderEnrollment/Disclosures/\" with an in-progress enrollment\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_rdo_Enrollmentselfdisclosuregroups]",
+        "- User verifies the required disclosure forms are listed with their current statuses\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User verifies the required disclosure forms are listed with their current statuses\">>",
+        "- User leaves at least one required disclosure form incomplete\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_ctrl_auto]",
+        "[BULK_INTENT] <<UNRESOLVED: missing control for \"User leaves at least one required disclosure form incomplete\">>"
+      ]
+    },
+    {
+      "name": "Test Scenario: Verification code success allows application submission",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_RequestVerificationCode",
+          "fieldKey": "Request Verification Code",
+          "data": "<Request Verification Code>"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "ProviderEnrollmentPage",
+          "action": "click",
+          "control": "ProviderEnrollmentPage_btn_Proceed",
+          "fieldKey": "Proceed",
+          "data": "<Proceed>"
+        }
+      ],
+      "examples": [
+        {
+          "Request Verification Code": ""
+        },
+        {
+          "Proceed": ""
+        }
+      ],
+      "notes": [
+        "As a ONLINE PROVIDER ENROLLMENT APPLICATION SUBMITTER I want to Submit a completed enrollment application when verification code generation succeeds so that Verify that successful verification code generation enables submission and results in application submitted status \u2026 having permissions Can review completed applications in read-only mode, validate readiness, sign, and submit applications, and view submission confirmations and statuses, but cannot create or edit application content.",
+        "- User with submitter role accesses the Agreement and Submit page at \"/ProviderEnrollment/Submit/\" for a completed application\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderAgreementLstagreementp]",
+        "- User verifies MCO Consent is present and completed in the enrollment table of contents\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_chk_ProviderLstmcoconsent0Ismcocon]",
+        "- User verifies the identity and service location blocks are populated on the Agreement and Submit page\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_txt_ProviderAgreementFirst]",
+        "- Application is successfully submitted and a confirmation with tracking ID is displayed\u2014 [ProviderEnrollmentPage | expect_visible | ProviderEnrollmentPage_btn_OpenPdf]",
+        "Roles (reused across scenarios):"
+      ]
+    }
+  ]
+}

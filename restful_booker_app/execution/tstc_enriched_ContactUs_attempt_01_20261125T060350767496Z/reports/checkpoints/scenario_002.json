@@ -1,0 +1,9 @@
+{
+  "scenario": "Contact form valid submission with all required fields (Rule: BR-FORM-01 to BR-FORM-06)",
+  "url": "https://automationintesting.online/",
+  "storageState": {
+    "cookies": [],
+    "origins": []
+  },
+  "sessionStorage": {}
+}

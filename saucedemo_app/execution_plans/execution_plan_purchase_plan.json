@@ -1,0 +1,19 @@
+{
+  "chains": [
+    {
+      "name": "purchase_plan",
+      "browser": "chromium",
+      "driver_scenario": "PurchaseItem_Scenario1",
+      "data_strategy": "driver_round_robin",
+      "scenarios": [
+        {
+          "name": "PurchaseItem_Scenario1",
+          "tag": "@PurchaseItem_Scenario1",
+          "newBrowser": true,
+          "role": "Purchase"
+        }
+      ],
+      "baseUrl": "https://www.saucedemo.com"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "personaldetails_fullname": "aron",
+  "personaldetails_country": "ger",
+  "personaldetails_about": "test",
+  "paymentdetails_cardnumber": "1234-5678-9098-7654",
+  "paymentdetails_csvnumber": 234,
+  "paymentdetails_expirationdate": "01/2222",
+  "paymentdetails_cardholdername": "aron micheal"
+}

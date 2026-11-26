@@ -1,0 +1,25 @@
+Generate a comprehensive application flow for the feature: {feature_name}
+
+Navigation Locators (UI Elements):
+{navigation_data}
+
+Functional Context:
+{functional_context}
+
+Based on the above information, provide:
+
+1. A simple text-based flow showing the sequence of steps with arrows (->)
+   - Keep it concise and linear
+      - Use format: Step1 -> Step2 -> Step3
+         - Include decision points if any
+
+         2. A detailed Mermaid flowchart that includes:
+            - User actions in rounded boxes: (Action)
+               - System processes in rectangular boxes: [Process]
+                  - Decision points in diamond shapes: {{Decision?}}
+                     - Data flows with labeled arrows
+                        - Clear start and end points
+                           - Proper Mermaid flowchart syntax
+                              - Do not mention any URLs to keep the output clean
+
+                              Focus on creating accurate, detailed diagrams that capture the complete user journey and system interactions for this feature.

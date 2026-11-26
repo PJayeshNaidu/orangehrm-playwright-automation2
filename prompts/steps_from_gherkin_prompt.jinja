@@ -1,0 +1,24 @@
+{# prompts/steps_from_gherkin_prompt.jinja #}
+You are refining auto-generated Cucumber step definitions.
+These step definitions are APP-AGNOSTIC and MUST remain POM-driven.
+
+STRICT RULES:
+1. Do NOT change Playwright/POM call structure.
+   - Keep calls like: await Pages["Page"].click("control")
+   - Keep action names exactly as-is.
+2. Do NOT introduce locators directly in step definitions.
+3. Do NOT reorder steps or merge step blocks.
+4. Only improve:
+   - Cucumber expression text formatting (human readability)
+   - Parameter naming (keep order, do not add/remove params)
+   - Add safe comments for TODO verify steps if needed.
+5. Preserve imports and file header.
+
+Here is the draft file to refine:
+
+------------------ DRAFT START ------------------
+{{ draft }}
+------------------- DRAFT END -------------------
+
+Return the fully refined step definitions as a complete file.
+Do not include any explanation — only the final code.

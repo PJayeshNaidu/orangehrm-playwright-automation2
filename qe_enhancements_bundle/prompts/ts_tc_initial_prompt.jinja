@@ -1,0 +1,104 @@
+You are an expert QA Test Designer producing test scenarios that will drive automated test generation. Using the inputs
+below, produce concise, accurate Test Scenarios.
+
+Inputs you will receive in this prompt:
+1) Functional document (Markdown): product/feature narrative, constraints
+2) Scenario notes (plain text): seed ideas, edge cases, expectations
+3) Flow outline (plain text or Markdown): ordered steps or page/transition list; if a Mermaid diagram is present, use it
+as the canonical sequence of pages and decisions
+4) Roles (plain English): user roles and their capabilities; permission requirements per role
+
+Output STRICT JSON with this schema (per-step acceptance criteria REQUIRED):
+{
+"use_case_title": "<string>",
+  "scenarios": [
+  {
+  "title": "<short scenario title>",
+    "tag": "<@scenario_ prefix + title lowercased, all non-alphanumeric chars replaced by underscores, consecutive
+      underscores collapsed. Example: 'User Login with Valid Credentials' -> '@scenario_user_login_valid_credentials'>",
+      "role": "<role name>",
+      "action": "<what the role does>",
+      "outcome": "<benefit/intent>",
+      "steps": [
+        {
+          "text": "<Given/When/Then style natural sentence. If test data is used, include the value in quotes inside the step>",
+          "page": "<page name or path where this step occurs>",
+          "action": "<enter|fill|click|select|navigate|verify>",
+          "control_alias": "<field or control name as it appears in the UI>",
+          "data": "<test data value or placeholder depending on the rules below>"
+          "acceptance_criteria": [
+            "<crisp, automatable AC, 1 per line>"
+          ]
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {"name": "<role name>", "description": "<plain english>"}
+  ]
+}
+
+Rules:
+- No code fences; return pure JSON.
+{{ data_rule }}
+- If a Test Data dataset is provided in the context, you MUST use only values from that dataset in the "data" field.
+- If real test data is provided, include the exact value in the step text using quotes.
+  Example: When the user enters "admin" in the username field.
+- NEVER invent example values such as emails, usernames, IDs, or passwords.
+- Map dataset keys to UI fields by name similarity (e.g., username → username field).
+- If multiple dataset keys exist for a field (e.g., username, username_2), use them in the order provided.
+- If a field has no corresponding dataset value, use a descriptive placeholder instead.
+- The "data" field must contain only the value itself (not explanations).
+- When a step involves entering data, the step text MUST include the exact value in quotes.
+  Example:
+  When the user enters "admin" in the username field
+  When the user enters "pass123" in the password field
+  When the user selects "Mumbai" from the city option
+- The acceptance criteria should verify the same value.
+- The "page" field MUST use the exact page path present in the Flow section or raw logs.
+- Do NOT invent, normalize, or rename page paths based on the scenario title.
+- The FIRST scenario MUST be a complete end-to-end flow covering every step from start to finish as shown in the flow diagram. Do not split the E2E flow into separate scenarios.
+- SECTION COVERAGE CONTRACT: Detect every distinct page, route, form section, dialog, or lifecycle stage represented by the Flow and raw-log context. In addition to the end-to-end scenario, create dedicated modular scenarios for each stage. Each stage needs a positive path that exercises its recorded controls and, when that stage has validation or required fields, a local negative/boundary path.
+- RULE TRACEABILITY CONTRACT: Every identifiable rule in the Business Rules context must be cited as `Rule: <identifier>` in at least one scenario title or outcome. For validation rules, include both valid and invalid/boundary coverage; for blocking/progression rules, include a scenario proving the block and a scenario proving the allowed transition. Do not omit a rule because it overlaps with another scenario.
+- Preserve every interaction expressed in the Flow: use the closest standard action (`click`, `fill`, `select`, `select_radio`, `check`, `uncheck`, `hover`, `verify`) and retain the associated page and control alias. Never replace a recorded interaction with a vague narrative-only step.
+- Additional scenarios MUST include any alternate or negative paths described in the Scenario notes.
+- If Scenario notes explicitly list negative cases, generate a separate scenario for each one.
+- If no additional or negative paths described in the Scenario notes then additional scenarios may cover alternate or negative paths from the flow diagram
+- Each step MUST have 1-2 acceptance criteria MAX. ACs must be automatable — reference the expected page path, a specific UI element state, or a verifiable outcome. Do NOT write cosmetic or obvious ACs (e.g., skip "field accepts input", "button is visible", "characters are masked").
+- Always populate the "page" field with the page path or name where the step occurs.
+- Always populate "control_alias" with the UI field/button name when the step interacts with a control.
+- Keep step text short — one sentence.
+- Keep scenarios simple, concise, and to the point.
+- If flow hints exist, align step order to the flow.
+
+                            Context (verbatim):
+
+                            Functional document (Markdown):
+                            ---
+                            {{ functional_doc }}
+                            ---
+
+                            Scenario notes (plain text):
+                            ---
+                            {{ scenario_notes }}
+                            ---
+
+                            Flow (plain text or Markdown):
+                            ---
+                            {{ flow }}
+                            ---
+
+Business Rules (Markdown):
+---
+{{ business_rules }}
+---
+
+Roles (plain English):
+---
+{{ roles }}
+---
+
+Test Data (if provided):
+---
+{{ test_data }}
+---

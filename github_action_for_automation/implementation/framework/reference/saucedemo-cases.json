@@ -1,0 +1,34 @@
+{
+  "kind": "public-saucedemo",
+  "target_url": "https://www.saucedemo.com/",
+  "origin": "Hand-authored public-demo smoke tests; not a captured browser recording",
+  "sources": [
+    "https://github.com/saucelabs/sample-app-web",
+    "https://raw.githubusercontent.com/saucelabs/sample-app-web/main/src/utils/Constants.js"
+  ],
+  "controls": {
+    "Username": {"page": "Login", "type": "input", "strategies": [{"type": "id", "value": "user-name"}]},
+    "Password": {"page": "Login", "type": "input", "strategies": [{"type": "id", "value": "password"}]},
+    "Login": {"page": "Login", "type": "click", "strategies": [{"type": "id", "value": "login-button"}]},
+    "Menu": {"page": "Inventory", "type": "click", "strategies": [{"type": "id", "value": "react-burger-menu-btn"}]},
+    "Logout": {"page": "Menu", "type": "click", "strategies": [{"type": "id", "value": "logout_sidebar_link"}]},
+    "AddBackpack": {"page": "Inventory", "type": "click", "strategies": [{"type": "id", "value": "add-to-cart-sauce-labs-backpack"}]},
+    "Cart": {"page": "Inventory", "type": "click", "strategies": [{"type": "css", "value": ".shopping_cart_link"}]},
+    "RemoveBackpack": {"page": "Cart", "type": "click", "strategies": [{"type": "id", "value": "remove-sauce-labs-backpack"}]},
+    "ContinueShopping": {"page": "Cart", "type": "click", "strategies": [{"type": "id", "value": "continue-shopping"}]}
+  },
+  "cases": [
+    {
+      "environment": "dev",
+      "scenario": "SD_01",
+      "title": "Login, verify inventory, and logout",
+      "feature": "@saucedemo @smoke\nFeature: SauceDemo login and logout\n  Scenario Outline: Standard user can log in and log out\n    Given I open the recorded app\n    When I fill \"<username>\" into \"Username\"\n    And I fill \"<password>\" into \"Password\"\n    And I click \"Login\"\n    Then I should be on \"/inventory.html\"\n    And I should see element \"[data-test='title']\" with text \"Products\"\n    When I click \"Menu\"\n    And I click \"Logout\"\n    Then I should be on \"/\"\n    And I should see element \"#login-button\"\n\n    Examples:\n      | username | password |\n      | ${ENV:SAUCEDEMO_USERNAME} | ${ENV:SAUCEDEMO_PASSWORD} |\n"
+    },
+    {
+      "environment": "dev",
+      "scenario": "SD_02",
+      "title": "Add a backpack, verify the cart, remove it, and logout",
+      "feature": "@saucedemo @smoke\nFeature: SauceDemo isolated shopping cart\n  Scenario Outline: Standard user can add and remove a backpack\n    Given I open the recorded app\n    When I fill \"<username>\" into \"Username\"\n    And I fill \"<password>\" into \"Password\"\n    And I click \"Login\"\n    Then I should be on \"/inventory.html\"\n    And I should have 0 elements matching \".shopping_cart_badge\"\n    When I click \"AddBackpack\"\n    Then I should see element \".shopping_cart_badge\" with text \"1\"\n    When I click \"Cart\"\n    Then I should be on \"/cart.html\"\n    And I should see element \".inventory_item_name\" with text \"Sauce Labs Backpack\"\n    When I click \"RemoveBackpack\"\n    Then I should have 0 elements matching \".cart_item\"\n    When I click \"ContinueShopping\"\n    Then I should be on \"/inventory.html\"\n    When I click \"Menu\"\n    And I click \"Logout\"\n    Then I should be on \"/\"\n\n    Examples:\n      | username | password |\n      | ${ENV:SAUCEDEMO_USERNAME} | ${ENV:SAUCEDEMO_PASSWORD} |\n"
+    }
+  ]
+}

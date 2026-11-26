@@ -1,0 +1,577 @@
+{
+  "pages": {
+    "AdminRoomsPage": {
+      "controls": {
+        "AdminRoomsPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "AdminRoomsPage_btn_Logout": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Logout' })",
+          "status": "real",
+          "text": "Logout",
+          "fieldKey": "Logout",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Logout",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Logout"
+            },
+            {
+              "type": "exact-text",
+              "value": "Logout"
+            },
+            {
+              "type": "text",
+              "value": "Logout"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"navbarSupportedContent\"]/ul[2]/li[2]/button[1]",
+              "anchor": "navbarSupportedContent"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/nav[1]/div[1]/div[1]/ul[2]/li[2]/button[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "button.btn.btn-outline-danger.my-2"
+            },
+            {
+              "type": "css",
+              "value": "div#navbarSupportedContent > ul.navbar-nav.ms-auto:nth-of-type(2) > li.nav-item:nth-of-type(2) > button.btn.btn-outline-danger"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/nav[1]/div[1]/div[1]/ul[2]/li[2]/button[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "HomePage",
+      "transitions": [
+        {
+          "to": "HomePage"
+        }
+      ]
+    },
+    "HomePage": {
+      "controls": {
+        "HomePage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "HomePage_txt_Name": {
+          "type": "TextBox",
+          "locator": "input#name",
+          "status": "real",
+          "fieldKey": "Name",
+          "strategies": [
+            {
+              "type": "data-testid",
+              "value": "ContactName"
+            },
+            {
+              "type": "id",
+              "value": "name"
+            },
+            {
+              "type": "role",
+              "value": "Name",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Name"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+              "anchor": "contact"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "#name"
+            },
+            {
+              "type": "css",
+              "value": "input.form-control"
+            },
+            {
+              "type": "css",
+              "value": "input#name"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/input[1]"
+            }
+          ]
+        },
+        "HomePage_txt_Email": {
+          "type": "TextBox",
+          "locator": "input#email",
+          "status": "real",
+          "fieldKey": "Email",
+          "strategies": [
+            {
+              "type": "data-testid",
+              "value": "ContactEmail"
+            },
+            {
+              "type": "id",
+              "value": "email"
+            },
+            {
+              "type": "role",
+              "value": "Email",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Email"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]",
+              "anchor": "contact"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "#email"
+            },
+            {
+              "type": "css",
+              "value": "input.form-control"
+            },
+            {
+              "type": "css",
+              "value": "input#email"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "HomePage_txt_Phone": {
+          "type": "TextBox",
+          "locator": "input#phone",
+          "status": "real",
+          "fieldKey": "Phone",
+          "strategies": [
+            {
+              "type": "data-testid",
+              "value": "ContactPhone"
+            },
+            {
+              "type": "id",
+              "value": "phone"
+            },
+            {
+              "type": "role",
+              "value": "Phone",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Phone"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/input[1]",
+              "anchor": "contact"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/input[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "#phone"
+            },
+            {
+              "type": "css",
+              "value": "input.form-control"
+            },
+            {
+              "type": "css",
+              "value": "input#phone"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/input[1]"
+            }
+          ]
+        },
+        "HomePage_txt_Subject": {
+          "type": "TextBox",
+          "locator": "input#subject",
+          "status": "real",
+          "fieldKey": "Subject",
+          "strategies": [
+            {
+              "type": "data-testid",
+              "value": "ContactSubject"
+            },
+            {
+              "type": "id",
+              "value": "subject"
+            },
+            {
+              "type": "role",
+              "value": "Subject",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Subject"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/input[1]",
+              "anchor": "contact"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/input[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "#subject"
+            },
+            {
+              "type": "css",
+              "value": "input.form-control"
+            },
+            {
+              "type": "css",
+              "value": "input#subject"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/input[1]"
+            }
+          ]
+        },
+        "HomePage_txt_Description": {
+          "type": "TextBox",
+          "locator": "textarea#description",
+          "status": "real",
+          "fieldKey": "description",
+          "strategies": [
+            {
+              "type": "data-testid",
+              "value": "ContactDescription"
+            },
+            {
+              "type": "id",
+              "value": "description"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/textarea[1]",
+              "anchor": "contact"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/textarea[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "#description"
+            },
+            {
+              "type": "css",
+              "value": "textarea.form-control"
+            },
+            {
+              "type": "css",
+              "value": "textarea#description"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/textarea[1]"
+            }
+          ]
+        },
+        "HomePage_btn_Submit": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Submit' })",
+          "status": "real",
+          "text": "Submit",
+          "fieldKey": "Submit",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Submit",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Submit"
+            },
+            {
+              "type": "exact-text",
+              "value": "Submit"
+            },
+            {
+              "type": "text",
+              "value": "Submit"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"contact\"]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[6]/button[1]",
+              "anchor": "contact"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[6]/button[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "button.btn"
+            },
+            {
+              "type": "css",
+              "value": "div.col-lg-8 > div.card.shadow > div.card-body.p-4 > form > div.d-grid:nth-of-type(6) > button.btn.btn-primary"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[6]/button[1]"
+            }
+          ]
+        },
+        "HomePage_lnk_AdminPanel": {
+          "type": "Link",
+          "locator": "a[href='/admin']",
+          "status": "real",
+          "text": "Admin panel",
+          "fieldKey": "Admin panel",
+          "strategies": [
+            {
+              "type": "role",
+              "value": "Admin panel",
+              "role": "link"
+            },
+            {
+              "type": "label",
+              "value": "Admin panel"
+            },
+            {
+              "type": "exact-text",
+              "value": "Admin panel"
+            },
+            {
+              "type": "text",
+              "value": "Admin panel"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/footer[1]/div[1]/div[2]/small[1]/a[4]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "div > footer.bg-dark.text-white > div.container > div.text-center:nth-of-type(2) > small > a:nth-of-type(4)"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/footer[1]/div[1]/div[2]/small[1]/a[4]"
+            }
+          ]
+        }
+      },
+      "nextPage": "AdminPage",
+      "transitions": [
+        {
+          "to": "AdminPage",
+          "via": "HomePage_lnk_AdminPanel"
+        },
+        {
+          "to": "AdminPage"
+        }
+      ]
+    },
+    "AdminPage": {
+      "controls": {
+        "AdminPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "AdminPage_txt_Username": {
+          "type": "TextBox",
+          "locator": "input#username",
+          "status": "real",
+          "fieldKey": "Username",
+          "strategies": [
+            {
+              "type": "id",
+              "value": "username"
+            },
+            {
+              "type": "role",
+              "value": "Username",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Username"
+            },
+            {
+              "type": "placeholder",
+              "value": "Enter username"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[1]/input[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "#username"
+            },
+            {
+              "type": "css",
+              "value": "input.form-control.mt-2"
+            },
+            {
+              "type": "css",
+              "value": "input#username"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[1]/input[1]"
+            }
+          ]
+        },
+        "AdminPage_txt_Password": {
+          "type": "TextBox",
+          "locator": "input#password",
+          "status": "real",
+          "fieldKey": "Password",
+          "strategies": [
+            {
+              "type": "id",
+              "value": "password"
+            },
+            {
+              "type": "role",
+              "value": "Password",
+              "role": "textbox"
+            },
+            {
+              "type": "label",
+              "value": "Password"
+            },
+            {
+              "type": "placeholder",
+              "value": "Password"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[2]/input[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "#password"
+            },
+            {
+              "type": "css",
+              "value": "input.form-control.mt-2"
+            },
+            {
+              "type": "css",
+              "value": "input#password"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/div[2]/input[1]"
+            }
+          ]
+        },
+        "AdminPage_btn_Login": {
+          "type": "Button",
+          "locator": "button#doLogin",
+          "status": "real",
+          "text": "Login",
+          "fieldKey": "Login",
+          "strategies": [
+            {
+              "type": "id",
+              "value": "doLogin"
+            },
+            {
+              "type": "role",
+              "value": "Login",
+              "role": "button"
+            },
+            {
+              "type": "label",
+              "value": "Login"
+            },
+            {
+              "type": "exact-text",
+              "value": "Login"
+            },
+            {
+              "type": "text",
+              "value": "Login"
+            },
+            {
+              "type": "xpath",
+              "value": "//*[@id=\"root-container\"]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/button[1]",
+              "anchor": "root-container"
+            },
+            {
+              "type": "css",
+              "value": "#doLogin"
+            },
+            {
+              "type": "css",
+              "value": "button.btn.mt-3"
+            },
+            {
+              "type": "css",
+              "value": "button#doLogin"
+            },
+            {
+              "type": "xpath-absolute",
+              "value": "/html/body[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/form[1]/button[1]"
+            }
+          ]
+        }
+      },
+      "nextPage": "AdminRoomsPage",
+      "transitions": [
+        {
+          "to": "AdminRoomsPage"
+        }
+      ]
+    }
+  }
+}

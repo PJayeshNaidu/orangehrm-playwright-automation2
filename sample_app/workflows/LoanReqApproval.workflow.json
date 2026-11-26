@@ -1,0 +1,215 @@
+{
+  "feature": "LoanReqApproval",
+  "scenarios": [
+    {
+      "name": "Test Scenario",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "navigate",
+          "control": ""
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "click",
+          "control": "ctrl_Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "DashboardPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "User is redirected to the DashboardPage"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoanApplicationPage",
+          "action": "fill",
+          "control": "txt_Amount",
+          "data": "<amount_case1>"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "LoanApplicationPage",
+          "action": "visible",
+          "control": "txt_LoanAmount",
+          "success_indicator": "Loan amount input accepts the value"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoanApplicationPage",
+          "action": "click",
+          "control": "ctrl_ApplyForLoan"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "LoanApplicationPage",
+          "action": "contains_text",
+          "control": "",
+          "success_indicator": "Loan request is successfully submitted"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "LoanApplicationPage",
+          "action": "contains_text",
+          "control": "",
+          "success_indicator": "Confirmation message is displayed"
+        }
+      ],
+      "examples": [
+        {
+          "amount_case1": ""
+        }
+      ],
+      "notes": [
+        "As a EndUser I want to submits a loan request so that initiate the loan approval process \u2026 having permissions EndUser permissions"
+      ]
+    },
+    {
+      "name": "Test Scenario",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "navigate",
+          "control": ""
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "click",
+          "control": "ctrl_Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "StaffDashboardPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "User is redirected to the StaffDashboardPage"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "StaffDashboardPage",
+          "action": "click",
+          "control": "ctrl_Approve"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "DashboardPage",
+          "action": "visible",
+          "control": "lnk_LoanApplication",
+          "success_indicator": "List of pending loan requests is visible"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "StaffDashboardPage",
+          "action": "click",
+          "control": "ctrl_Approve"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "DashboardPage",
+          "action": "visible",
+          "control": "lnk_LoanApplication",
+          "success_indicator": "Details of the selected loan request are displayed"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "StaffDashboardPage",
+          "action": "click",
+          "control": "ctrl_Approve"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "StaffDashboardPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "Loan request is marked as approved"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "StaffDashboardPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "Approval action records the actor and timestamp"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a Approver I want to reviews and approves a loan request so that finalize the loan approval \u2026 having permissions Approver permissions"
+      ]
+    },
+    {
+      "name": "Test Scenario",
+      "steps": [
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "navigate",
+          "control": ""
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "LoginPage",
+          "action": "click",
+          "control": "ctrl_Login"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "LoginPage",
+          "action": "visible",
+          "control": "lnk_Dashboard",
+          "success_indicator": "User is redirected to the Admin Dashboard"
+        },
+        {
+          "explicit_keyword": "When",
+          "semantic_kind": "action",
+          "page": "StaffDashboardPage",
+          "action": "click",
+          "control": "ctrl_Approve"
+        },
+        {
+          "explicit_keyword": "Then",
+          "semantic_kind": "verify",
+          "page": "StaffDashboardPage",
+          "action": "visible",
+          "control": "",
+          "success_indicator": "An audit log entry is created for the action"
+        }
+      ],
+      "examples": [],
+      "notes": [
+        "As a Admin I want to manages user roles and permissions so that ensure proper access control \u2026 having permissions Admin permissions",
+        "- Options to manage user roles and permissions are visible",
+        "- The Admin saves the changes to user permissions- [StaffDashboardPage | click | ctrl_Approve]",
+        "- Changes to user permissions are saved successfully",
+        "- Admin: Can manage users and permissions, configure role-based access, but cannot perform actions without audit logging.",
+        "- Approver: Can review and approve or reject requests, view approval history, but cannot alter requester ownership.",
+        "- EndUser: Can sign in and access assigned areas, view relevant information, but cannot access administrative settings."
+      ]
+    }
+  ]
+}

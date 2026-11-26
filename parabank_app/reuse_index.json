@@ -1,0 +1,50 @@
+{
+  "steps": [],
+  "poms": [],
+  "ui_components": [],
+  "utils": [],
+  "locators": {
+    "ParabankPage_ctrl_auto": "",
+    "ParabankPage_txt_Username": "div#loginPanel > form > div.login:nth-of-type(1) > input.input",
+    "ParabankPage_txt_Password": "div#loginPanel > form > div.login:nth-of-type(2) > input.input",
+    "ParabankPage_btn_LogIn": "getByRole('button', { name: 'Log In' })",
+    "ParabankPage_btn_Submit": "form#transferForm > div:nth-of-type(2) > input.button",
+    "ParabankPage_lnk_TransferFunds": "a[href='transfer.htm']",
+    "ParabankPage_txt_Input": "input#amount",
+    "ParabankPage_btn_Transfer": "getByRole('button', { name: 'Transfer' })",
+    "ParabankPage_lnk_LogOut": "a[href='logout.htm']",
+    "ctrl_IdLoginPanelForm1Div3Input1": "div#loginPanel > form > div.login:nth-of-type(3) > input.button"
+  },
+  "reverse": {
+    "parabankpagectrlauto": [
+      "alias:ParabankPage_ctrl_auto"
+    ],
+    "parabankpagetxtusername": [
+      "alias:ParabankPage_txt_Username"
+    ],
+    "parabankpagetxtpassword": [
+      "alias:ParabankPage_txt_Password"
+    ],
+    "parabankpagebtnlogin": [
+      "alias:ParabankPage_btn_LogIn"
+    ],
+    "parabankpagebtnsubmit": [
+      "alias:ParabankPage_btn_Submit"
+    ],
+    "parabankpagelnktransferfunds": [
+      "alias:ParabankPage_lnk_TransferFunds"
+    ],
+    "parabankpagetxtinput": [
+      "alias:ParabankPage_txt_Input"
+    ],
+    "parabankpagebtntransfer": [
+      "alias:ParabankPage_btn_Transfer"
+    ],
+    "parabankpagelnklogout": [
+      "alias:ParabankPage_lnk_LogOut"
+    ],
+    "ctrlidloginpanelform1div3input1": [
+      "alias:ctrl_IdLoginPanelForm1Div3Input1"
+    ]
+  }
+}

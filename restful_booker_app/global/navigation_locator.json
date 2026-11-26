@@ -1,0 +1,115 @@
+{
+  "pages": {
+    "HomePage": {
+      "controls": {
+        "HomePage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "HomePage_txt_Name": {
+          "type": "TextBox",
+          "locator": "input#name",
+          "status": "real"
+        },
+        "HomePage_txt_Email": {
+          "type": "TextBox",
+          "locator": "input#email",
+          "status": "real"
+        },
+        "HomePage_txt_Phone": {
+          "type": "TextBox",
+          "locator": "input#phone",
+          "status": "real"
+        },
+        "HomePage_txt_Subject": {
+          "type": "TextBox",
+          "locator": "input#subject",
+          "status": "real"
+        },
+        "HomePage_txt_Description": {
+          "type": "TextBox",
+          "locator": "textarea#description",
+          "status": "real"
+        },
+        "HomePage_btn_Submit": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Submit' })",
+          "status": "real",
+          "text": "Submit"
+        },
+        "HomePage_lnk_AdminPanel": {
+          "type": "Link",
+          "locator": "a[href='/admin']",
+          "status": "real",
+          "text": "Admin panel"
+        }
+      },
+      "nextPage": "AdminPage",
+      "waitFor": "HomePage_btn_Submit",
+      "transitions": [
+        {
+          "to": "AdminPage",
+          "via": "HomePage_lnk_AdminPanel"
+        },
+        {
+          "to": "AdminPage"
+        }
+      ]
+    },
+    "AdminPage": {
+      "controls": {
+        "AdminPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "AdminPage_txt_Username": {
+          "type": "TextBox",
+          "locator": "input#username",
+          "status": "real"
+        },
+        "AdminPage_txt_Password": {
+          "type": "TextBox",
+          "locator": "input#password",
+          "status": "real"
+        },
+        "AdminPage_btn_Login": {
+          "type": "Button",
+          "locator": "button#doLogin",
+          "status": "real",
+          "text": "Login"
+        }
+      },
+      "nextPage": "AdminRoomsPage",
+      "waitFor": "AdminPage_btn_Login",
+      "transitions": [
+        {
+          "to": "AdminRoomsPage"
+        }
+      ]
+    },
+    "AdminRoomsPage": {
+      "controls": {
+        "AdminRoomsPage_ctrl_auto": {
+          "type": "Control",
+          "locator": "",
+          "status": "real"
+        },
+        "AdminRoomsPage_btn_Logout": {
+          "type": "Button",
+          "locator": "getByRole('button', { name: 'Logout' })",
+          "status": "real",
+          "text": "Logout"
+        }
+      },
+      "nextPage": "HomePage",
+      "waitFor": "AdminRoomsPage_btn_Logout",
+      "transitions": [
+        {
+          "to": "HomePage"
+        }
+      ]
+    }
+  }
+}

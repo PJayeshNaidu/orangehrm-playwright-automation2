@@ -1,0 +1,332 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "app": "UNKNOWN_APP",
+    "updatedAt": "2026-11-19T05:06:24.820557Z",
+    "updatedBy": "system",
+    "lastScan": {
+      "inputDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\saucedemo_app\\locators",
+      "stepdefsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\steps",
+      "pomDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\pom",
+      "utilsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\utils",
+      "featuresDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\features",
+      "fixtures": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\testdata",
+      "componentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\components",
+      "uiComponentsDir": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\ui_components"
+    }
+  },
+  "components": {
+    "ui": {
+      "CheckoutCompleteHtmlPage_ctrl_auto": {
+        "type": "input",
+        "screen": "CheckoutCompleteHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutCompleteHtmlPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'CheckoutCompleteHtmlPage_ctrl_auto' with '<value>'",
+          "Then 'CheckoutCompleteHtmlPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "CheckoutCompleteHtmlPage_btn_OpenMenu": {
+        "type": "button",
+        "screen": "CheckoutCompleteHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutCompleteHtmlPage)",
+        "locators": {
+          "css": "button#react-burger-menu-btn"
+        },
+        "gherkinTemplate": [
+          "When I click 'CheckoutCompleteHtmlPage_btn_OpenMenu'"
+        ],
+        "testData": {}
+      },
+      "CheckoutCompleteHtmlPage_lnk_Logout": {
+        "type": "link",
+        "screen": "CheckoutCompleteHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutCompleteHtmlPage)",
+        "locators": {
+          "css": "button#logout_sidebar_link"
+        },
+        "gherkinTemplate": [
+          "When I click 'CheckoutCompleteHtmlPage_lnk_Logout'"
+        ],
+        "testData": {}
+      },
+      "CheckoutStepOneHtmlPage_ctrl_auto": {
+        "type": "input",
+        "screen": "CheckoutStepOneHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutStepOneHtmlPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'CheckoutStepOneHtmlPage_ctrl_auto' with '<value>'",
+          "Then 'CheckoutStepOneHtmlPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "CheckoutStepOneHtmlPage_txt_Firstname": {
+        "type": "input",
+        "screen": "CheckoutStepOneHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutStepOneHtmlPage)",
+        "locators": {
+          "css": "input#first-name"
+        },
+        "gherkinTemplate": [
+          "When I fill 'CheckoutStepOneHtmlPage_txt_Firstname' with '<value>'",
+          "Then 'CheckoutStepOneHtmlPage_txt_Firstname' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "CheckoutStepOneHtmlPage_txt_Lastname": {
+        "type": "input",
+        "screen": "CheckoutStepOneHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutStepOneHtmlPage)",
+        "locators": {
+          "css": "input#last-name"
+        },
+        "gherkinTemplate": [
+          "When I fill 'CheckoutStepOneHtmlPage_txt_Lastname' with '<value>'",
+          "Then 'CheckoutStepOneHtmlPage_txt_Lastname' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "CheckoutStepOneHtmlPage_txt_Postalcode": {
+        "type": "input",
+        "screen": "CheckoutStepOneHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutStepOneHtmlPage)",
+        "locators": {
+          "css": "input#postal-code"
+        },
+        "gherkinTemplate": [
+          "When I fill 'CheckoutStepOneHtmlPage_txt_Postalcode' with '<value>'",
+          "Then 'CheckoutStepOneHtmlPage_txt_Postalcode' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "CheckoutStepOneHtmlPage_btn_Continue": {
+        "type": "button",
+        "screen": "CheckoutStepOneHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutStepOneHtmlPage)",
+        "locators": {
+          "css": "button#continue"
+        },
+        "gherkinTemplate": [
+          "When I click 'CheckoutStepOneHtmlPage_btn_Continue'"
+        ],
+        "testData": {}
+      },
+      "CheckoutStepOneHtmlPage_btn_Submit": {
+        "type": "button",
+        "screen": "CheckoutStepOneHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutStepOneHtmlPage)",
+        "locators": {
+          "css": "input#continue"
+        },
+        "gherkinTemplate": [
+          "When I click 'CheckoutStepOneHtmlPage_btn_Submit'"
+        ],
+        "testData": {}
+      },
+      "CheckoutStepTwoHtmlPage_ctrl_auto": {
+        "type": "input",
+        "screen": "CheckoutStepTwoHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutStepTwoHtmlPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'CheckoutStepTwoHtmlPage_ctrl_auto' with '<value>'",
+          "Then 'CheckoutStepTwoHtmlPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "CheckoutStepTwoHtmlPage_btn_Finish": {
+        "type": "button",
+        "screen": "CheckoutStepTwoHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CheckoutStepTwoHtmlPage)",
+        "locators": {
+          "css": "button#finish"
+        },
+        "gherkinTemplate": [
+          "When I click 'CheckoutStepTwoHtmlPage_btn_Finish'"
+        ],
+        "testData": {}
+      },
+      "HomePage_ctrl_auto": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page HomePage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'HomePage_ctrl_auto' with '<value>'",
+          "Then 'HomePage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_txt_UserName": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page HomePage)",
+        "locators": {
+          "css": "input#user-name"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_txt_UserName' with '<value>'",
+          "Then 'HomePage_txt_UserName' should have value '<value>'"
+        ],
+        "testData": {
+          "fundName": "Sample"
+        }
+      },
+      "HomePage_txt_Password": {
+        "type": "input",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page HomePage)",
+        "locators": {
+          "css": "input#password"
+        },
+        "gherkinTemplate": [
+          "When I fill 'HomePage_txt_Password' with '<value>'",
+          "Then 'HomePage_txt_Password' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "HomePage_btn_Login": {
+        "type": "button",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page HomePage)",
+        "locators": {
+          "css": "button#login-button"
+        },
+        "gherkinTemplate": [
+          "When I click 'HomePage_btn_Login'"
+        ],
+        "testData": {}
+      },
+      "HomePage_btn_Submit": {
+        "type": "button",
+        "screen": "HomePage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page HomePage)",
+        "locators": {
+          "css": "input#login-button"
+        },
+        "gherkinTemplate": [
+          "When I click 'HomePage_btn_Submit'"
+        ],
+        "testData": {}
+      },
+      "InventoryHtmlPage_ctrl_auto": {
+        "type": "input",
+        "screen": "InventoryHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page InventoryHtmlPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'InventoryHtmlPage_ctrl_auto' with '<value>'",
+          "Then 'InventoryHtmlPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "InventoryHtmlPage_btn_AddToCart": {
+        "type": "button",
+        "screen": "InventoryHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page InventoryHtmlPage)",
+        "locators": {
+          "css": "button#add-to-cart-sauce-labs-backpack"
+        },
+        "gherkinTemplate": [
+          "When I click 'InventoryHtmlPage_btn_AddToCart'"
+        ],
+        "testData": {}
+      },
+      "InventoryHtmlPage_lnk_Cart1Items": {
+        "type": "link",
+        "screen": "InventoryHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page InventoryHtmlPage)",
+        "locators": {
+          "css": "button#Cart, 1 items"
+        },
+        "gherkinTemplate": [
+          "When I click 'InventoryHtmlPage_lnk_Cart1Items'"
+        ],
+        "testData": {}
+      },
+      "CartHtmlPage_ctrl_auto": {
+        "type": "input",
+        "screen": "CartHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CartHtmlPage)",
+        "locators": {},
+        "gherkinTemplate": [
+          "When I fill 'CartHtmlPage_ctrl_auto' with '<value>'",
+          "Then 'CartHtmlPage_ctrl_auto' should have value '<value>'"
+        ],
+        "testData": {}
+      },
+      "CartHtmlPage_btn_Checkout": {
+        "type": "button",
+        "screen": "CartHtmlPage",
+        "description": "Auto-generated from slim_locator_PurchaseItem.json (page CartHtmlPage)",
+        "locators": {
+          "css": "button#checkout"
+        },
+        "gherkinTemplate": [
+          "When I click 'CartHtmlPage_btn_Checkout'"
+        ],
+        "testData": {}
+      },
+      "CartHtmlPage_btn_Remove": {
+        "type": "button",
+        "screen": "CartHtmlPage",
+        "description": "Auto-generated from slim_locator_HardcoreCheckoutFlow.json (page CartHtmlPage)",
+        "locators": {
+          "css": "button#remove-sauce-labs-bike-light"
+        },
+        "gherkinTemplate": [
+          "When I click 'CartHtmlPage_btn_Remove'"
+        ],
+        "testData": {}
+      },
+      "InventoryHtmlPage_lnk_Cart2Items": {
+        "type": "link",
+        "screen": "InventoryHtmlPage",
+        "description": "Auto-generated from slim_locator_HardcoreCheckoutFlow.json (page InventoryHtmlPage)",
+        "locators": {
+          "css": "button#Cart, 2 items"
+        },
+        "gherkinTemplate": [
+          "When I click 'InventoryHtmlPage_lnk_Cart2Items'"
+        ],
+        "testData": {}
+      }
+    }
+  },
+  "conventions": {
+    "naming": {
+      "ui": "camelCase",
+      "workflow": "PascalCase",
+      "stepDef": "snake_case",
+      "pom": "PascalCase"
+    },
+    "folderStructure": {
+      "pages": "pages/",
+      "workflows": "workflows/",
+      "components": "components/",
+      "fixtures": "fixtures/"
+    },
+    "stepDefinitions": {
+      "patterns": []
+    },
+    "utils": {
+      "functions": []
+    }
+  },
+  "libraries": {
+    "steps": [],
+    "poms": [],
+    "components": [],
+    "ui_components": [],
+    "fixtures": [],
+    "utils": [],
+    "helpers": []
+  }
+}
