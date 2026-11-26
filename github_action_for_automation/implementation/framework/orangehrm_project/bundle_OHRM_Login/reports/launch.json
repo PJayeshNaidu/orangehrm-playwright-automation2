@@ -7,5 +7,5 @@
   ],
   "cwd": "C:\\temp\\Packaged-mss-qe-scripts-generator-workflow\\github_action_for_automation\\implementation\\framework\\orangehrm_project\\bundle_OHRM_Login",
   "browser": "firefox",
-  "headless": false
+  "headless": true
 }

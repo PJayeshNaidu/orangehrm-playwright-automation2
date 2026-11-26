@@ -5,16 +5,17 @@
   "description": "Synthetic starter repository matching FRAMEWORK.md",
   "scripts": {
     "self-test": "python recorded_journey_pipeline.py self-test",
-    "serve:sample": "python -m http.server 8765 --bind 127.0.0.1 --directory reference"
+    "serve:sample": "python -m http.server 8765 --bind 127.0.0.1 --directory reference",
+    "test:report": "playwright test --config playwright.journey.config.ts"
   },
   "engines": {
     "node": ">=20"
   },
   "devDependencies": {
     "@cucumber/cucumber": "10.9.0",
+    "@playwright/test": "1.56.1",
     "playwright": "1.56.1",
     "ts-node": "10.9.2",
     "typescript": "5.9.3"
   }
 }
-

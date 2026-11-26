@@ -1,0 +1,11 @@
+node_modules/
+ms-playwright/
+.npm-cache/
+blob-report/
+playwright-report/
+test-results/
+all-blob-reports/
+__pycache__/
+*.pyc
+.env
+.env.*

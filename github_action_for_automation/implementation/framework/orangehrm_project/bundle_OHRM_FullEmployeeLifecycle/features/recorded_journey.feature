@@ -24,12 +24,9 @@ Feature: Recorded journey - OHRM_FullEmployeeLifecycle
     And I fill "<input_2>" into "WebPhpPimAddEmployeePage_txt_Input2"
     And I fill "<input_3>" into "WebPhpPimAddEmployeePage_txt_Input3"
     And I click "WebPhpPimAddEmployeePage_btn_ClickSave"
-    And I fill "<input_4>" into "WebPhpPimAddEmployeePage_txt_Input4"
-    And I click "WebPhpPimAddEmployeePage_btn_ClickSave"
     # --- WebPhpPimViewPersonalDetailsEmpNumberPage ---
     Then I should be on "/web/index.php/pim/viewPersonalDetails/empNumber/*"
     When I choose radio "WebPhpPimViewPersonalDetailsEmpNumberPage_rdo_RadioMale"
-    And I click "WebPhpPimViewPersonalDetailsEmpNumberPage_btn_ClickSave"
     And I click "WebPhpPimViewPersonalDetailsEmpNumberPage_btn_ClickSave2"
     And I click "WebPhpPimViewPersonalDetailsEmpNumberPage_btn_ClickEmployeeList"
     # --- WebPhpPimViewEmployeeListPage ---
@@ -42,5 +39,5 @@ Feature: Recorded journey - OHRM_FullEmployeeLifecycle
     Then I should be on "/web/index.php/auth/login"
 
     Examples:
-      | username | password | first_name | middle_name | last_name | input | input_2 | input_3 | input_4 | type_for_hints |
-      | Admin | admin123 | Bruce | Thomas | Wayne | bruce.wayne.gotham | Password@123 | Password@123 | 0525 | Bruce Thomas Wayne |
+      | username | password | first_name | middle_name | last_name | input | input_2 | input_3 | type_for_hints |
+      | Admin | admin123 | Bruce | Thomas | Wayne | bruce_{unique} | Password@123 | Password@123 | Bruce Thomas Wayne |

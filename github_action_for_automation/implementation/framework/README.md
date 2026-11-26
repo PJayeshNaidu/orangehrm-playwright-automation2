@@ -99,3 +99,10 @@ The sample input URLs use `http://127.0.0.1:8765/index.html`. The suite command 
 
 Scenario stage assets and local knowledge stay ignored by Git by default, matching the framework's treatment of local evidence. Manifests and source/configuration files can be tracked. Supply sanitized fixtures or approved private assets deliberately when preparing CI; an empty folder or copied file is not proof of a completed lifecycle stage.
 
+
+## Playwright HTML reporting
+
+The OrangeHRM workflow now keeps Cucumber HTML/JSON reports and adds native
+Playwright blob merging into one cross-browser HTML report. See
+[PLAYWRIGHT_HTML_GUIDE.md](PLAYWRIGHT_HTML_GUIDE.md) for report scope, artifacts and
+local commands. The scripts-only colleague handoff supports the same adapter.

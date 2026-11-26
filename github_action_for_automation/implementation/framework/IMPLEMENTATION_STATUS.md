@@ -44,3 +44,30 @@ Current boundaries:
 - An early sandboxed Firefox attempt remains preserved as unsuccessful evidence. It was not overwritten by the later passing attempts.
 
 Follow [SAUCEDEMO_GUIDE.md](SAUCEDEMO_GUIDE.md) for the public website through GitHub activation, or [WALKTHROUGH.md](WALKTHROUGH.md) for the original local page.
+
+## Added Playwright HTML reporting
+
+The OrangeHRM workflow and scripts-only colleague workflow now wrap the existing
+Cucumber pipeline in a native Playwright Test reporting adapter. Two browser jobs
+produce native blob reports; a third job merges them into Playwright HTML. Existing
+Cucumber HTML/JSON and available screenshot evidence remain attached and are also
+uploaded separately. The local/SauceDemo `journey-tests.yml` workflow retains its
+existing summary/report behavior.
+
+The native report counts bundle/browser executions. Individual Cucumber scenarios
+and steps remain in the attached Cucumber reports. See
+[PLAYWRIGHT_HTML_GUIDE.md](PLAYWRIGHT_HTML_GUIDE.md).
+
+Checks observed for this addition:
+
+- TypeScript compilation of the reporting adapter/configuration passed.
+- Native Playwright discovery found the two expected browser projects.
+- Three browser-free regression checks passed, including a native blob merge
+  containing one intentionally passed and one intentionally failed mocked pipeline
+  execution, with Cucumber and PNG attachments preserved.
+- All thirteen existing offline coverage/accounting checks still passed.
+- The three updated workflow files parsed and their rendered PowerShell steps
+  passed syntax checks; dependency locks match the package manifests.
+
+No browser, OrangeHRM scenario or hosted workflow was executed to validate this
+reporting addition. Temporary mock results are not website execution evidence.

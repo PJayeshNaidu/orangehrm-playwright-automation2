@@ -2,6 +2,10 @@ node_modules/
 ms-playwright/
 .npm-cache/
 artifacts/
+blob-report/
+playwright-report/
+test-results/
+all-blob-reports/
 .venv/
 __pycache__/
 *.pyc

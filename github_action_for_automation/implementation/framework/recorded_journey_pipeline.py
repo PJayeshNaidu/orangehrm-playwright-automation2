@@ -584,7 +584,7 @@ const COLLECTOR = `(() => {
 })();`;
 const newAction = () => { seen.length = 0; };
 // "{unique}" in a test value becomes a short id that is new on every run (one-time data: usernames, emails)
-const RUN_ID = Date.now().toString(36).slice(-6);
+const RUN_ID = Date.now().toString(36).slice(-5) + Math.floor(Math.random() * 1000);
 const v = (s: string) => String(s).replace(/\{unique\}/g, RUN_ID).replace(/\$\{ENV:([A-Z][A-Z0-9_]*)\}/g, (_token, key) => {
   const value = process.env[key];
   if (!value) throw new Error("Missing required environment variable: " + key);

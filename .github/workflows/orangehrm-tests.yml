@@ -16,8 +16,9 @@ on:
         options: [headless, headed]
         default: headless
   push:
-    branches: [ main, master ]
+    branches: [main, master]
   pull_request:
+    branches: [main, master]
 
 permissions:
   contents: read
@@ -30,6 +31,7 @@ jobs:
   test:
     name: OrangeHRM - ${{ matrix.browser }} (${{ github.event.inputs.mode || 'headless' }})
     runs-on: windows-latest
+    timeout-minutes: 20
     strategy:
       fail-fast: false
       max-parallel: 2
@@ -70,6 +72,7 @@ jobs:
           $scenario = if ('${{ github.event.inputs.scenario }}') { '${{ github.event.inputs.scenario }}' } else { 'bundle_OHRM_FullEmployeeLifecycle' }
           $modeFlag = if ('${{ github.event.inputs.mode }}' -eq 'headed') { '' } else { '--headless' }
           $cmd = "python .\recorded_journey_pipeline.py run --out .\orangehrm_project\$scenario --browser ${{ matrix.browser }} $modeFlag --qe-home ."
+          Write-Host "Running: $cmd"
           Invoke-Expression $cmd
 
       - name: Upload Test Reports & Screenshots
@@ -77,5 +80,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: orangehrm-report-${{ matrix.browser }}
-          path: ${{ steps.env-path.outputs.framework_root }}/orangehrm_project/*/reports/
+          path: |
+            ${{ steps.env-path.outputs.framework_root }}/orangehrm_project/*/reports/
+          if-no-files-found: warn
           retention-days: 7

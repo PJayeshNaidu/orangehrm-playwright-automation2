@@ -1,0 +1,140 @@
+name: Recorded Journey - Parallel Browser Tests
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_path:
+        description: "Existing reviewed bundle, relative to repository root (for example par_scn_logs/PS_02/refined)"
+        required: true
+        type: string
+      mode:
+        description: "Browser execution mode"
+        required: true
+        type: choice
+        options: [headless, headed]
+        default: headless
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  test:
+    name: Journey - ${{ matrix.browser }} (${{ inputs.mode }})
+    runs-on: windows-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        browser: [firefox, chromium]
+    env:
+      BUNDLE_PATH: ${{ inputs.bundle_path }}
+      TEST_BROWSER: ${{ matrix.browser }}
+      TEST_MODE: ${{ inputs.mode }}
+      RJ_BUNDLE: ${{ inputs.bundle_path }}
+      RJ_WORKSPACE: ${{ github.workspace }}
+      RJ_MODE: ${{ inputs.mode }}
+      RJ_BLOB_NAME: report-${{ matrix.browser }}.zip
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/tools/github_actions/ms-playwright
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: tools/github_actions/package-lock.json
+
+      - name: Install isolated test dependencies
+        working-directory: tools/github_actions
+        run: |
+          npm.cmd ci --ignore-scripts --no-audit --no-fund
+          exit $LASTEXITCODE
+
+      - name: Install selected browser
+        working-directory: tools/github_actions
+        run: |
+          node node_modules/playwright/cli.js install $env:TEST_BROWSER
+          exit $LASTEXITCODE
+
+      - name: Execute Cucumber journey with Playwright reporting
+        id: execute
+        working-directory: tools/github_actions
+        run: |
+          node node_modules/playwright/cli.js test --config playwright.journey.config.ts --project $env:TEST_BROWSER
+          exit $LASTEXITCODE
+
+      - name: Upload Playwright blob report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: playwright-blob-${{ matrix.browser }}-${{ github.run_attempt }}
+          path: tools/github_actions/blob-report/
+          if-no-files-found: warn
+          retention-days: 1
+
+      - name: Upload reports and failure screenshots
+        if: ${{ always() && steps.execute.outputs.reports != '' }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: journey-${{ matrix.browser }}-${{ inputs.mode }}-${{ github.run_attempt }}
+          path: ${{ steps.execute.outputs.reports }}/
+          if-no-files-found: warn
+          retention-days: 7
+
+  merge-reports:
+    name: Merge Playwright HTML report
+    needs: [test]
+    if: ${{ !cancelled() }}
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: tools/github_actions/package-lock.json
+      - name: Install matching report tooling
+        working-directory: tools/github_actions
+        run: |
+          npm.cmd ci --ignore-scripts --no-audit --no-fund
+          exit $LASTEXITCODE
+      - name: Download available Playwright blobs
+        continue-on-error: true
+        uses: actions/download-artifact@v8
+        with:
+          pattern: playwright-blob-*-${{ github.run_attempt }}
+          path: tools/github_actions/all-blob-reports
+          merge-multiple: true
+      - name: Merge available reports and check completeness
+        working-directory: tools/github_actions
+        env:
+          PLAYWRIGHT_HTML_OPEN: never
+        run: |
+          $available = @(Get-ChildItem -LiteralPath all-blob-reports -Filter '*.zip' -ErrorAction SilentlyContinue)
+          if ($available.Count -eq 0) { throw 'No Playwright blob reports were received. Check browser job setup logs.' }
+          node node_modules/playwright/cli.js merge-reports --reporter html ./all-blob-reports
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $missing = @('firefox', 'chromium') | Where-Object { -not (Test-Path -LiteralPath "all-blob-reports/report-$_.zip" -PathType Leaf) }
+          if ($missing) { throw "The HTML report is partial. Missing browser blobs: $($missing -join ', ')" }
+      - name: Upload unified Playwright HTML report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: playwright-html-report
+          path: tools/github_actions/playwright-report/
+          if-no-files-found: warn
+          retention-days: 14

@@ -442,8 +442,9 @@ def execute_command(args, root, runner, generate, config, steps, tsconfig):
             output = inside(root, args.output)
             output.parent.mkdir(parents=True, exist_ok=True)
             files = [root / name for name in ("AGENTS.md", ".gitignore", "README.md", "WALKTHROUGH.md", "SAUCEDEMO_GUIDE.md",
-                     "IMPLEMENTATION_STATUS.md", "package.json", "package-lock.json", "recorded_journey_pipeline.py", "_automation_support.py")]
-            for folder in (".github", "reference", "tools", "tests", "docs"):
+                     "IMPLEMENTATION_STATUS.md", "package.json", "package-lock.json", "recorded_journey_pipeline.py", "_automation_support.py",
+                     "ci_checks.py", "playwright.journey.config.ts", "PLAYWRIGHT_HTML_GUIDE.md")]
+            for folder in (".github", "reference", "tools", "tests", "docs", "reporting"):
                 files.extend(file for file in (root / folder).rglob("*") if file.is_file() and "__pycache__" not in file.parts)
             with zipfile.ZipFile(output, "x", compression=zipfile.ZIP_DEFLATED) as archive:
                 for file in files:

@@ -544,7 +544,7 @@ const COLLECTOR = `(() => {
 })();`;
 const newAction = () => { seen.length = 0; };
 // "{unique}" in a test value becomes a short id that is new on every run (one-time data: usernames, emails)
-const RUN_ID = Date.now().toString(36).slice(-6);
+const RUN_ID = Date.now().toString(36).slice(-5) + Math.floor(Math.random() * 1000);
 const v = (s: string) => String(s).replace(/\{unique\}/g, RUN_ID);
 // A test never hands off to another app: phone/email/sms links would open a browser dialog that blocks the page.
 const NO_EXTERNAL_LINKS = `document.addEventListener("click", (e) => {

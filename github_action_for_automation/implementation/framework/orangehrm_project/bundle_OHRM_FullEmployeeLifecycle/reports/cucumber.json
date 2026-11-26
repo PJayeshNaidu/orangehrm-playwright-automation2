@@ -6,7 +6,7 @@
         "description": "",
         "id": "recorded-journey---ohrm_fullemployeelifecycle;recorded-journey-ohrm_fullemployeelifecycle",
         "keyword": "Scenario Outline",
-        "line": 46,
+        "line": 43,
         "name": "Recorded journey OHRM_FullEmployeeLifecycle",
         "steps": [
           {
@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2210644500
+              "duration": 3387447900
             }
           },
           {
@@ -27,7 +27,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 5871960499
+              "duration": 3248582700
             }
           },
           {
@@ -40,7 +40,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2168905599
+              "duration": 2145819398
             }
           },
           {
@@ -53,7 +53,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 357742799
+              "duration": 95405498
             }
           },
           {
@@ -66,7 +66,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1090649999
+              "duration": 1045960499
             }
           },
           {
@@ -79,7 +79,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 192702699
+              "duration": 320164198
             }
           },
           {
@@ -92,7 +92,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2825300798
+              "duration": 2872049998
             }
           },
           {
@@ -105,7 +105,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 191852999
+              "duration": 236754200
             }
           },
           {
@@ -118,7 +118,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1920299499
+              "duration": 1923426398
             }
           },
           {
@@ -131,7 +131,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 200698699
+              "duration": 228372399
             }
           },
           {
@@ -144,7 +144,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1753755199
+              "duration": 1401820999
             }
           },
           {
@@ -157,7 +157,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 61657299
+              "duration": 79105599
             }
           },
           {
@@ -170,7 +170,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 70645299
+              "duration": 66116698
             }
           },
           {
@@ -183,20 +183,20 @@
             },
             "result": {
               "status": "passed",
-              "duration": 56515898
+              "duration": 69632598
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 23,
-            "name": "I fill \"bruce.wayne.gotham\" into \"WebPhpPimAddEmployeePage_txt_Input\"",
+            "name": "I fill \"bruce_{unique}\" into \"WebPhpPimAddEmployeePage_txt_Input\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:351"
             },
             "result": {
               "status": "passed",
-              "duration": 55972899
+              "duration": 63711599
             }
           },
           {
@@ -209,7 +209,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 53137199
+              "duration": 64221099
             }
           },
           {
@@ -222,7 +222,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 52465100
+              "duration": 65832400
             }
           },
           {
@@ -235,176 +235,137 @@
             },
             "result": {
               "status": "passed",
-              "duration": 75919800
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 27,
-            "name": "I fill \"0525\" into \"WebPhpPimAddEmployeePage_txt_Input4\"",
-            "match": {
-              "location": "support\\recorded_journey.steps.ts:351"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 49843499
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 28,
-            "name": "I click \"WebPhpPimAddEmployeePage_btn_ClickSave\"",
-            "match": {
-              "location": "support\\recorded_journey.steps.ts:353"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 81408798
+              "duration": 93246699
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 30,
+            "line": 28,
             "name": "I should be on \"/web/index.php/pim/viewPersonalDetails/empNumber/*\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:372"
             },
             "result": {
               "status": "passed",
-              "duration": 4884510799
+              "duration": 4844730200
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 31,
+            "line": 29,
             "name": "I choose radio \"WebPhpPimViewPersonalDetailsEmpNumberPage_rdo_RadioMale\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:355"
             },
             "result": {
               "status": "passed",
-              "duration": 1782863599
+              "duration": 1820084799
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 32,
-            "name": "I click \"WebPhpPimViewPersonalDetailsEmpNumberPage_btn_ClickSave\"",
-            "match": {
-              "location": "support\\recorded_journey.steps.ts:353"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 65407999
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 33,
+            "line": 30,
             "name": "I click \"WebPhpPimViewPersonalDetailsEmpNumberPage_btn_ClickSave2\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:353"
             },
             "result": {
               "status": "passed",
-              "duration": 8141878099
+              "duration": 101358198
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 34,
+            "line": 31,
             "name": "I click \"WebPhpPimViewPersonalDetailsEmpNumberPage_btn_ClickEmployeeList\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:353"
             },
             "result": {
               "status": "passed",
-              "duration": 95529299
+              "duration": 111053300
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 36,
+            "line": 33,
             "name": "I should be on \"/web/index.php/pim/viewEmployeeList\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:372"
             },
             "result": {
               "status": "passed",
-              "duration": 454935900
+              "duration": 483179099
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 37,
+            "line": 34,
             "name": "I fill \"Bruce Thomas Wayne\" into \"WebPhpPimViewEmployeeListPage_txt_TypeForHints\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:351"
             },
             "result": {
               "status": "passed",
-              "duration": 1526910999
+              "duration": 1539014599
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 38,
+            "line": 35,
             "name": "I click \"WebPhpPimViewEmployeeListPage_btn_ClickSearch\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:353"
             },
             "result": {
               "status": "passed",
-              "duration": 89819498
+              "duration": 117578800
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 39,
+            "line": 36,
             "name": "I click \"WebPhpPimViewEmployeeListPage_btn_UserDropdown\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:353"
             },
             "result": {
               "status": "passed",
-              "duration": 88798299
+              "duration": 114997699
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 40,
+            "line": 37,
             "name": "I click \"WebPhpPimViewEmployeeListPage_btn_ClickLogout\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:353"
             },
             "result": {
               "status": "passed",
-              "duration": 956592098
+              "duration": 908864698
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 42,
+            "line": 39,
             "name": "I should be on \"/web/index.php/auth/login\"",
             "match": {
               "location": "support\\recorded_journey.steps.ts:372"
             },
             "result": {
               "status": "passed",
-              "duration": 762118199
+              "duration": 796872599
             }
           },
           {
@@ -412,7 +373,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1837942399
+              "duration": 2070394599
             }
           }
         ],
